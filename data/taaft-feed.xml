@@ -6,6 +6,70 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
     <item>
+      <title>В коде ChatGPT для Android обнаружены признаки управления смартфоном</title>
+      <link>https://www.androidauthority.com/chatgpt-android-call-text-view-screen-3740765/</link>
+      <guid isPermaLink="false">taaft-2026-11-28-android-control</guid>
+      <pubDate>Sat, 28 Nov 2026 18:08:27 +0000</pubDate>
+      <category>taaft</category>
+      <description>Android Authority обнаружила в приложении строки разрешений на звонки, SMS, чтение экрана и управление воспроизведением. Это свидетельство разработки, а не релиз: сроки и доступность функций не подтверждены.</description>
+    </item>
+    <item>
+      <title>Figure демонстрирует адаптацию робота к изменению положения предмета</title>
+      <link>https://newsletter.theresanaiforthat.com/</link>
+      <guid isPermaLink="false">taaft-2026-11-28-figure-apple</guid>
+      <pubDate>Sat, 28 Nov 2026 18:08:27 +0000</pubDate>
+      <category>taaft-device</category>
+      <description>По сообщению TAAFT, гуманоид Figure повторно захватил яблоко после перемещения стола; разработчик утверждает, что управление было автономным и задача не отрабатывалась заранее. Демонстрация не является независимым испытанием или подтверждением коммерческой готовности.</description>
+    </item>
+    <item>
+      <title>FaceAge исследует связь внешних признаков старения с прогнозом при онкологии</title>
+      <link>https://aim.mgh.harvard.edu/faceage</link>
+      <guid isPermaLink="false">taaft-2026-11-28-faceage</guid>
+      <pubDate>Sat, 28 Nov 2026 18:08:27 +0000</pubDate>
+      <category>taaft</category>
+      <description>Исследователи разработали модель оценки биологического возраста по фотографии лица и изучили связь результата с выживаемостью онкологических пациентов. Метод не предназначен для самостоятельной диагностики по селфи.</description>
+    </item>
+    <item>
+      <title>ИИ-очки Ray-Ban Meta помогают ветеранам с нарушениями зрения</title>
+      <link>https://bva.org/glasses/</link>
+      <guid isPermaLink="false">taaft-2026-11-28-meta-veterans</guid>
+      <pubDate>Sat, 28 Nov 2026 18:08:27 +0000</pubDate>
+      <category>taaft-device</category>
+      <description>В рамках действующей программы в США ветеранам предоставляют серийные очки с голосовым описанием объектов и чтением текста, а также обучение. Заявленный масштаб программы — 130 тысяч получателей; новые заявки сейчас попадают в лист ожидания.</description>
+    </item>
+    <item>
+      <title>CLI-Anything предлагает текстовые интерфейсы для кодовых агентов</title>
+      <link>https://newsletter.theresanaiforthat.com/</link>
+      <guid isPermaLink="false">taaft-2026-11-28-cli-anything</guid>
+      <pubDate>Sat, 28 Nov 2026 18:08:27 +0000</pubDate>
+      <category>taaft</category>
+      <description>По описанию TAAFT, открытый проект позволяет агентам работать с существующими приложениями через команды вместо имитации кликов. Поддержку конкретных приложений и безопасность операций необходимо проверять отдельно.</description>
+    </item>
+    <item>
+      <title>Hyper3D предлагает генерацию и частичное редактирование 3D-моделей</title>
+      <link>https://newsletter.theresanaiforthat.com/</link>
+      <guid isPermaLink="false">taaft-2026-11-28-hyper3d</guid>
+      <pubDate>Sat, 28 Nov 2026 18:08:27 +0000</pubDate>
+      <category>taaft</category>
+      <description>По описанию TAAFT, инструмент создаёт трёхмерные объекты по тексту или изображениям и позволяет изменять отдельные части модели. Пригодность геометрии для производства или печати требует проверки.</description>
+    </item>
+    <item>
+      <title>remio помогает искать ответы в личной коллекции материалов</title>
+      <link>https://newsletter.theresanaiforthat.com/</link>
+      <guid isPermaLink="false">taaft-2026-11-28-remio</guid>
+      <pubDate>Sat, 28 Nov 2026 18:08:27 +0000</pubDate>
+      <category>taaft</category>
+      <description>По описанию TAAFT, сервис объединяет сохранённые заметки и статьи для ответов на вопросы по их содержанию. Перед загрузкой рабочих документов стоит проверить условия хранения и обработки данных.</description>
+    </item>
+    <item>
+      <title>Промпт дня: изучить тему и объяснить её своими словами</title>
+      <link>https://newsletter.theresanaiforthat.com/</link>
+      <guid isPermaLink="false">taaft-2026-11-28-prompt-teach-back</guid>
+      <pubDate>Sat, 28 Nov 2026 18:08:27 +0000</pubDate>
+      <category>taaft-prompt</category>
+      <description>Сценарий предлагает изучать материал небольшими порциями, затем самостоятельно объяснять его модели и получать обратную связь по пробелам. Правильность объяснений ИИ следует сверять с учебными источниками.</description>
+    </item>
+    <item>
       <title>Потоковая выдача ответа влияет на оценку LLM</title>
       <link>https://arxiv.org/abs/2611.33050</link>
       <guid isPermaLink="false">taaft-2026-11-27-streaming-bias</guid>
@@ -276,70 +340,6 @@
       <pubDate>Mon, 23 Nov 2026 15:56:26 +0000</pubDate>
       <category>taaft-prompt</category>
       <description>Сценарий предлагает ИИ выяснить привычки владельца смартфона и составить план организации экрана, уведомлений и настроек энергопотребления. Советы нужно сверять с версией ОС, а улучшение автономности не гарантировано.</description>
-    </item>
-    <item>
-      <title>Google тестирует ИИ-сценарии прямо на главной странице поиска</title>
-      <link>https://newsletter.theresanaiforthat.com/</link>
-      <guid isPermaLink="false">taaft-2026-11-22-google-search-ai-home</guid>
-      <pubDate>Sun, 22 Nov 2026 04:46:02 +0000</pubDate>
-      <category>taaft</category>
-      <description>Google постепенно заменяет привычную кнопку поиска быстрыми действиями для генерации изображений, работы с файлами и диалога в AI Mode. Обычный поиск остаётся доступен, а новый интерфейс пока появляется не у всех.</description>
-    </item>
-    <item>
-      <title>Computor: бесплатный ИИ-наставник по Python не выдаёт готовый код</title>
-      <link>https://computor.at/</link>
-      <guid isPermaLink="false">taaft-2026-11-22-computor-lena-tutor</guid>
-      <pubDate>Sun, 22 Nov 2026 04:46:02 +0000</pubDate>
-      <category>taaft</category>
-      <description>Платформа TU Graz предлагает упражнения по Python с автоматической проверкой, а помощник Lena подсказывает направление исправления вместо готового решения. Это полезно для обучения через практику, хотя подсказки ИИ тоже могут ошибаться.</description>
-    </item>
-    <item>
-      <title>Eko: цифровой стетоскоп с ИИ помогает выявлять сердечные нарушения</title>
-      <link>https://www.ekohealth.com/pages/ai-stethoscope-ecg</link>
-      <guid isPermaLink="false">taaft-2026-11-22-eko-ai-stethoscope</guid>
-      <pubDate>Sun, 22 Nov 2026 04:46:02 +0000</pubDate>
-      <category>taaft-device</category>
-      <description>Реально применяемые цифровые стетоскопы Eko анализируют звуки сердца и ЭКГ, помогая врачу заметить шумы, мерцательную аритмию и признаки сниженной насосной функции. Алгоритмы получили разрешения FDA для определённых задач, но не заменяют медицинскую диагностику.</description>
-    </item>
-    <item>
-      <title>Эксперимент: друзья не всегда отличали ИИ-копию человека в переписке</title>
-      <link>https://newsletter.theresanaiforthat.com/</link>
-      <guid isPermaLink="false">taaft-2026-11-22-ai-twin-friends-study</guid>
-      <pubDate>Sun, 22 Nov 2026 04:46:02 +0000</pubDate>
-      <category>taaft</category>
-      <description>Исследователь обучил цифрового двойника на многолетнем архиве сообщений и проверил его в коротких чатах со знакомыми. Результаты небольшого эксперимента не превосходили случайное угадывание статистически убедительно, поэтому говорить о доказанной неотличимости ИИ нельзя.</description>
-    </item>
-    <item>
-      <title>Claude и Lean: заявлено формальное доказательство гипотезы Римана</title>
-      <link>https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/</link>
-      <guid isPermaLink="false">taaft-2026-11-22-claude-riemann-lean</guid>
-      <pubDate>Sun, 22 Nov 2026 04:46:02 +0000</pubDate>
-      <category>taaft</category>
-      <description>Математик Левент Альпёге сообщил о доказательстве с помощью Claude и опубликовал около 17 миллионов строк кода Lean; представители Lean и Mathlib заявили об успешной проверке. Полноценное общепринятое математическое признание и доступное человеку изложение ещё требуют времени.</description>
-    </item>
-    <item>
-      <title>Plannotator позволяет согласовать план кодового агента до выполнения</title>
-      <link>https://newsletter.theresanaiforthat.com/</link>
-      <guid isPermaLink="false">taaft-2026-11-22-plannotator-agent-plan</guid>
-      <pubDate>Sun, 22 Nov 2026 04:46:02 +0000</pubDate>
-      <category>taaft</category>
-      <description>Открытый инструмент показывает план Claude Code, Codex или Gemini CLI в браузере и позволяет оставлять замечания до изменения кода. Это дополнительный этап человеческой проверки, не гарантирующий безопасность будущих правок.</description>
-    </item>
-    <item>
-      <title>ScanMySaaS заявляет проверку ИИ-сгенерированного кода на уязвимости</title>
-      <link>https://newsletter.theresanaiforthat.com/</link>
-      <guid isPermaLink="false">taaft-2026-11-22-scanmysaas-code-audit</guid>
-      <pubDate>Sun, 22 Nov 2026 04:46:02 +0000</pubDate>
-      <category>taaft</category>
-      <description>Инструмент предлагает анализировать репозитории на утечки ключей и ошибки контроля доступа без запуска приложения. Возможности описаны разработчиком; для приватного кода важно заранее проверить условия доступа и обработки данных.</description>
-    </item>
-    <item>
-      <title>Промпт дня TAAFT: подготовка к поездке с ИИ</title>
-      <link>https://newsletter.theresanaiforthat.com/</link>
-      <guid isPermaLink="false">taaft-2026-11-22-prompt-trip-prep</guid>
-      <pubDate>Sun, 22 Nov 2026 04:46:02 +0000</pubDate>
-      <category>taaft-prompt</category>
-      <description>ИИ последовательно уточняет маршрут и транспорт, затем помогает составить список вещей, график сборов и запасной план при задержках. Время выезда, правила перевозки и расписание нужно сверять с официальными источниками.</description>
     </item>
   </channel>
 </rss>
