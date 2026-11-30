@@ -37,6 +37,21 @@ def category(story, source):
         return "Бизнес"
     return "Другое"
 
+def taaft_rubric(s):
+    match = re.search(r"(?m)^\*\*Рубрика TAAFT:\*\*\s*(.+)$", s.text)
+    if match:
+        return match[1].strip()
+    if not s.taaft:
+        return ""
+    t = s.title.casefold()
+    if re.search(r"промпт дня|prompt of the day|практический промпт", t):
+        return "Промпт дня"
+    if re.search(r"гаджет|робот|устройств|клипса|экзоскелет|наушник|диктофон|очки|сенсор|hardware", t):
+        return "Устройства с ИИ"
+    if category(s,"TAAFT") == "Инструменты":
+        return "Приложения и инструменты"
+    return "Новости"
+
 def items(raw):
     out = []
     for s in parse_stories(raw):
@@ -52,8 +67,9 @@ def items(raw):
         excerpt = next((p.strip() for p in re.split(r"\n\s*\n", tail) if p.strip() and not p.strip().startswith(("*", "<", "rss ·", "telegram ·", "github ·", "hackernews ·", "reddit ·"))), "")
         summary = re.sub(r"[*\x60]", "", excerpt)
         out.append(dict(anchor=s.anchor,title=s.title,url=url,source=source,score=s.score,
-                        rank=float(s.score.split("/")[0]), practical=practical[1] if practical else "",
+                        rank=float(s.score.split("/")[0]) if s.score.endswith("/10") else -1, practical=practical[1] if practical else "",
                         cat=category(s,source),taaft=s.taaft,
+                        rubric=taaft_rubric(s),
                         image=safe_url(image[1],True) if image else "",
                         summary=summary,body=tail))
     return out
@@ -68,14 +84,15 @@ def doc(title, body):
 <header class="mast"><div class="mast-inner"><a class="brand" href="/ailina/"><span>✳</span> AiLina</a>
 <span class="brand-sub">AI Intelligence Radar</span><nav aria-label="Навигация">
 <a href="/ailina/">Главная</a><a href="#signals">Сигналы</a><a href="#research">Исследования</a>
-<a href="#toolbox">Инструменты</a><a href="#taaft">TAAFT</a><a href="#archive">Архив</a>
+<a href="#toolbox">Инструменты</a><a href="#taaft">TAAFT</a><a href="#devices">Устройства</a><a href="#apps">Приложения</a><a href="#archive">Архив</a>
 </nav><a class="subscribe" href="https://t.me/newsAILina" rel="noopener noreferrer">Telegram ↗</a></div></header>
 <main class="shell">{body}</main><footer class="foot">AiLina · ИИ понятным языком <a href="/feed.xml">RSS</a> <a href="https://github.com/Seililinka/Horizon" rel="noopener noreferrer">О проекте ↗</a></footer></body></html>"""
 
 def story_card(s, render_md, featured=False):
     image = (f'<figure class="cover"><img src="{esc(s["image"])}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></figure>' if s["image"] else "")
     tags = f'<span class="tag">{esc(s["cat"])}</span>' + ('<span class="tag taaft">TAAFT</span>' if s["taaft"] else "")
-    meta = f'<span>{esc(s["source"])}</span><span class="score">Значимость {esc(s["score"])}</span>'
+    score_label = "Значимость " + s["score"] if s["rank"] >= 0 else "Без оценки ИИ"
+    meta = f'<span>{esc(s["source"])}</span><span class="score">{esc(score_label)}</span>'
     if s["practical"]:
         meta += f'<span>Практичность {esc(s["practical"])}</span>'
     href = esc(s["url"])
@@ -89,13 +106,24 @@ def story_card(s, render_md, featured=False):
 
 def page(name, raw, posts, issue_url, render_md):
     stories = items(raw)
+    latest = max((key for key in posts if "-summary-" in key), default=name)
+    omitted = 0
+    if name == latest:
+        direct_arxiv = [s for s in stories if not s["taaft"] and s["source"].casefold().startswith("arxiv")]
+        selected_arxiv = sorted((s for s in direct_arxiv if s["rank"] >= 7), key=lambda s:s["rank"], reverse=True)[:3]
+        allowed = {s["anchor"] for s in selected_arxiv}
+        omitted = len(direct_arxiv) - len(selected_arxiv)
+        stories = [s for s in stories if s not in direct_arxiv or s["anchor"] in allowed]
     ranked = sorted(stories,key=lambda s:(s["rank"],float(s["practical"].split("/")[0]) if s["practical"] else 0),reverse=True)
-    top = ranked[:5]
+    top = [s for s in ranked if not s["taaft"]][:5]
     top_ids = {s["anchor"] for s in top}
     rest = [s for s in stories if s["anchor"] not in top_ids]
     # Every story is rendered exactly once. Sections are editorial tags, not inferred trends.
     sections = [
-        ("taaft","TAAFT","Новости, инструменты и промпты из рассылки",lambda s:s["taaft"]),
+        ("taaft","TAAFT · Новости","Все редакционные новости из рассылки",lambda s:s["taaft"] and s["rubric"]=="Новости"),
+        ("devices","TAAFT · AI Devices","Устройства и гаджеты с ИИ",lambda s:s["taaft"] and s["rubric"]=="Устройства с ИИ"),
+        ("apps","TAAFT · AI Apps","Полный список приложений и инструментов из рассылки",lambda s:s["taaft"] and s["rubric"]=="Приложения и инструменты"),
+        ("prompts","TAAFT · Prompt of the Day","Практические сценарии",lambda s:s["taaft"] and s["rubric"]=="Промпт дня"),
         ("research","Must Read","Исследования и научные материалы",lambda s:s["cat"]=="Исследования"),
         ("toolbox","AI Toolbox","Инструменты и практические материалы",lambda s:s["cat"]=="Инструменты"),
         ("feed","AI Signals","Другие события и публикации выпуска",lambda s:True),
@@ -106,7 +134,9 @@ def page(name, raw, posts, issue_url, render_md):
         chosen_ids = {s["anchor"] for s in chosen}
         rest = [s for s in rest if s["anchor"] not in chosen_ids]
         cards = "".join(story_card(s,render_md) for s in chosen)
-        groups.append(f'<section id="{ident}" class="editorial-section"><div class="section-head"><div><h2>{title}</h2><p>{sub}</p></div><span class="count">{len(chosen)}</span></div><div class="cards">{cards}</div></section>' if chosen else f'<section id="{ident}" class="editorial-section empty-section"><h2>{title}</h2><p>Других материалов в этой рубрике нет. Новости из неё могут быть в главных сигналах.</p></section>')
+        groups.append(f'<section id="{ident}" class="editorial-section"><div class="section-head"><div><h2>{title}</h2><p>{sub}</p></div><span class="count">{len(chosen)}</span></div><div class="cards">{cards}</div></section>' if chosen else f'<section id="{ident}" class="editorial-section empty-section"><h2>{title}</h2><p>В этой рубрике нет дополнительных материалов.</p></section>')
+    if omitted:
+        groups.append(f'<p class="editorial-note">В текущей подборке arXiv показаны только три лучших исследования с оценкой от 7/10. Скрыто менее значимых материалов: {omitted}. Исходный архив сохранён.</p>')
     source_counts = Counter(s["source"] for s in stories)
     cat_counts = Counter(s["cat"] for s in stories)
     date_label = date.fromisoformat(name[:10]).strftime("%d.%m.%Y")
