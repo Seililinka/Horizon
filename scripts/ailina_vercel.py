@@ -36,13 +36,16 @@ def command(*args):
 
 
 def historical_posts():
-    """Read original published issues, never require a write token."""
-    command("git", "fetch", "--no-tags", "--depth=1", "origin", "gh-pages")
-    paths = command("git", "ls-tree", "-r", "--name-only", "FETCH_HEAD", "_posts").splitlines()
-    return {
-        Path(path).name: command("git", "show", f"FETCH_HEAD:{path}")
-        for path in paths if POST.fullmatch(Path(path).name)
-    }
+    """Bootstrap from the versioned public archive, without a second Git clone."""
+    seed = json.loads((ROOT / "data/ailina-archive-seed.json").read_text(encoding="utf-8"))
+    posts = seed.get("posts", {})
+    if seed.get("version") != 1 or not posts or any(
+        not POST.fullmatch(k) or not isinstance(v, str) or not v.startswith("---\n")
+        for k, v in posts.items()
+    ):
+        raise RuntimeError("Invalid AiLina archive seed")
+    print(f"Loaded {len(posts)} original public issues from the repository snapshot")
+    return posts
 
 
 def previous_archive():
