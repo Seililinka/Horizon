@@ -18,7 +18,7 @@ from urllib.request import Request, build_opener, HTTPRedirectHandler, ProxyHand
 
 from scripts.ailina_postprocess import parse_stories, TITLE
 
-MAX_PREVIEWS = 15
+MAX_PREVIEWS = 70
 MAX_HTML = 512 * 1024
 GENERIC = {"newsletter.theresanaiforthat.com", "t.co", "bit.ly", "tinyurl.com"}
 MARKER = re.compile(r'\n\n<div class="ailina-preview-data" data-image="[^"]*"></div>')
@@ -92,7 +92,7 @@ def find_preview(url: str) -> str:
     try:
         url = unescape(url)
         parsed = urlsplit(url)
-        if (parsed.hostname or "").lower() in GENERIC or parsed.path in ("", "/"):
+        if (parsed.hostname or "").lower() in GENERIC :
             return ""
         safe = public_url(url)
         if not safe:
@@ -114,12 +114,21 @@ def find_preview(url: str) -> str:
 
 
 def add_previews(markdown: str, lookup=find_preview, limit: int = MAX_PREVIEWS) -> tuple[str, int, int]:
-    # Re-running a preview-only update must not create duplicate elements.
-    markdown = MARKER.sub("", markdown)
+    # Keep valid publisher metadata from older editions; only fetch missing URLs.
     stories = parse_stories(markdown)[:limit]
-    with ThreadPoolExecutor(max_workers=5) as pool:
-        urls = list(pool.map(lookup, [s.url for s in stories]))
-    by_anchor = dict(zip((s.anchor for s in stories), urls))
+    existing = {}
+    for story in stories:
+        match = MARKER.search(story.text)
+        if match:
+            value = unescape(re.search(r'data-image="([^"]*)"', match.group(0))[1])
+            if value.startswith("https://"):
+                existing[story.anchor] = value
+    missing = [story for story in stories if story.anchor not in existing]
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        urls = list(pool.map(lookup, [story.url for story in missing]))
+    by_anchor = dict(existing)
+    by_anchor.update(zip((story.anchor for story in missing), urls))
+    markdown = MARKER.sub("", markdown)
     anchor = re.compile(r'(?m)^<a id="(item-[A-Za-z0-9_-]+)"></a>\s*\n')
     parts = []
     last = 0
@@ -136,7 +145,7 @@ def add_previews(markdown: str, lookup=find_preview, limit: int = MAX_PREVIEWS) 
         parts.append('\n\n<div class="ailina-preview-data" data-image="' + escape(by_anchor[m[1]], quote=True) + '"></div>')
         last = end
     parts.append(markdown[last:])
-    return "".join(parts), len(stories), sum(bool(url) for url in urls)
+    return "".join(parts), len(stories), sum(bool(url) for url in by_anchor.values())
 
 
 def main():
