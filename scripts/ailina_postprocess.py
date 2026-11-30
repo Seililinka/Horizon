@@ -17,7 +17,7 @@ from urllib.parse import urlsplit
 
 
 ANCHOR = re.compile(r'(?m)^<a id="(?P<anchor>item-[A-Za-z0-9_-]+)"></a>\s*\n')
-TITLE = re.compile(r'(?m)^### \[(?P<title>.+?)\]\((?P<url>https?://[^)]+)\) ⭐️ (?P<score>[\d.]+/10)')
+TITLE = re.compile(r'(?m)^### \[(?P<title>.+?)\]\((?P<url>https?://[^)]+)\) ⭐️ (?P<score>[\d.]+/10|без оценки)')
 HEAD_COUNT = re.compile(r"Из (\d+) публикаций отобрано \d+ [^\n]+")
 GENERIC_HOSTS = {"newsletter.theresanaiforthat.com"}
 DEVICE_WORDS = (
@@ -120,7 +120,7 @@ def rewrite_digest(current: str, previous: list[str]) -> tuple[str, int, int]:
     if not all_stories:
         return current, 0, 0
     history = [story for markdown in previous for story in parse_stories(markdown)]
-    kept = [story for story in all_stories if not is_repeat(story, history)]
+    kept = [story for story in all_stories if not is_repeat(story, [h for h in history if h.taaft] if story.taaft else history)]
     removed = len(all_stories) - len(kept)
 
     front_match = re.match(r"\A(---\n.*?\n---\n)", current, flags=re.S)
