@@ -24,6 +24,7 @@ import markdown
 from scripts.ailina_postprocess import rewrite_digest
 from scripts.ailina_previews import add_previews
 from scripts.ailina_editorial import page as editorial_page
+from scripts.ailina_taaft import complete_newsletter
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "public"
@@ -146,8 +147,14 @@ def render(posts):
     OUT.mkdir(exist_ok=True)
     shutil.copytree(ROOT / "docs/assets", OUT / "assets", dirs_exist_ok=True)
     latest = max((name for name in posts if "-summary-" in name), default=max(posts))
-    # Backfill the current issue without calling DeepSeek or changing its stories.
-    posts[latest], count, found = add_previews(posts[latest])
+    # Complete only the current issue from the curated public TAAFT feed.
+    now = datetime.now(MOSCOW)
+    if latest[:10] == now.date().isoformat():
+        previous = [body for name, body in posts.items() if name[:10] < latest[:10]]
+        posts[latest] = complete_newsletter(posts[latest], (ROOT / "data/taaft-feed.xml").read_text(encoding="utf-8"), now, previous)
+    # Preserve all existing source images and attempt missing publisher metadata.
+    from scripts.ailina_postprocess import parse_stories
+    posts[latest], count, found = add_previews(posts[latest], limit=len(parse_stories(posts[latest])))
     print(f"Publisher previews: {found}/{count} in the latest daily issue")
     for name in posts:
         dest = OUT / issue_url(name).lstrip("/")
