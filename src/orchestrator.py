@@ -829,6 +829,10 @@ class HorizonOrchestrator:
                 profile_groups[profile_id].append(item)
             deduped_items = []
             for profile_id, profile_items in profile_groups.items():
+                if profile_id == "ailina":
+                    # Preserve every distinct item from the newsletter, not just the highest-scoring one.
+                    deduped_items.extend(i for i in profile_items if i.metadata.get("feed_name") == "TAAFT")
+                    profile_items = [i for i in profile_items if i.metadata.get("feed_name") != "TAAFT"]
                 settings = self.config.processing.profile_settings.get(profile_id)
                 if settings is None or settings.topic_dedup:
                     deduped_items.extend(
@@ -936,6 +940,12 @@ class HorizonOrchestrator:
             return False
         profile_id = item.processing.classification.profile
         settings = self.config.processing.profile_settings.get(profile_id)
+        if profile_id == "ailina":
+            source = item.metadata.get("feed_name", "")
+            if source == "TAAFT":
+                return item.processing.analysis.score is not None
+            if source.startswith("arXiv"):
+                return item.processing.analysis.score is not None and item.processing.analysis.score >= max(7, threshold or 0)
         effective_threshold = threshold
         if effective_threshold is None and settings is not None:
             effective_threshold = settings.threshold
@@ -1029,6 +1039,15 @@ class HorizonOrchestrator:
             selected_ids.add(item.id)
             group_counts[group_key] += 1
             return True
+
+        # Newsletter items are reserved first, including all apps and gadgets.
+        for item in sorted_items:
+            if item.metadata.get("feed_name") == "TAAFT" and item.processing and item.processing.classification.profile == "ailina":
+                group_key = bucket(item)
+                if item.id not in selected_ids:
+                    selected.append((item, group_key))
+                    selected_ids.add(item.id)
+                    group_counts[group_key] += 1
 
         # Reserve slots only for existing, score-qualified news in priority groups.
         # A quiet publisher contributes zero rather than recycling old stories.

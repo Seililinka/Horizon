@@ -227,8 +227,8 @@
       {
         "name": "arXiv — Machine Learning",
         "url": "https://rss.arxiv.org/rss/cs.LG",
-        "category": "research",
-        "fetch_limit": 30,
+        "category": "arxiv-select",
+        "fetch_limit": 12,
         "enabled": true,
         "profile": "ailina"
       }
@@ -415,7 +415,7 @@
     "category_groups": {
       "taaft": {
         "name": "TAAFT — новости",
-        "limit": 14,
+        "limit": 70,
         "min_items": 3,
         "categories": [
           "taaft"
@@ -423,7 +423,7 @@
       },
       "taaft_practice": {
         "name": "TAAFT — промпты и практика",
-        "limit": 5,
+        "limit": 70,
         "min_items": 1,
         "categories": [
           "taaft-prompt"
@@ -431,7 +431,7 @@
       },
       "taaft_devices": {
         "name": "TAAFT — устройства с ИИ",
-        "limit": 7,
+        "limit": 70,
         "min_items": 1,
         "categories": [
           "taaft-device"
@@ -496,6 +496,20 @@
         "limit": 8,
         "categories": [
           "health-ai"
+        ]
+      },
+      "arxiv": {
+        "name": "arXiv — избранные исследования",
+        "limit": 3,
+        "categories": [
+          "arxiv-select"
+        ]
+      },
+      "taaft_apps": {
+        "name": "TAAFT — приложения",
+        "limit": 70,
+        "categories": [
+          "taaft-app"
         ]
       }
     },

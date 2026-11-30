@@ -23,6 +23,8 @@ import markdown
 
 from scripts.ailina_postprocess import rewrite_digest
 from scripts.ailina_previews import add_previews
+from scripts.ailina_editorial import page as editorial_page
+from scripts.ailina_taaft import complete_newsletter
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "public"
@@ -49,7 +51,10 @@ def historical_posts():
 
 
 def previous_archive():
-    base = os.environ.get("AILINA_ARCHIVE_URL", "").rstrip("/")
+    base = os.environ.get("AILINA_ARCHIVE_URL", "").strip().rstrip("/")
+    # Preview reads the public production archive, never production credentials.
+    if not base and os.environ.get("VERCEL_ENV") == "preview":
+        base = "https://horizon-phi-blond.vercel.app"
     if not base:
         if os.environ.get("DEEPSEEK_API_KEY") and os.environ.get("VERCEL_ENV") == "production":
             raise RuntimeError("Configure AILINA_ARCHIVE_URL with the first successful public Vercel site before enabling collection.")
@@ -103,9 +108,8 @@ def collect(posts, now):
     revised, kept, removed = rewrite_digest(current, recent)
     if kept == 0 and removed == 0:
         raise RuntimeError("No parseable stories: keep the previous release")
-    revised, count, found = add_previews(revised)
     posts[filename] = revised
-    print(f"Daily issue: {kept} new, {removed} repeated, {found}/{count} publisher previews")
+    print(f"Daily issue: {kept} new, {removed} repeated")
 
 
 def issue_url(name):
@@ -142,26 +146,24 @@ def layout(title, content, issue=False):
 def render(posts):
     OUT.mkdir(exist_ok=True)
     shutil.copytree(ROOT / "docs/assets", OUT / "assets", dirs_exist_ok=True)
-    links = []
-    for name in sorted(posts, key=lambda k:(k[:10], "evening" in k), reverse=True):
-        day, part = POST.fullmatch(name).groups()
-        url = issue_url(name)
-        label = "Вечерний выпуск (архив)" if part == "evening" else "Ежедневный выпуск"
-        ru_date = datetime.strptime(day,"%Y-%m-%d").strftime("%d.%m.%Y")
-        links.append(f'<a class="issue-link" href="{url}"><span class="issue-date">{ru_date}</span>'
-                     f'<span class="issue-name">{label}</span><span class="issue-arrow" aria-hidden="true">↗</span></a>')
-        dest = OUT / url.lstrip("/")
+    latest = max((name for name in posts if "-summary-" in name), default=max(posts))
+    # Complete only the current issue from the curated public TAAFT feed.
+    now = datetime.now(MOSCOW)
+    if latest[:10] == now.date().isoformat():
+        previous = [body for name, body in posts.items() if name[:10] < latest[:10]]
+        posts[latest] = complete_newsletter(posts[latest], (ROOT / "data/taaft-feed.xml").read_text(encoding="utf-8"), now, previous)
+    # Preserve all existing source images and attempt missing publisher metadata.
+    from scripts.ailina_postprocess import parse_stories
+    posts[latest], count, found = add_previews(posts[latest], limit=len(parse_stories(posts[latest])))
+    print(f"Publisher previews: {found}/{count} in the latest daily issue")
+    for name in posts:
+        dest = OUT / issue_url(name).lstrip("/")
         dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(layout(f"{label} · {ru_date}", render_markdown(posts[name]), True), encoding="utf-8")
-    archive = ("<h2>Свежие выпуски</h2>"
-               '<p class="archive-intro">Каждое утро Horizon отбирает новые модели, полезные инструменты и исследования. '
-               'Новости получают оценки значимости и практичности.</p><div class="issue-list">'
-               + "\n".join(links) + '</div><div class="mini-note">Сбор начинается в 08:00 МСК. '
-               'Новый выпуск появляется после завершения обработки.</div>')
-    page = layout("Ежедневные новости об ИИ", archive)
+        dest.write_text(editorial_page(name, posts[name], posts, issue_url, render_markdown), encoding="utf-8")
+    home = editorial_page(latest, posts[latest], posts, issue_url, render_markdown)
     (OUT / "ailina").mkdir(exist_ok=True)
-    (OUT / "ailina/index.html").write_text(page, encoding="utf-8")
-    (OUT / "index.html").write_text(page, encoding="utf-8")
+    (OUT / "ailina/index.html").write_text(home, encoding="utf-8")
+    (OUT / "index.html").write_text(home, encoding="utf-8")
     # Only already-public editorial markdown is persisted here, not raw Gmail,
     # provider secrets, storage databases, logs or the application source.
     (OUT / "archive.json").write_text(json.dumps({"version":1,"posts":posts},ensure_ascii=False),encoding="utf-8")

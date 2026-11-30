@@ -180,6 +180,8 @@ class RSSScraper(BaseScraper):
                         category = "taaft-prompt"
                     elif "taaft-device" in categories:
                         category = "taaft-device"
+                    elif "taaft-app" in categories:
+                        category = "taaft-app"
 
                 result.items.append(ContentItem(
                     id=self._generate_id("rss", feed_id, entry_hash),

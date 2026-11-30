@@ -22,13 +22,13 @@ def test_preview_limit_preserves_news_and_is_idempotent():
     original = digest()
     def lookup(url):
         return "https://example.com/p.jpg?x=1&y=2" if url.endswith("/0") else ""
-    result, count, found = add_previews(original, lookup)
+    result, count, found = add_previews(original, lookup, limit=15)
     assert (count, found) == (15, 1)
     assert len(MARKER.findall(result)) == 15
     assert "x=1&amp;y=2" in result
     assert MARKER.sub("", result) == original
     assert len(parse_stories(result)) == 18
-    assert add_previews(result, lookup)[0] == result
+    assert add_previews(result, lookup, limit=15)[0] == result
 
 
 def test_reject_unsafe_urls():
@@ -37,3 +37,17 @@ def test_reject_unsafe_urls():
                 "https://example.com:8443/x"):
         assert public_url(url) is None
     assert public_url("http://example.com/image.jpg", image=True) is None
+
+
+def test_previews_for_entire_daily_issue_and_cached_urls():
+    original = digest(55)
+    calls = []
+    def lookup(url):
+        calls.append(url)
+        return "https://example.com/p.jpg"
+    result, count, found = add_previews(original, lookup)
+    assert (count, found) == (55, 55)
+    assert len(calls) == 55
+    calls.clear()
+    assert add_previews(result, lookup)[0] == result
+    assert not calls
