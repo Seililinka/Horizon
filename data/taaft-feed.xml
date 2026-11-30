@@ -42,7 +42,7 @@
 <link>https://pitch.com/use-cases/ai-presentation-maker</link>
 <guid isPermaLink="false">taaft-2026-11-29-pitch-editable-decks</guid>
 <pubDate>Sun, 29 Nov 2026 19:08:53 +0000</pubDate>
-<category>taaft</category>
+<category>taaft-app</category>
 <description>Инструмент создаёт слайды по описанию и исходным файлам, применяет шаблоны, цвета и шрифты компании. Результат можно редактировать и проверять перед отправкой.</description>
 </item>
 <item>
@@ -50,7 +50,7 @@
 <link>https://www.memorybase.app/</link>
 <guid isPermaLink="false">taaft-2026-11-29-memorybase</guid>
 <pubDate>Sun, 29 Nov 2026 19:08:53 +0000</pubDate>
-<category>taaft</category>
+<category>taaft-app</category>
 <description>Сервис импортирует и организует историю разговоров ChatGPT и Claude для повторного использования контекста в других моделях. Перед подключением рабочих переписок следует проверить правила обработки и хранения данных.</description>
 </item>
 <item>
@@ -60,6 +60,70 @@
 <pubDate>Sun, 29 Nov 2026 19:08:53 +0000</pubDate>
 <category>taaft-prompt</category>
 <description>ИИ уточняет цель разговора, моделирует собеседника и предлагает улучшения после пробного диалога. Это тренировка формулировок, а не достоверный прогноз реакции реального человека.</description>
+</item>
+<item>
+<title>Elementor: аудит доступности сайта для ИИ-агентов</title>
+<link>https://newsletter.theresanaiforthat.com/</link>
+<guid isPermaLink="false">taaft-2026-11-29-elementor</guid>
+<pubDate>Sun, 29 Nov 2026 19:08:53 +0000</pubDate>
+<category>taaft-app</category>
+<description>Проверяет, могут ли ИИ-агенты находить, читать и использовать сайт; по описанию рассылки, формирует отчёт и предлагает исправления.</description>
+</item>
+<item>
+<title>Kimg AI: сравнение моделей генерации изображений</title>
+<link>https://newsletter.theresanaiforthat.com/</link>
+<guid isPermaLink="false">taaft-2026-11-29-kimg-ai</guid>
+<pubDate>Sun, 29 Nov 2026 19:08:53 +0000</pubDate>
+<category>taaft-app</category>
+<description>Позволяет сравнивать результаты нескольких моделей по одному запросу и преобразовывать выбранное изображение в видео.</description>
+</item>
+<item>
+<title>DoMyWork: автоматизация небольших задач в приложениях</title>
+<link>https://newsletter.theresanaiforthat.com/</link>
+<guid isPermaLink="false">taaft-2026-11-29-domywork</guid>
+<pubDate>Sun, 29 Nov 2026 19:08:53 +0000</pubDate>
+<category>taaft-app</category>
+<description>По описанию рассылки, выполняет повторяющиеся действия в подключённых сервисах и обращается к человеку при необходимости принятия решения.</description>
+</item>
+<item>
+<title>Meshy: 3D-модель по фотографиям</title>
+<link>https://newsletter.theresanaiforthat.com/</link>
+<guid isPermaLink="false">taaft-2026-11-29-meshy</guid>
+<pubDate>Sun, 29 Nov 2026 19:08:53 +0000</pubDate>
+<category>taaft-app</category>
+<description>Создаёт 3D-объекты из одного или нескольких ракурсов; пригодность геометрии для 3D-печати следует проверять.</description>
+</item>
+<item>
+<title>Hyper3D.AI: редактируемая генерация 3D-объектов</title>
+<link>https://newsletter.theresanaiforthat.com/</link>
+<guid isPermaLink="false">taaft-2026-11-29-hyper3d-ai</guid>
+<pubDate>Sun, 29 Nov 2026 19:08:53 +0000</pubDate>
+<category>taaft-app</category>
+<description>Создаёт трёхмерные модели по тексту или изображениям, поддерживает изменение выбранных участков и разделение объекта на части.</description>
+</item>
+<item>
+<title>Advent Calendar Activity Planner: план адвент-календаря</title>
+<link>https://newsletter.theresanaiforthat.com/</link>
+<guid isPermaLink="false">taaft-2026-11-29-advent-calendar</guid>
+<pubDate>Sun, 29 Nov 2026 19:08:53 +0000</pubDate>
+<category>taaft-app</category>
+<description>Подбирает 24 небольших занятия или сюрприза по интересам получателя, с инструкциями и короткими записками. В рассылке заявлен бесплатный доступ.</description>
+</item>
+<item>
+<title>WebBrain: ИИ-помощник в браузере</title>
+<link>https://newsletter.theresanaiforthat.com/</link>
+<guid isPermaLink="false">taaft-2026-11-29-webbrain</guid>
+<pubDate>Sun, 29 Nov 2026 19:08:53 +0000</pubDate>
+<category>taaft-app</category>
+<description>Работает в боковой панели браузера, читает текущую страницу и помогает с кликами и заполнением форм; по описанию, запрашивает подтверждение значимых действий.</description>
+</item>
+<item>
+<title>T3 Code: единое приложение для кодовых агентов</title>
+<link>https://newsletter.theresanaiforthat.com/</link>
+<guid isPermaLink="false">taaft-2026-11-29-t3-code</guid>
+<pubDate>Sun, 29 Nov 2026 19:08:53 +0000</pubDate>
+<category>taaft-app</category>
+<description>Объединяет работу нескольких кодовых агентов, включая Claude Code и Codex, и позволяет следить за их задачами с телефона.</description>
 </item>
 <item>
       <title>В коде ChatGPT для Android обнаружены признаки управления смартфоном</title>
