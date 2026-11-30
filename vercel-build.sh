@@ -6,6 +6,6 @@ if ! command -v uv >/dev/null 2>&1; then
   .ailina-build-tools/bin/python -m pip install --quiet uv==0.11.26
   export PATH="$PWD/.ailina-build-tools/bin:$PATH"
 fi
-uv sync --frozen
+uv sync --frozen --python 3.12
 uv pip install --python .venv/bin/python bleach==6.2.0
 uv run --no-sync python -m scripts.ailina_vercel
