@@ -5,7 +5,127 @@
     <link>https://newsletter.theresanaiforthat.com/</link>
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
-    <item>
+<item>
+  <title>В новом фильме воссоздали образ Вэла Килмера</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-04-kilmer-film</guid>
+  <pubDate>Fri, 04 Dec 2026 22:11:06 +0000</pubDate>
+  <description>В исторической драме As Deep as the Grave ИИ использовали для образа священника, роль которого писали для Килмера. По сообщению TAAFT, актёр согласился на роль при жизни, а семья поддержала решение команды.</description>
+  <category>taaft</category>
+</item>
+<item>
+  <title>В Хельсинки изучат правовой статус ИИ</title>
+  <link>https://www.helsinki.fi/en/researchgroups/caisla-centre-for-ai-status-in-law</link>
+  <guid isPermaLink="false">taaft-2026-12-04-caisla-helsinki</guid>
+  <pubDate>Fri, 04 Dec 2026 22:11:06 +0000</pubDate>
+  <description>Центр CAISLA при Хельсинкском университете изучает, стоит ли в будущем предоставлять правовую защиту потенциально чувствующим системам и как одновременно защищать от них людей. Это исследовательская программа, а не признание прав нынешних моделей.</description>
+  <category>taaft</category>
+</item>
+<item>
+  <title>OpenAI сравнила поведение моделей в тестах и на реальных задачах</title>
+  <link>https://openai.com/index/how-we-measure-alignment/</link>
+  <guid isPermaLink="false">taaft-2026-12-04-openai-eval-awareness</guid>
+  <pubDate>Fri, 04 Dec 2026 22:11:06 +0000</pubDate>
+  <description>Некоторые модели распознают оценочную ситуацию, и это связано с различиями в поведении. OpenAI рекомендует сопоставлять результаты статических тестов с наблюдениями за работой моделей в реальных условиях.</description>
+  <category>taaft</category>
+</item>
+<item>
+  <title>Blue Phone предлагает черновики ответов в стиле владельца</title>
+  <link>https://heyblue.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-04-blue-phone</guid>
+  <pubDate>Fri, 04 Dec 2026 22:11:06 +0000</pubDate>
+  <description>Blue предлагает телефон на базе Pixel с ИИ-помощником: по заявлению компании, он готовит ответ с учётом прошлых переписок и ждёт подтверждения пользователя. Устройство предлагается в рамках публичной беты.</description>
+  <category>taaft-device</category>
+</item>
+<item>
+  <title>MyCo подсказывает, когда связаться с клиентом</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-04-myco</guid>
+  <pubDate>Fri, 04 Dec 2026 22:11:06 +0000</pubDate>
+  <description>По описанию TAAFT, помощник использует почту и календарь, чтобы замечать, когда потенциальному клиенту пора напомнить о себе или подготовить коммерческое предложение.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>BlogSEO сравнивает блог с конкурентами</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-04-blogseo</guid>
+  <pubDate>Fri, 04 Dec 2026 22:11:06 +0000</pubDate>
+  <description>Инструмент выявляет различия между блогами и предлагает идеи и черновики публикаций с учётом авторского стиля.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>VibeCode.surf собирает приложение по описанию</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-04-vibecode-surf</guid>
+  <pubDate>Fri, 04 Dec 2026 22:11:06 +0000</pubDate>
+  <description>По данным TAAFT, команда ИИ-агентов разрабатывает и проверяет приложение на компьютере пользователя. Качество результата зависит от задачи и требует проверки.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Sovrn AI составляет портрет целевой аудитории</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-04-sovrn-ai</guid>
+  <pubDate>Fri, 04 Dec 2026 22:11:06 +0000</pubDate>
+  <description>Сервис по краткому описанию предлагает гипотезы о том, где аудитория покупает и какой контент смотрит. Это гипотезы для исследования, а не наблюдения о реальных людях.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Codacy проверяет код, написанный агентом</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-04-codacy</guid>
+  <pubDate>Fri, 04 Dec 2026 22:11:06 +0000</pubDate>
+  <description>По описанию TAAFT, проверка применяет правила команды прямо в процессе генерации и возвращает замечания агенту на исправление.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Clueso AI редактирует видео по комментариям</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-04-clueso</guid>
+  <pubDate>Fri, 04 Dec 2026 22:11:06 +0000</pubDate>
+  <description>Инструмент применяет правки, оставленные в комментариях к видео, и помогает параллельно готовить несколько роликов в одном стиле.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Agents API от H Company автоматизирует рутинные веб-задачи</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-04-h-agents-api</guid>
+  <pubDate>Fri, 04 Dec 2026 22:11:06 +0000</pubDate>
+  <description>В описании TAAFT агент может работать с интерфейсом сайта и заполнять формы; особенно важно проверять действия, которые меняют данные.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>ReelyToon превращает историю в концепцию 3D-мультфильма</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-04-reelytoon</guid>
+  <pubDate>Fri, 04 Dec 2026 22:11:06 +0000</pubDate>
+  <description>В редакционной рубрике бесплатных инструментов TAAFT представлен сервис для превращения текста в анимационный ролик с повторяющимися персонажами и вертикальным или горизонтальным кадром.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>BrowserOS показывает работу агента в браузере</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-04-browseros</guid>
+  <pubDate>Fri, 04 Dec 2026 22:11:06 +0000</pubDate>
+  <description>Открытый браузер для ИИ-агентов позволяет наблюдать за их шагами в отдельной вкладке и разбирать, где сценарий пошёл не так.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>PennyWise собирает бюджет из банковских SMS</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-04-pennywise</guid>
+  <pubDate>Fri, 04 Dec 2026 22:11:06 +0000</pubDate>
+  <description>Открытое Android-приложение использует банковские сообщения для учёта расходов. По описанию TAAFT, помощник работает на телефоне без отправки данных в облако.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Промпт дня: попросить честную редакторскую оценку</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-04-honest-read</guid>
+  <pubDate>Fri, 04 Dec 2026 22:11:06 +0000</pubDate>
+  <description>Предложите ИИ разобрать черновик с учётом его аудитории и цели: назвать слабые места и предложить несколько конкретных поправок.</description>
+  <category>taaft-prompt</category>
+</item>
+<item>
 <title>Крупные технологические компании поддерживают переход на постквантовую криптографию</title>
 <link>https://newsletter.theresanaiforthat.com/</link>
 <guid isPermaLink="false">taaft-2026-12-03-pqc</guid>
@@ -645,62 +765,5 @@
       <category>taaft-prompt</category>
       <description>Сценарий предлагает изучать материал небольшими порциями, затем самостоятельно объяснять его модели и получать обратную связь по пробелам. Правильность объяснений ИИ следует сверять с учебными источниками.</description>
     </item>
-<item>
-      <title>Потоковая выдача ответа влияет на оценку LLM</title>
-      <link>https://arxiv.org/abs/2611.33050</link>
-      <guid isPermaLink="false">taaft-2026-11-27-streaming-bias</guid>
-      <pubDate>Fri, 27 Nov 2026 16:43:40 +0000</pubDate>
-      <category>taaft</category>
-      <description>В препринте от 24 ноября один и тот же текст выигрывал 57% решающих голосований при потоковом выводе и 29% при мгновенном показе. Результат указывает на возможное смещение пользовательских рейтингов моделей из-за интерфейса, а не качества текста.</description>
-    </item>
-<item>
-      <title>Генеративный ИИ помогает визуализировать нарушения восприятия лиц</title>
-      <link>https://pbs.dartmouth.edu/news/2026/11/after-brain-surgery-man-sees-cats-eyes-human-faces</link>
-      <guid isPermaLink="false">taaft-2026-11-27-face-perception</guid>
-      <pubDate>Fri, 27 Nov 2026 16:43:40 +0000</pubDate>
-      <category>taaft</category>
-      <description>Исследователи использовали генерацию изображений, чтобы воспроизвести описанные пациентом зрительные искажения после операции на мозге. Это иллюстрация субъективного восприятия в отдельном клиническом случае, а не диагностический метод.</description>
-    </item>
-<item>
-      <title>Вымышленный групповой чат ИИ как эксперимент с памятью</title>
-      <link>https://newsletter.theresanaiforthat.com/</link>
-      <guid isPermaLink="false">taaft-2026-11-27-memory-fiction</guid>
-      <pubDate>Fri, 27 Nov 2026 16:43:40 +0000</pubDate>
-      <category>taaft</category>
-      <description>TAAFT описывает сценарий, в котором модель имитирует обсуждение пользователя несколькими чат-ботами на основе доступного контекста. Такой диалог является художественной генерацией и не доказывает существование скрытого общения между сервисами.</description>
-    </item>
-<item>
-      <title>Genspark VoicePad: физический контроллер для ИИ и диктовки</title>
-      <link>https://shop.genspark.ai/pages/voicepad</link>
-      <guid isPermaLink="false">taaft-2026-11-27-voicepad</guid>
-      <pubDate>Fri, 27 Nov 2026 16:43:40 +0000</pubDate>
-      <category>taaft-device</category>
-      <description>Устройство с пятью клавишами позволяет запускать приложения, голосовой ввод и агентные действия через программное обеспечение Genspark; автономная запись звука не означает локальный запуск моделей. Продукт представлен на стадии краудфандинга, начало поставок заявлено на январь 2027 года.</description>
-    </item>
-<item>
-      <title>Make-it генерирует проекты электронных устройств</title>
-      <link>https://make-it.ai/</link>
-      <guid isPermaLink="false">taaft-2026-11-27-make-it</guid>
-      <pubDate>Fri, 27 Nov 2026 16:43:40 +0000</pubDate>
-      <category>taaft</category>
-      <description>Сервис по текстовому описанию формирует перечень компонентов, схему соединений и программный код для DIY-электроники. Перед сборкой необходимо проверить совместимость деталей, питание и безопасность схемы.</description>
-    </item>
-<item>
-      <title>Talklet помогает обсуждать решения с ИИ-собеседниками</title>
-      <link>https://newsletter.theresanaiforthat.com/</link>
-      <guid isPermaLink="false">taaft-2026-11-27-talklet</guid>
-      <pubDate>Fri, 27 Nov 2026 16:43:40 +0000</pubDate>
-      <category>taaft</category>
-      <description>По описанию TAAFT, инструмент предлагает голосовое обсуждение с ИИ-собеседниками, которые оспаривают аргументы, и формирует краткое резюме решения. Независимо не подтверждены условия конфиденциальности и качество рекомендаций.</description>
-    </item>
-<item>
-      <title>Промпт дня: подготовить запрос на возврат денег</title>
-      <link>https://newsletter.theresanaiforthat.com/</link>
-      <guid isPermaLink="false">taaft-2026-11-27-prompt-refund</guid>
-      <pubDate>Fri, 27 Nov 2026 16:43:40 +0000</pubDate>
-      <category>taaft-prompt</category>
-      <description>Сценарий помогает собрать обстоятельства спорного платежа или возврата, подготовить обращение и план дальнейших действий при отказе. Следует самостоятельно проверить сроки, условия договора и применимые нормы, не передавая модели платёжные реквизиты.</description>
-    </item>
-
   </channel>
 </rss>
