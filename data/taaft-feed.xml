@@ -6,6 +6,126 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
 <item>
+  <title>Музейные коллекции помогли исследованию вирусного разнообразия</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-05-museum-collections</guid>
+  <pubDate>Sat, 05 Dec 2026 19:53:42 +0000</pubDate>
+  <description>В научной работе с архивными биологическими образцами исследователи сообщили о ранее не описанных генетических последовательностях. Это не означает, что были выделены живые вирусы.</description>
+  <category>taaft</category>
+</item>
+<item>
+  <title>Mistral представила модель для симуляции автомобильных столкновений</title>
+  <link>https://mistral.ai/news/mistral-crash-dynamics/</link>
+  <guid isPermaLink="false">taaft-2026-12-05-mistral-crash-dynamics</guid>
+  <pubDate>Sat, 05 Dec 2026 19:53:42 +0000</pubDate>
+  <description>Crashtral прогнозирует деформацию автомобиля при лобовом ударе и предназначена для ранних этапов инженерного проектирования. Компания планирует опубликовать веса в январе 2027 года.</description>
+  <category>taaft</category>
+</item>
+<item>
+  <title>Anthropic изучила связь между привычками использования ИИ и самочувствием</title>
+  <link>https://www.anthropic.com/research/wellbeing-ai-use</link>
+  <guid isPermaLink="false">taaft-2026-12-05-anthropic-ai-use</guid>
+  <pubDate>Sat, 05 Dec 2026 19:53:42 +0000</pubDate>
+  <description>В опросе пользователей Claude способ использования ИИ оказался сильнее связан с субъективным самочувствием, чем продолжительность работы с ним. Опрос не доказывает причинность.</description>
+  <category>taaft</category>
+</item>
+<item>
+  <title>Nothing Ear (note): наушники с кейсом для записи разговоров</title>
+  <link>https://elevenlabs.io/blog/nothing-ear-note</link>
+  <guid isPermaLink="false">taaft-2026-12-05-nothing-ear-note</guid>
+  <pubDate>Sat, 05 Dec 2026 19:53:42 +0000</pubDate>
+  <description>Кейс записывает звук, а связанное приложение делает расшифровку и краткие заметки. Партнёр ElevenLabs указывает 8 декабря как дату запуска.</description>
+  <category>taaft-device</category>
+</item>
+<item>
+  <title>Agents API от H Company извлекает данные с веб-страниц</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-05-h-agents-api</guid>
+  <pubDate>Sat, 05 Dec 2026 19:53:42 +0000</pubDate>
+  <description>В рассылке описан сценарий: указать страницу и структуру полей, затем получить данные в нужном формате прямо из Claude или Cursor.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Hostinger Mail добавляет работу агента с почтовым архивом</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-05-hostinger-mail</guid>
+  <pubDate>Sat, 05 Dec 2026 19:53:42 +0000</pubDate>
+  <description>По описанию TAAFT, сервис принимает архив писем, а подключённый помощник ищет по переписке и помогает готовить ответы.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Limecube собирает сайт из разговора о бизнесе</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-05-limecube</guid>
+  <pubDate>Sat, 05 Dec 2026 19:53:42 +0000</pubDate>
+  <description>По описанию TAAFT, сервис создаёт черновик сайта с цветами бренда и иллюстрациями, опираясь на ответы пользователя.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Verity помогает командам проверять код, сгенерированный агентами</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-05-verity</guid>
+  <pubDate>Sat, 05 Dec 2026 19:53:42 +0000</pubDate>
+  <description>Инструмент предназначен для контроля качества собственного кода и помогает команде проверять замечания перед выпуском.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Offstage Cloud предоставляет облачный Mac для задач разработки</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-05-offstage-cloud</guid>
+  <pubDate>Sat, 05 Dec 2026 19:53:42 +0000</pubDate>
+  <description>По описанию TAAFT, рабочее окружение позволяет запускать сборки Xcode и работать с графическими приложениями macOS.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>MyCo подсказывает, когда связаться с клиентом</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-05-myco</guid>
+  <pubDate>Sat, 05 Dec 2026 19:53:42 +0000</pubDate>
+  <description>Помощник анализирует рабочий контекст почты и календаря и напоминает о следующем шаге, например о письме клиенту. Повторное упоминание в новом выпуске.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>ZeroClick помогает магазинам работать с покупателями через ИИ-агентов</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-05-zeroclick</guid>
+  <pubDate>Sat, 05 Dec 2026 19:53:42 +0000</pubDate>
+  <description>По описанию TAAFT, сервис помогает сделать ассортимент магазина доступным для поиска и оформления заказов агентами.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Бесплатный инструмент дня: генератор карикатур</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-05-caricature</guid>
+  <pubDate>Sat, 05 Dec 2026 19:53:42 +0000</pubDate>
+  <description>Exaggerated Caricature создаёт стилизованные портреты с намеренно преувеличенными чертами. Бесплатность заявлена в рассылке.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Guitarist Tools помогает разучивать партии из песен</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-05-guitarist-tools</guid>
+  <pubDate>Sat, 05 Dec 2026 19:53:42 +0000</pubDate>
+  <description>Открытый инструмент выделяет гитарную партию на компьютере, а отдельные фрагменты можно замедлить и повторять при разучивании.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Hindsight сохраняет контекст агента между сессиями</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-05-hindsight</guid>
+  <pubDate>Sat, 05 Dec 2026 19:53:42 +0000</pubDate>
+  <description>Открытый проект даёт агенту долговременную память: новый запуск может учитывать заметки и результаты предыдущих, а не начинать с нуля.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Промпт дня: подобрать подарок, когда времени мало</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-05-last-minute-gifts</guid>
+  <pubDate>Sat, 05 Dec 2026 19:53:42 +0000</pubDate>
+  <description>Предложите ИИ учесть интересы получателя, бюджет и оставшееся время, а для каждого варианта указать запасной способ получения. Наличие и сроки проверяйте отдельно.</description>
+  <category>taaft-prompt</category>
+</item>
+<item>
   <title>В новом фильме воссоздали образ Вэла Килмера</title>
   <link>https://newsletter.theresanaiforthat.com/</link>
   <guid isPermaLink="false">taaft-2026-12-04-kilmer-film</guid>
@@ -701,69 +821,5 @@
 <category>taaft-app</category>
 <description>Объединяет работу нескольких кодовых агентов, включая Claude Code и Codex, и позволяет следить за их задачами с телефона.</description>
 </item>
-<item>
-      <title>В коде ChatGPT для Android обнаружены признаки управления смартфоном</title>
-      <link>https://www.androidauthority.com/chatgpt-android-call-text-view-screen-3740765/</link>
-      <guid isPermaLink="false">taaft-2026-11-28-android-control</guid>
-      <pubDate>Sat, 28 Nov 2026 18:08:27 +0000</pubDate>
-      <category>taaft</category>
-      <description>Android Authority обнаружила в приложении строки разрешений на звонки, SMS, чтение экрана и управление воспроизведением. Это свидетельство разработки, а не релиз: сроки и доступность функций не подтверждены.</description>
-    </item>
-<item>
-      <title>Figure демонстрирует адаптацию робота к изменению положения предмета</title>
-      <link>https://newsletter.theresanaiforthat.com/</link>
-      <guid isPermaLink="false">taaft-2026-11-28-figure-apple</guid>
-      <pubDate>Sat, 28 Nov 2026 18:08:27 +0000</pubDate>
-      <category>taaft-device</category>
-      <description>По сообщению TAAFT, гуманоид Figure повторно захватил яблоко после перемещения стола; разработчик утверждает, что управление было автономным и задача не отрабатывалась заранее. Демонстрация не является независимым испытанием или подтверждением коммерческой готовности.</description>
-    </item>
-<item>
-      <title>FaceAge исследует связь внешних признаков старения с прогнозом при онкологии</title>
-      <link>https://aim.mgh.harvard.edu/faceage</link>
-      <guid isPermaLink="false">taaft-2026-11-28-faceage</guid>
-      <pubDate>Sat, 28 Nov 2026 18:08:27 +0000</pubDate>
-      <category>taaft</category>
-      <description>Исследователи разработали модель оценки биологического возраста по фотографии лица и изучили связь результата с выживаемостью онкологических пациентов. Метод не предназначен для самостоятельной диагностики по селфи.</description>
-    </item>
-<item>
-      <title>ИИ-очки Ray-Ban Meta помогают ветеранам с нарушениями зрения</title>
-      <link>https://bva.org/glasses/</link>
-      <guid isPermaLink="false">taaft-2026-11-28-meta-veterans</guid>
-      <pubDate>Sat, 28 Nov 2026 18:08:27 +0000</pubDate>
-      <category>taaft-device</category>
-      <description>В рамках действующей программы в США ветеранам предоставляют серийные очки с голосовым описанием объектов и чтением текста, а также обучение. Заявленный масштаб программы — 130 тысяч получателей; новые заявки сейчас попадают в лист ожидания.</description>
-    </item>
-<item>
-      <title>CLI-Anything предлагает текстовые интерфейсы для кодовых агентов</title>
-      <link>https://newsletter.theresanaiforthat.com/</link>
-      <guid isPermaLink="false">taaft-2026-11-28-cli-anything</guid>
-      <pubDate>Sat, 28 Nov 2026 18:08:27 +0000</pubDate>
-      <category>taaft</category>
-      <description>По описанию TAAFT, открытый проект позволяет агентам работать с существующими приложениями через команды вместо имитации кликов. Поддержку конкретных приложений и безопасность операций необходимо проверять отдельно.</description>
-    </item>
-<item>
-      <title>Hyper3D предлагает генерацию и частичное редактирование 3D-моделей</title>
-      <link>https://newsletter.theresanaiforthat.com/</link>
-      <guid isPermaLink="false">taaft-2026-11-28-hyper3d</guid>
-      <pubDate>Sat, 28 Nov 2026 18:08:27 +0000</pubDate>
-      <category>taaft</category>
-      <description>По описанию TAAFT, инструмент создаёт трёхмерные объекты по тексту или изображениям и позволяет изменять отдельные части модели. Пригодность геометрии для производства или печати требует проверки.</description>
-    </item>
-<item>
-      <title>remio помогает искать ответы в личной коллекции материалов</title>
-      <link>https://newsletter.theresanaiforthat.com/</link>
-      <guid isPermaLink="false">taaft-2026-11-28-remio</guid>
-      <pubDate>Sat, 28 Nov 2026 18:08:27 +0000</pubDate>
-      <category>taaft</category>
-      <description>По описанию TAAFT, сервис объединяет сохранённые заметки и статьи для ответов на вопросы по их содержанию. Перед загрузкой рабочих документов стоит проверить условия хранения и обработки данных.</description>
-    </item>
-<item>
-      <title>Промпт дня: изучить тему и объяснить её своими словами</title>
-      <link>https://newsletter.theresanaiforthat.com/</link>
-      <guid isPermaLink="false">taaft-2026-11-28-prompt-teach-back</guid>
-      <pubDate>Sat, 28 Nov 2026 18:08:27 +0000</pubDate>
-      <category>taaft-prompt</category>
-      <description>Сценарий предлагает изучать материал небольшими порциями, затем самостоятельно объяснять его модели и получать обратную связь по пробелам. Правильность объяснений ИИ следует сверять с учебными источниками.</description>
-    </item>
   </channel>
 </rss>
