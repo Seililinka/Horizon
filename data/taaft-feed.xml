@@ -6,6 +6,118 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
 <item>
+  <title>Сэм Альтман прогнозирует ускорение научных открытий</title>
+  <link>https://www.youtube.com/watch?v=oXqDllZfe5g</link>
+  <guid isPermaLink="false">taaft-2026-12-07-altman</guid>
+  <pubDate>Mon, 07 Dec 2026 22:25:01 +0000</pubDate>
+  <description>В интервью a16z глава OpenAI предположил, что коллективы из тысяч агентов смогут существенно ускорить исследования. Сжатие столетий научного прогресса до года — прогноз, а не доказанный результат.</description>
+  <category>taaft</category>
+</item>
+<item>
+  <title>REK: соревнования гуманоидных роботов</title>
+  <link>https://www.youtube.com/watch?v=LxiPE6gcVyY</link>
+  <guid isPermaLink="false">taaft-2026-12-07-rek</guid>
+  <pubDate>Mon, 07 Dec 2026 22:25:01 +0000</pubDate>
+  <description>На демонстрации роботы управлялись людьми, а ИИ отвечал за баланс и исполнение движений. Это испытание устойчивости, а не автономные поединки.</description>
+  <category>taaft</category>
+</item>
+<item>
+  <title>TAAFT о применении ChatGPT при поиске диагноза</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-07-chatgpt-diagnosis</guid>
+  <pubDate>Mon, 07 Dec 2026 22:25:01 +0000</pubDate>
+  <description>Редакция пересказывает случай, когда чат-бот подсказал гипотезу о синдроме фиксированного спинного мозга, которую затем проверил нейрохирург. Единичный случай не доказывает диагностическую надёжность ИИ.</description>
+  <category>taaft</category>
+</item>
+<item>
+  <title>Месяц бытовых задач с ИИ-агентом</title>
+  <link>https://www.youtube.com/watch?v=YkSK3-855xU</link>
+  <guid isPermaLink="false">taaft-2026-12-07-bbc-agent</guid>
+  <pubDate>Mon, 07 Dec 2026 22:25:01 +0000</pubDate>
+  <description>Журналист BBC делегировал агенту планирование питания, обработку писем и бытовые поручения. Эксперимент показал пользу автоматизации, но также необходимость контроля доступа и решений.</description>
+  <category>taaft</category>
+</item>
+<item>
+  <title>Clueso AI: видео из рабочих материалов</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-07-clueso</guid>
+  <pubDate>Mon, 07 Dec 2026 22:25:01 +0000</pubDate>
+  <description>Создаёт оформленные видеоролики из записей экрана, презентаций и документов; повторное редакционное упоминание.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Collate: диалог с PDF</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-07-collate</guid>
+  <pubDate>Mon, 07 Dec 2026 22:25:01 +0000</pubDate>
+  <description>По описанию TAAFT, поддерживает последовательные вопросы по целому PDF и выбор облачной либо локальной модели на Mac.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>BodyType Report: подбор образа</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-07-bodytype</guid>
+  <pubDate>Mon, 07 Dec 2026 22:25:01 +0000</pubDate>
+  <description>Оценивает пропорции по измерениям и визуализирует варианты причёсок на фотографии пользователя.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>RevaultAI: планирование ИИ-фильмов</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-07-revaultai</guid>
+  <pubDate>Mon, 07 Dec 2026 22:25:01 +0000</pubDate>
+  <description>Помогает составлять покадровый план и, по заявлению сервиса, объясняет неудачные генерации и предлагает исправления промптов.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>SajuWorlds: создание детских игр</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-07-sajuworlds</guid>
+  <pubDate>Mon, 07 Dec 2026 22:25:01 +0000</pubDate>
+  <description>Превращает описание ребёнка в интерактивную игру; заявлен родительский просмотр запросов и ответов.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Foresight 2027: исследование цитирования в ИИ-поиске</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-07-foresight</guid>
+  <pubDate>Mon, 07 Dec 2026 22:25:01 +0000</pubDate>
+  <description>В редакционной подборке анонсировано бесплатное онлайн-мероприятие 8 декабря о том, какие материалы цитируют ИИ-сервисы. Это мероприятие, а не приложение; результаты пока не проверены.</description>
+  <category>taaft</category>
+</item>
+<item>
+  <title>Бесплатный инструмент: Detailed Black Vector</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-07-black-vector</guid>
+  <pubDate>Mon, 07 Dec 2026 22:25:01 +0000</pubDate>
+  <description>Генерирует контрастные чёрно-белые иллюстрации по описанию. Бесплатность и коммерческое использование заявлены рассылкой.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Open Source: NeonClipping</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-07-neonclipping</guid>
+  <pubDate>Mon, 07 Dec 2026 22:25:01 +0000</pubDate>
+  <description>Нарезает длинные видео на вертикальные клипы с подписями, заголовками и вступительными фразами.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Open Source: Sculta</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-07-sculta</guid>
+  <pubDate>Mon, 07 Dec 2026 22:25:01 +0000</pubDate>
+  <description>Предоставляет агенту движок для построения простых трёхмерных деталей по инструкциям с последующим экспортом для проектирования или печати.</description>
+  <category>taaft-app</category>
+</item>
+<item>
+  <title>Промпт дня: отказ без чувства вины</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-07-prompt-no</guid>
+  <pubDate>Mon, 07 Dec 2026 22:25:01 +0000</pubDate>
+  <description>Помогает сформулировать доброжелательный отказ, альтернативное предложение и ответ на давление с учётом отношений и обстоятельств. Формулировки следует адаптировать к реальному собеседнику.</description>
+  <category>taaft-prompt</category>
+</item>
+<item>
   <title>RADAR: ИИ выявляет рак почки на КТ без контраста</title>
   <link>https://www.nature.com/articles/s44360-026-00223-w</link>
   <guid isPermaLink="false">taaft-2026-12-06-kidney</guid>
@@ -700,118 +812,6 @@
 <pubDate>Tue, 01 Dec 2026 19:54:48 +0000</pubDate>
 <category>taaft-prompt</category>
 <description>ИИ уточняет сложную цель, предлагает подходы специалистов из трёх разных областей и составляет недельный план. Применимость рекомендаций нужно проверять самостоятельно.</description>
-</item>
-<item>
-<title>Anthropic откладывает обучение следующей модели Claude</title>
-<link>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</link>
-<guid isPermaLink="false">taaft-2026-11-30-anthropic-pause</guid>
-<pubDate>Mon, 30 Nov 2026 20:16:35 +0000</pubDate>
-<category>taaft</category>
-<description>Дарио Амодеи сообщил о переносе начала предобучения минимум на шесть недель и экспериментальной 14-дневной паузе перед использованием новых передовых моделей для развития следующих поколений. Причина — усиление безопасности и контроля поведения моделей.</description>
-</item>
-<item>
-<title>ESP-Mosaico: гаджет, программируемый через диалог</title>
-<link>https://mosaico.ai/en</link>
-<guid isPermaLink="false">taaft-2026-11-30-mosaico</guid>
-<pubDate>Mon, 30 Nov 2026 20:16:35 +0000</pubDate>
-<category>taaft-device</category>
-<description>Модульная плата с экраном использует агент ESP-Claw для создания и запуска приложений по текстовому описанию. Устройство представлено в официальном магазине; фактические сроки поставки не проверены.</description>
-</item>
-<item>
-<title>Скрытые предпочтения ИИ передаются через числовые данные</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-11-30-subliminal-cats</guid>
-<pubDate>Mon, 30 Nov 2026 20:16:35 +0000</pubDate>
-<category>taaft</category>
-<description>По описанию исследования в TAAFT, обучение на числах от модели с предпочтением кошек изменило выбор изображений другой системы. Эффект не распространился на все типы предпочтений; точный препринт независимо не подтверждён.</description>
-</item>
-<item>
-<title>EchoMotion: часы отслеживают движения всего тела</title>
-<link>https://news.cornell.edu/index.php/stories/2026/11/researchers-track-whole-body-movement-just-smartwatch</link>
-<guid isPermaLink="false">taaft-2026-11-30-echomotion</guid>
-<pubDate>Mon, 30 Nov 2026 20:16:35 +0000</pubDate>
-<category>taaft-device</category>
-<description>Исследовательская система Cornell использует динамик и микрофон обычных часов для ультразвукового зондирования, а нейросеть оценивает положение 12 точек тела. Это прототип, а не доступная всем функция часов.</description>
-</item>
-<item>
-<title>Planable: согласование публикаций</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-11-30-planable</guid>
-<pubDate>Mon, 30 Nov 2026 20:16:35 +0000</pubDate>
-<category>taaft-app</category>
-<description>Помещает подготовленные ИИ посты в календарь соцсетей как черновики для утверждения человеком.</description>
-</item>
-<item>
-<title>TroveBrief: конспекты видеозвонков</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-11-30-trovebrief</guid>
-<pubDate>Mon, 30 Nov 2026 20:16:35 +0000</pubDate>
-<category>taaft-app</category>
-<description>По описанию TAAFT, записывает содержание встреч с компьютера без подключения бота к звонку и выделяет задачи. Участников следует уведомлять о записи.</description>
-</item>
-<item>
-<title>Fello AI: модели и офисные файлы</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-11-30-fello-ai</guid>
-<pubDate>Mon, 30 Nov 2026 20:16:35 +0000</pubDate>
-<category>taaft-app</category>
-<description>Объединяет несколько моделей в приложении для Mac и iPhone и, по описанию рассылки, создаёт файлы PowerPoint и Excel по запросу.</description>
-</item>
-<item>
-<title>PlotStudio AI: анализ таблиц</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-11-30-plotstudio-ai</guid>
-<pubDate>Mon, 30 Nov 2026 20:16:35 +0000</pubDate>
-<category>taaft-app</category>
-<description>По описанию TAAFT, отвечает на вопросы по загруженной таблице и строит интерактивные графики на компьютере пользователя.</description>
-</item>
-<item>
-<title>Clueso: видеоинструкции из записи экрана</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-11-30-clueso</guid>
-<pubDate>Mon, 30 Nov 2026 20:16:35 +0000</pubDate>
-<category>taaft-app</category>
-<description>Преобразует черновые записи экрана или слайды в обучающие ролики со сценарием и синтезированной озвучкой, а также текстовые инструкции.</description>
-</item>
-<item>
-<title>The SEO Agent: статьи для поискового продвижения</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-11-30-seo-agent</guid>
-<pubDate>Mon, 30 Nov 2026 20:16:35 +0000</pubDate>
-<category>taaft-app</category>
-<description>По описанию рассылки, готовит статьи на основе поисковых данных, сверяет утверждения с источниками и ожидает согласования перед публикацией.</description>
-</item>
-<item>
-<title>Roast Generator: бесплатный генератор шуток</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-11-30-roast-generator</guid>
-<pubDate>Mon, 30 Nov 2026 20:16:35 +0000</pubDate>
-<category>taaft-app</category>
-<description>Создаёт шуточные подколы о людях, событиях и массовой культуре; рассылка указывает на бесплатное использование.</description>
-</item>
-<item>
-<title>OpenWorker: открытый настольный агент</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-11-30-openworker</guid>
-<pubDate>Mon, 30 Nov 2026 20:16:35 +0000</pubDate>
-<category>taaft-app</category>
-<description>По описанию TAAFT, приложение от Эндрю Ына для Mac и Windows анализирует файлы и готовит отчёты, запрашивая согласие перед действиями.</description>
-</item>
-<item>
-<title>AutoClip: открытый инструмент нарезки видео</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-11-30-autoclip</guid>
-<pubDate>Mon, 30 Nov 2026 20:16:35 +0000</pubDate>
-<category>taaft-app</category>
-<description>По описанию рассылки, локально превращает длинные записи в короткие ролики с обложками и подписями для соцсетей.</description>
-</item>
-<item>
-<title>Промпт дня: превратить навыки в дополнительный доход</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-11-30-prompt-extra-income</guid>
-<pubDate>Mon, 30 Nov 2026 20:16:35 +0000</pubDate>
-<category>taaft-prompt</category>
-<description>ИИ уточняет навыки, свободное время и востребованность опыта, предлагает варианты заработка и план поиска первого клиента. Спрос и финансовые прогнозы нужно проверять самостоятельно.</description>
 </item>
   </channel>
 </rss>
