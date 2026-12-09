@@ -5,7 +5,7 @@ from email.utils import parsedate_to_datetime
 from hashlib import sha256
 from html import escape, unescape
 import re
-from urllib.parse import urlsplit, quote
+from urllib.parse import urlsplit, quote, urlunsplit
 from xml.etree import ElementTree as ET
 from scripts.ailina_postprocess import parse_stories, title_key, normalized_url
 
@@ -29,6 +29,20 @@ def rubric_for(category,title):
         if re.match(r"(?i)^(бесплатный инструмент|free tool)\s*:",title):
             return "Бесплатные инструменты"
     return RUBRICS.get(category,"Новости")
+
+def newsletter_image(value):
+    """Only shared Beehiiv editorial assets, without recipient or tracking data."""
+    try:
+        p = urlsplit(unescape(value.strip()))
+        if p.scheme != "https" or p.netloc != "media.beehiiv.com":
+            return ""
+        # Strictly accept public asset paths, not tracking or redirect endpoints.
+        # Keep only ordinary image filenames and UUID-shaped asset directories.
+        if not re.fullmatch(r"/(?:cdn-cgi/image/[A-Za-z0-9=,_.-]+/)?uploads/asset/file/[0-9a-fA-F-]{36}/[A-Za-z0-9_.%~-]+\.(?:jpe?g|png|webp|gif|avif)", p.path, re.I):
+            return ""
+        return urlunsplit(("https","media.beehiiv.com",p.path,"",""))
+    except (ValueError, AttributeError):
+        return ""
 
 def complete_newsletter(raw, feed, now, previous=()):
     rows = []
@@ -54,7 +68,8 @@ def complete_newsletter(raw, feed, now, previous=()):
             position = int(item.findtext("position",str(index)))
         except ValueError:
             position = index
-        rows.append((stamp,title,desc,link,guid,rubric,position))
+        image = newsletter_image(item.findtext("image", ""))
+        rows.append((stamp,title,desc,link,guid,rubric,position,image))
     if not rows:
         return raw
     past = [s for body in previous for s in parse_stories(body) if s.taaft]
@@ -73,7 +88,7 @@ def complete_newsletter(raw, feed, now, previous=()):
     seen = set()
     seen_guids = set()
     used = set()
-    for stamp,title,desc,link,guid,rubric,position in sorted(selected,key=lambda row:(-row[0].timestamp(),row[6])):
+    for stamp,title,desc,link,guid,rubric,position,image in sorted(selected,key=lambda row:(-row[0].timestamp(),row[6])):
         day = stamp.date().isoformat()
         anchor = "item-taaft-" + sha256(guid.encode()).hexdigest()[:18]
         product = re.sub(r"(?i)^(open source|бесплатный инструмент|free tool)\s*:\s*","",title)
@@ -93,12 +108,13 @@ def complete_newsletter(raw, feed, now, previous=()):
         score = match.score if match else "без оценки"
         preview = re.search(r'<div class="ailina-preview-data" data-image="[^"]*"></div>',match.text) if match else None
         practical = re.search(r"(?m)^\*\*Практичность:\*\* [\d.]+/10",match.text) if match else None
+        preview_html = ('<div class="ailina-preview-data" data-image="' + escape(image, quote=True) + '"></div>') if image else (preview[0] if preview else "")
         label = escape(title).replace("[","&#91;").replace("]","&#93;")
         url = quote(link,safe=":/?&=%#@!$*+,;~-._")
         # Keep source-authored Russian paraphrase, never substitute a generated
         # English title, and do not fabricate an analysis score.
         block = (f'<a id="{anchor}"></a>\n### [{label}]({url}) ⭐️ {score}\n\n'
-                 + (preview[0]+"\n\n" if preview else "")
+                 + (preview_html+"\n\n" if preview_html else "")
                  + f'{escape(desc)}\n\nrss · TAAFT · {stamp:%b %d, %H:%M}\n\n'
                  + f'**Рубрика TAAFT:** {rubric}\n\n**Выпуск TAAFT:** {day}\n\n'
                  + f'**Порядок TAAFT:** {position}\n\n'
