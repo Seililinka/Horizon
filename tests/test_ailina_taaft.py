@@ -58,3 +58,19 @@ def test_same_app_in_new_edition_is_not_lost():
     updated = complete_newsletter(RAW,new_feed,tomorrow,[older])
     assert len(items(updated)) == 2
     assert all(s["newsletter_day"]=="2026-11-30" for s in items(updated))
+
+
+def test_newsletter_image_removes_tracking_and_preserves_mapping():
+    from scripts.ailina_taaft import newsletter_image
+    from scripts.ailina_editorial import items
+    asset = "https://media.beehiiv.com/uploads/asset/file/f48a953c-74a6-423d-ac22-8f73a7e1f44e/example.jpg"
+    assert newsletter_image(asset + "?t=tracking#private") == asset
+    assert not newsletter_image("https://link.mail.beehiiv.com/ss/o/secret")
+    assert not newsletter_image("https://media.beehiiv.com.example.org/uploads/asset/file/f48a953c-74a6-423d-ac22-8f73a7e1f44e/example.jpg")
+    assert not newsletter_image("https://media.beehiiv.com/redirect?to=private")
+    feed = FEED.replace("<category>taaft-device</category>", "<category>taaft-device</category><image>" + asset + "?t=tracking</image>")
+    result = complete_newsletter(RAW, feed, NOW)
+    assert asset in result
+    assert "?t=tracking" not in result
+    assert [s["image"] for s in items(result) if s["rubric"] == "Устройства с ИИ"] == [asset]
+    assert complete_newsletter(result, feed, NOW) == result
