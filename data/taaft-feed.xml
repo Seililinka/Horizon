@@ -12,6 +12,7 @@
   <pubDate>Tue, 08 Dec 2026 19:55:01 +0000</pubDate>
   <description>Google выпустила модель с редактированием отдельных объектов, разделением изображения на слои и поддержкой прозрачности. Доступность и лимиты зависят от продукта и тарифа.</description>
   <category>taaft</category>
+  <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/f48a953c-74a6-423d-ac22-8f73a7e1f44e/Nano_Banana_3_GD.jpg</image>
 </item>
 <item>
   <title>Nuv1: настольный цифровой питомец</title>
@@ -20,6 +21,7 @@
   <pubDate>Tue, 08 Dec 2026 19:55:01 +0000</pubDate>
   <description>По описанию TAAFT, устройство реагирует на прикосновения и движения, а история взаимодействий меняет его поведение. Статус продаж и применение конкретной ИИ-модели не подтверждены.</description>
   <category>taaft-device</category>
+  <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/f34db55e-055c-4b58-a1e6-2405a2732b42/Nuv1.jpg</image>
 </item>
 <item>
   <title>Hiraia: автономный ИИ-репетитор</title>
@@ -28,6 +30,7 @@
   <pubDate>Tue, 08 Dec 2026 19:55:01 +0000</pubDate>
   <description>Бесплатное Android-приложение предлагает карточки и тесты по естественным наукам без интернета, а на более мощных телефонах генерирует новые материалы. Улучшение результатов двух классов заявлено проектом и не доказывает причинность.</description>
   <category>taaft</category>
+  <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/92bd1b11-5700-4dde-8c7c-22880eab7acd/Hiraia.jpg</image>
 </item>
 <item>
   <title>YouTube меняет правила для ИИ-музыки</title>
@@ -36,6 +39,7 @@
   <pubDate>Tue, 08 Dec 2026 19:55:01 +0000</pubDate>
   <description>По сообщению TAAFT, платформа вводит маркировку ИИ-музыки, приоритет человеческого творчества и исключение полностью синтетических треков из выплат по подписке; также описан поиск имитаций голосов артистов. Детали политики независимо не подтверждены.</description>
   <category>taaft</category>
+  <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/00054f9a-7e9a-4869-993e-e5e8357ea1c4/Warm_Dusk_Studio_Session.jpg</image>
 </item>
 <item>
   <title>AI Santa Photos: праздничные фотографии</title>
@@ -92,6 +96,7 @@
   <pubDate>Tue, 08 Dec 2026 19:55:01 +0000</pubDate>
   <description>Создаёт контрастные чёрно-белые портреты с выразительным освещением; бесплатность и коммерческое использование заявлены рассылкой.</description>
   <category>taaft-app</category>
+  <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/4456697d-97a3-4b48-bfea-be4bd711c9dc/Dark_Mood.jpg</image>
 </item>
 <item>
   <title>Open Source: OpenFile</title>
@@ -116,6 +121,7 @@
   <pubDate>Tue, 08 Dec 2026 19:55:01 +0000</pubDate>
   <description>Составляет недельный план занятий с упражнениями и ежедневной проверкой знаний с учётом доступного времени. Реалистичность цели и качество тестов нужно оценивать самостоятельно.</description>
   <category>taaft-prompt</category>
+  <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/df150330-24af-4a2c-ab5e-9b489a0395d1/Prompt_of_the_Day_87903780243.jpg</image>
 </item>
 <item>
   <title>Сэм Альтман прогнозирует ускорение научных открытий</title>
