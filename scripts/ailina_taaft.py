@@ -71,15 +71,17 @@ def complete_newsletter(raw, feed, now, previous=()):
         return raw
     url_counts = Counter((row[0],normalized_url(row[3])) for row in selected)
     seen = set()
+    seen_guids = set()
     used = set()
     for stamp,title,desc,link,guid,rubric,position in sorted(selected,key=lambda row:(-row[0].timestamp(),row[6])):
         day = stamp.date().isoformat()
         anchor = "item-taaft-" + sha256(guid.encode()).hexdigest()[:18]
         product = re.sub(r"(?i)^(open source|бесплатный инструмент|free tool)\s*:\s*","",title)
         identity = (day,title_key(product.split(":",1)[0] if rubric in APP_RUBRICS else product))
-        if identity in seen:
+        if identity in seen or guid in seen_guids:
             continue
         seen.add(identity)
+        seen_guids.add(guid)
         key = normalized_url(link)
         canonical = next((s for s in existing if s.anchor==anchor and newsletter_date(s)),None)
         match = canonical or next((s for s in existing if s.anchor not in used and
