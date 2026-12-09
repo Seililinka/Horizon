@@ -4,7 +4,8 @@ from datetime import date
 from html import escape, unescape
 import re
 from urllib.parse import urlsplit
-from scripts.ailina_postprocess import parse_stories, TITLE
+from scripts.ailina_postprocess import parse_stories, TITLE, normalized_url, title_key
+from scripts.ailina_taaft import newsletter_date, APP_RUBRICS
 from scripts.ailina_previews import MARKER
 
 CATS = ("Модели", "Агенты", "Исследования", "Инструменты", "Бизнес", "Другое")
@@ -65,11 +66,13 @@ def items(raw):
         tail = MARKER.sub("", tail).strip()
         tail = re.sub(r'<div class="ailina-preview-data" data-image="[^"]*"></div>', "", tail).strip()
         excerpt = next((p.strip() for p in re.split(r"\n\s*\n", tail) if p.strip() and not p.strip().startswith(("*", "<", "rss ·", "telegram ·", "github ·", "hackernews ·", "reddit ·"))), "")
-        summary = re.sub(r"[*\x60]", "", excerpt)
-        out.append(dict(anchor=s.anchor,title=s.title,url=url,source=source,score=s.score,
+        summary = unescape(re.sub(r"[*\x60]", "", excerpt))
+        out.append(dict(anchor=s.anchor,title=unescape(s.title),url=url,source=source,score=s.score,
                         rank=float(s.score.split("/")[0]) if s.score.endswith("/10") else -1, practical=practical[1] if practical else "",
                         cat=category(s,source),taaft=s.taaft,
                         rubric=taaft_rubric(s),
+                        newsletter_day=newsletter_date(s),
+                        order=int(pos[1]) if (pos := re.search(r"(?m)^\*\*Порядок TAAFT:\*\*\s*(\d+)", s.text)) else len(out),
                         image=safe_url(image[1],True) if image else "",
                         summary=summary,body=tail))
     return out
@@ -104,8 +107,60 @@ def story_card(s, render_md, featured=False):
 <details><summary>Подробнее и практическое применение</summary><div class="detail">{render_md(s['body'])}</div></details>
 </div></article>"""
 
+
+def app_row(s):
+    href = esc(s["url"])
+    host = urlsplit(s["url"]).hostname
+    link = f'<a href="{href}" target="_blank" rel="noopener noreferrer">{esc(s["title"])} ↗</a>' if href and host != "newsletter.theresanaiforthat.com" else esc(s["title"])
+    img = f'<figure class="cover app-icon"><img src="{esc(s["image"])}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></figure>' if s["image"] else ""
+    return f'<li class="story app-row" id="{esc(s["anchor"])}" data-cat="{esc(s["cat"])}" data-taaft="1">{img}<div class="app-text"><h3>{link}</h3><p class="excerpt">{esc(s["summary"])}</p></div></li>'
+
+def newsletter(stories, render_md):
+    if not stories:
+        return ""
+    editions = {}
+    for s in stories:
+        editions.setdefault(s["newsletter_day"] or "Архивный выпуск", []).append(s)
+    result = []
+    for i,(day, entries) in enumerate(sorted(editions.items(),reverse=True)):
+        entries.sort(key=lambda s:s["order"])
+        day_label = date.fromisoformat(day).strftime("%d.%m.%Y") if re.fullmatch(r"\d{4}-\d{2}-\d{2}",day) else day
+        suffix = "" if i==0 else f"-{i}"
+        blocks = []
+        for ident,label,rubric in (("news","Новости","Новости"),("devices","Устройства с ИИ","Устройства с ИИ")):
+            chosen = [s for s in entries if s["rubric"]==rubric]
+            if chosen:
+                blocks.append(f'<div id="{ident}{suffix}" class="newsletter-rubric"><h3 class="rubric-title">{label} <small>{len(chosen)}</small></h3><div class="cards">{"".join(story_card(s,render_md) for s in chosen)}</div></div>')
+        apps = [s for s in entries if s["rubric"] in APP_RUBRICS]
+        if apps:
+            lists = []
+            for rubric,label in (("Приложения и инструменты","Рекомендуемые приложения"),("Бесплатные инструменты","Бесплатные инструменты"),("Open source","Открытый код")):
+                chosen = [s for s in apps if s["rubric"]==rubric]
+                if chosen:
+                    lists.append(f'<h4>{label}</h4><ul class="app-list">{"".join(app_row(s) for s in chosen)}</ul>')
+            blocks.append(f'<div id="apps{suffix}" class="newsletter-rubric app-block"><h3 class="rubric-title">Подборка приложений <small>{len(apps)}</small></h3>{"".join(lists)}</div>')
+        prompts = [s for s in entries if s["rubric"]=="Промпт дня"]
+        if prompts:
+            blocks.append(f'<div id="prompts{suffix}" class="newsletter-rubric"><h3 class="rubric-title">Промпт дня</h3><div class="cards">{"".join(story_card(s,render_md) for s in prompts)}</div></div>')
+        other = [s for s in entries if s["rubric"] not in APP_RUBRICS|{"Новости","Устройства с ИИ","Промпт дня"}]
+        if other:
+            blocks.append('<div class="newsletter-rubric"><h3 class="rubric-title">Другие материалы</h3><div class="cards">'+''.join(story_card(s,render_md) for s in other)+'</div></div>')
+        result.append(f'<div class="newsletter-edition"><div class="edition-head"><h3>{esc(day_label)}</h3><span>{len(entries)} материалов</span></div>{"".join(blocks)}</div>')
+    return '<section id="taaft" class="editorial-section newsletter"><div class="section-head"><div><h2>TAAFT · Главное из рассылки</h2><p>Все редакционные позиции на русском, по датам и рубрикам.</p></div></div>'+''.join(result)+'</section>'
+
+
 def page(name, raw, posts, issue_url, render_md):
     stories = items(raw)
+    canonical = [s for s in stories if s["taaft"] and s["newsletter_day"]]
+    if canonical:
+        # The canonical RSS edition is the source of truth. Original generated
+        # analyses remain intact in archive.json, but not duplicated on screen.
+        stories = [s for s in stories if not s["taaft"] or s["newsletter_day"]]
+    taaft = [s for s in stories if s["taaft"]]
+    taaft_urls = {normalized_url(s["url"]) for s in taaft if normalized_url(s["url"])}
+    taaft_titles = {title_key(s["title"]) for s in taaft}
+    stories = [s for s in stories if s["taaft"] or
+               (normalized_url(s["url"]) not in taaft_urls and title_key(s["title"]) not in taaft_titles)]
     latest = max((key for key in posts if "-summary-" in key), default=name)
     omitted = 0
     if name == latest:
@@ -117,13 +172,9 @@ def page(name, raw, posts, issue_url, render_md):
     ranked = sorted(stories,key=lambda s:(s["rank"],float(s["practical"].split("/")[0]) if s["practical"] else 0),reverse=True)
     top = [s for s in ranked if not s["taaft"]][:5]
     top_ids = {s["anchor"] for s in top}
-    rest = [s for s in stories if s["anchor"] not in top_ids]
+    rest = [s for s in stories if s["anchor"] not in top_ids and not s["taaft"]]
     # Every story is rendered exactly once. Sections are editorial tags, not inferred trends.
     sections = [
-        ("taaft","TAAFT · Новости","Все редакционные новости из рассылки",lambda s:s["taaft"] and s["rubric"]=="Новости"),
-        ("devices","TAAFT · AI Devices","Устройства и гаджеты с ИИ",lambda s:s["taaft"] and s["rubric"]=="Устройства с ИИ"),
-        ("apps","TAAFT · AI Apps","Полный список приложений и инструментов из рассылки",lambda s:s["taaft"] and s["rubric"]=="Приложения и инструменты"),
-        ("prompts","TAAFT · Prompt of the Day","Практические сценарии",lambda s:s["taaft"] and s["rubric"]=="Промпт дня"),
         ("research","Must Read","Исследования и научные материалы",lambda s:s["cat"]=="Исследования"),
         ("toolbox","AI Toolbox","Инструменты и практические материалы",lambda s:s["cat"]=="Инструменты"),
         ("feed","AI Signals","Другие события и публикации выпуска",lambda s:True),
@@ -152,9 +203,9 @@ def page(name, raw, posts, issue_url, render_md):
     high = sum(s["rank"]>=7 for s in stories)
     body = f"""<div class="issue-kicker"><span>AI INTELLIGENCE / ЕЖЕДНЕВНАЯ РЕДАКЦИЯ</span><time datetime="{name[:10]}">{date_label} · {edition}</time></div>
 <div class="stats"><div><small>Материалов в выпуске</small><b>{len(stories)}</b></div><div><small>Значимость от 7/10</small><b>{high}</b></div><div><small>Из TAAFT</small><b>{taaft_count}</b></div><div><small>Источников в выпуске</small><b>{len(source_counts)}</b></div></div>
-<div class="layout"><div class="primary"><div class="heading"><h1>Главные сигналы ИИ</h1><p>Модели, исследования, продукты и практика — по материалам выпуска за {date_label}.</p></div>
+<div class="layout"><div class="primary"><div class="heading"><h1>Ежедневный ИИ-радар</h1><p>Модели, исследования, продукты и практика — по материалам выпуска за {date_label}.</p></div>
 <div class="filterbar"><label for="search">Поиск по выпуску</label><input id="search" type="search" placeholder="Тема, заголовок, источник…"><div class="filters"><button type="button" data-filter="all" aria-pressed="true">Все</button>{filters}<button type="button" data-filter="taaft">TAAFT</button></div><p id="result-count" role="status"></p></div>
-<section id="signals" class="editorial-section"><div class="top-grid">{top_html}</div></section>{''.join(groups)}</div>
+{newsletter(taaft,render_md)}<section id="signals" class="editorial-section"><div class="section-head"><div><h2>Главные сигналы ИИ</h2><p>Лучшие материалы других источников</p></div></div><div class="top-grid">{top_html}</div></section>{''.join(groups)}</div>
 <aside><section class="sidebox"><h2>Микс источников</h2><p>Количество отобранных материалов по источникам.</p>{breakdown}</section>
 <section class="sidebox"><h2>О выпуске</h2><p>Оценки значимости и практичности формируются при анализе новостей. Рубрики интерфейса определяются по заголовкам и темам.</p><p>Сбор начинается в 08:00 МСК. Публикация — после обработки.</p><p>Изображения — из метаданных источников, если они доступны.</p></section>
 <section id="archive" class="sidebox"><h2>Архив</h2>{''.join(archives)}</section></aside></div>"""

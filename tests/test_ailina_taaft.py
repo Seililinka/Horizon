@@ -21,7 +21,9 @@ def test_full_newsletter_does_not_fabricate_scores_or_duplicate():
     html = page(key, updated, {key: updated}, lambda _: "/issue.html", lambda _: "")
     assert html.count('class="story ') == 2
     assert "Без оценки ИИ" in html
-    assert "AI Devices" in html and "AI Apps" in html
+    assert "Устройства с ИИ" in html and "Подборка приложений" in html
+    assert html.count('class="app-list"') == 1
+    assert "29.11.2026" in html
 
 def test_current_arxiv_is_at_most_three_and_taaft_is_exempt():
     stories = []
@@ -34,3 +36,25 @@ def test_current_arxiv_is_at_most_three_and_taaft_is_exempt():
     assert html.count('class="story ') == 4
     assert "Newsletter paper" in html
     assert "Research 4" not in html
+
+
+def test_full_current_edition_wins_over_legacy_analysis_and_other_sources():
+    legacy = RAW + '<a id="item-legacy"></a>\n### [Duplicate English headline](https://example.org/app) ⭐️ 6/10\n\nOld AI text.\n\nrss · TAAFT · Nov 29, 19:00\n\n---\n'
+    legacy += '<a id="item-other"></a>\n### [Same app](https://example.org/app) ⭐️ 8/10\n\nAnother source.\n\nrss · Blog · Nov 29, 19:00\n\n---\n'
+    updated = complete_newsletter(legacy, FEED, NOW)
+    key = "2026-11-30-summary-ru.md"
+    html = page(key,updated,{key:updated},lambda _:"/issue.html",lambda _:"")
+    assert "Duplicate English headline" not in html
+    assert "Same app" not in html
+    assert "Новое приложение" in html
+    assert html.count('class="story app-row"') == 1
+    assert "Duplicate English headline" in updated
+    assert complete_newsletter(updated,FEED,NOW)==updated
+
+def test_same_app_in_new_edition_is_not_lost():
+    older = complete_newsletter(RAW,FEED,NOW)
+    new_feed = FEED.replace("Sun, 29 Nov 2026","Mon, 30 Nov 2026").replace("app-1","app-2").replace("device-1","device-2")
+    tomorrow = datetime(2026,12,1,5,tzinfo=timezone.utc)
+    updated = complete_newsletter(RAW,new_feed,tomorrow,[older])
+    assert len(items(updated)) == 2
+    assert all(s["newsletter_day"]=="2026-11-30" for s in items(updated))

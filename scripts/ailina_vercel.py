@@ -152,6 +152,11 @@ def render(posts):
     if latest[:10] == now.date().isoformat():
         previous = [body for name, body in posts.items() if name[:10] < latest[:10]]
         posts[latest] = complete_newsletter(posts[latest], (ROOT / "data/taaft-feed.xml").read_text(encoding="utf-8"), now, previous)
+    # Translate English fallback titles/summaries only in the current issue.
+    if latest[:10] == now.date().isoformat() and os.environ.get("VERCEL_ENV") == "production" and os.environ.get("DEEPSEEK_API_KEY"):
+        from scripts.ailina_translate import translate_english, deepseek_translator
+        config = json.loads((ROOT / "data/config.ailina.json").read_text(encoding="utf-8"))
+        posts[latest] = translate_english(posts[latest], deepseek_translator(os.environ["DEEPSEEK_API_KEY"].strip(), config["ai"]["model"]))
     # Preserve all existing source images and attempt missing publisher metadata.
     from scripts.ailina_postprocess import parse_stories
     posts[latest], count, found = add_previews(posts[latest], limit=len(parse_stories(posts[latest])))
