@@ -6,6 +6,142 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
 <item>
+  <title>Meta восстанавливает содержание фильмов по активности мозга</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-10-meta-brain</guid>
+  <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
+  <description>Экспериментальный декодер преобразует 30 секунд сигнала фМРТ в приблизительное видео, звук и диалог. Четыре добровольца провели по 65 часов за просмотром фильмов; по данным исследователей, модель превзошла восемь аналогов по 16 из 17 метрик. Детали и лица реконструируются неточно; клиническое применение не доказано.</description>
+  <category>taaft</category>
+  <rubric>Brain AI</rubric>
+  <position>1</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/e5e448e5-9ea5-43e1-8a17-82750686fdb3/Meta_AI_Brain_Decoding.jpg</image>
+</item>
+<item>
+  <title>Anthropic опросила почти полмиллиона человек об ИИ</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-10-anthropic-survey</guid>
+  <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
+  <description>По данным Anthropic, из 490 074 опрошенных около трёх четвертей положительно оценили влияние ИИ на собственную жизнь, но рассказы о других чаще были негативными. Участники хотят меньше рутины и более осторожной разработки ИИ. Компания публикует 187 098 интервью с согласия участников; выборка не обязательно репрезентативна.</description>
+  <category>taaft</category>
+  <rubric>People</rubric>
+  <position>2</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/610bb214-d17f-4ed7-990c-394e3878ab7b/taaft-chart-anthropic-interviews.jpg</image>
+</item>
+<item>
+  <title>Gemini Notebook создаёт комиксы из заметок</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-10-gemini-comics</guid>
+  <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
+  <description>По сообщению TAAFT, инструмент на Nano Banana 3 превращает заметки в последовательность иллюстрированных кадров с выбором языка, стиля и формата. Отдельные кадры можно исправлять. Рассылка сообщает о первоначальном доступе для Pro и Ultra; сроки бесплатного доступа не подтверждены.</description>
+  <category>taaft</category>
+  <rubric>Interesting AI</rubric>
+  <position>3</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/48e949e3-896c-40b3-a7a9-92bfd29f3c31/Gemini_Notebook_Comics.jpg</image>
+</item>
+<item>
+  <title>AICoursify: видеоуроки</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-10-aicoursify</guid>
+  <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
+  <description>Преобразует учебный материал в озвученные видео с виртуальным ведущим, в том числе для целого курса.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>4</position>
+</item>
+<item>
+  <title>Hostinger: создание рекламы</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-10-hostinger</guid>
+  <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
+  <description>Позволяет управлять Google Ads из панели хостинга и генерировать рекламные заголовки и изображения. Повторное упоминание бренда.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>5</position>
+</item>
+<item>
+  <title>VidoGrid: визуальные медиапроцессы</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-10-vidogrid</guid>
+  <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
+  <description>Объединяет несколько моделей генерации видео и изображений с общим балансом кредитов и визуальным редактором процессов.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>6</position>
+</item>
+<item>
+  <title>EggAPI: единый API генерации медиа</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-10-eggapi</guid>
+  <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
+  <description>Подключает модели генерации изображений и видео, включая Nano Banana и Seedance, через единый API.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>7</position>
+</item>
+<item>
+  <title>Ante: ответы по документам</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-10-ante</guid>
+  <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
+  <description>Организует документы и заметки и отвечает на вопросы с указанием источников.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>8</position>
+</item>
+<item>
+  <title>Custom GPTs: переход к плагинам</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-10-custom-gpts</guid>
+  <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
+  <description>По сообщению TAAFT, OpenAI планирует прекратить работу пользовательских GPT и предлагает перенос в плагины, начиная с Business. Инструкции и справочные файлы переносятся, но custom actions нужно создавать заново; история и выбранная модель могут не сохраниться. Точные сроки и условия необходимо сверить с официальной документацией.</description>
+  <category>taaft</category>
+  <rubric>GPTs</rubric>
+  <position>9</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/3b6ad15b-3959-4bde-80d4-57d13c1be322/Pinching_a_black_plug_beside_robots.jpg</image>
+</item>
+<item>
+  <title>Christmas Images: праздничные иллюстрации</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-10-christmas-images</guid>
+  <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
+  <description>Генерирует рождественские сцены по тексту. Бесплатность и коммерческое использование заявлены рассылкой.</description>
+  <category>taaft-free</category>
+  <rubric>Free Tool of the Day</rubric>
+  <position>10</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/838ff0c5-3446-489d-ad32-38f8a28ab5cb/Christmas_Images.jpg</image>
+</item>
+<item>
+  <title>Infinitary: распределение задач между агентами</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-10-infinitary</guid>
+  <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
+  <description>Настольное приложение делит задачу между несколькими агентами и показывает результаты и вопросы для согласования отдельными карточками.</description>
+  <category>taaft-open</category>
+  <rubric>Open Source Finds / From the Source</rubric>
+  <position>11</position>
+</item>
+<item>
+  <title>awesome-design-md: дизайн-гайды для агентов</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-10-awesome-design-md</guid>
+  <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
+  <description>Коллекция руководств по оформлению на основе существующих сайтов для использования кодовыми агентами.</description>
+  <category>taaft-open</category>
+  <rubric>Open Source Finds / From the Source</rubric>
+  <position>12</position>
+</item>
+<item>
+  <title>Промпт дня: спланировать праздничную поездку</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-10-prompt-holiday-trip</guid>
+  <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
+  <description>Уточняет направление и состав путешественников, затем предлагает маршрут по дням и список вещей. Расписание и доступность нужно проверять.</description>
+  <category>taaft-prompt</category>
+  <rubric>Prompt of the Day</rubric>
+  <position>13</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/164ce06f-48db-4eda-81bd-6da00c09a1ef/Prompt_of_the_Day_y79327048723.jpg</image>
+</item>
+<item>
   <title>Gemini угадывает профессию по фотографиям</title>
   <link>https://newsletter.theresanaiforthat.com/</link>
   <guid isPermaLink="false">taaft-2026-12-09-gemini-career</guid>
@@ -750,126 +886,6 @@
   <pubDate>Fri, 04 Dec 2026 22:11:06 +0000</pubDate>
   <description>Предложите ИИ разобрать черновик с учётом его аудитории и цели: назвать слабые места и предложить несколько конкретных поправок.</description>
   <category>taaft-prompt</category>
-</item>
-<item>
-<title>Крупные технологические компании поддерживают переход на постквантовую криптографию</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-12-03-pqc</guid>
-<pubDate>Thu, 03 Dec 2026 21:54:04 +0000</pubDate>
-<description>По сообщению TAAFT, Apple, Google и другие компании поддержали обновление криптографических стандартов после исследований ИИ; непосредственная массовая угроза не установлена.</description>
-<category>taaft</category>
-</item>
-<item>
-<title>Двенадцать моделей выявили ошибки в эталоне MMLU</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-12-03-mmlu</guid>
-<pubDate>Thu, 03 Dec 2026 21:54:04 +0000</pubDate>
-<description>Аудит 69 вопросов с единогласным расхождением моделей и ключа выявил 63 ошибочных эталона среди проверяемых случаев. Это аргумент в пользу аудита датасетов Evals.</description>
-<category>taaft</category>
-</item>
-<item>
-<title>Голосовой ИИ-компаньон для пожилых людей</title>
-<link>https://arxiv.org/abs/2611.33727</link>
-<guid isPermaLink="false">taaft-2026-12-03-loneliness</guid>
-<pubDate>Thu, 03 Dec 2026 21:54:04 +0000</pubDate>
-<description>В двухнедельном исследовании 33 участников показатели одиночества снизились после регулярных звонков агента с памятью; небольшая выборка ограничивает обобщение результатов.</description>
-<category>taaft</category>
-</item>
-<item>
-<title>Claude на Apple Watch</title>
-<link>https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch</link>
-<guid isPermaLink="false">taaft-2026-12-03-apple-watch</guid>
-<pubDate>Thu, 03 Dec 2026 21:54:04 +0000</pubDate>
-<description>Anthropic выпустила голосовой интерфейс для часов с watchOS 26 и возможностью подтверждать действия подключённых инструментов. Это программное обновление существующего устройства, а не новый гаджет.</description>
-<category>taaft-device</category>
-</item>
-<item>
-<title>Switch AI: единый чат для агентов</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-12-03-switch</guid>
-<pubDate>Thu, 03 Dec 2026 21:54:04 +0000</pubDate>
-<description>Объединяет агентов в Slack, Teams или Discord с передачей контекста между ними.</description>
-<category>taaft-app</category>
-</item>
-<item>
-<title>Wispr Flow: голосовые шаблоны</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-12-03-wispr</guid>
-<pubDate>Thu, 03 Dec 2026 21:54:04 +0000</pubDate>
-<description>Вставляет сохранённые ответы и промпты по короткой голосовой команде.</description>
-<category>taaft-app</category>
-</item>
-<item>
-<title>Verno: обновление инженерной документации</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-12-03-verno</guid>
-<pubDate>Thu, 03 Dec 2026 21:54:04 +0000</pubDate>
-<description>Синхронизирует изменения чертежей и перечней оборудования с подтверждением пользователем.</description>
-<category>taaft-app</category>
-</item>
-<item>
-<title>MCPAPI: подключение инструментов через MCP</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-12-03-mcpapi</guid>
-<pubDate>Thu, 03 Dec 2026 21:54:04 +0000</pubDate>
-<description>Предлагает единый интерфейс подключения приложений и API к ИИ с возможностью согласования изменений.</description>
-<category>taaft-app</category>
-</item>
-<item>
-<title>Liner: маршрутизация запросов между моделями</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-12-03-liner</guid>
-<pubDate>Thu, 03 Dec 2026 21:54:04 +0000</pubDate>
-<description>По описанию рассылки, направляет сложные запросы более мощным моделям, а простые — более дешёвым.</description>
-<category>taaft-app</category>
-</item>
-<item>
-<title>Clueso AI: редактирование видео</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-12-03-clueso</guid>
-<pubDate>Thu, 03 Dec 2026 21:54:04 +0000</pubDate>
-<description>Помогает планировать видео и изменять отдельные элементы текстовыми командами или вручную; редакционное упоминание.</description>
-<category>taaft-app</category>
-</item>
-<item>
-<title>TroveBrief: конспекты видеозвонков</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-12-03-trovebrief</guid>
-<pubDate>Thu, 03 Dec 2026 21:54:04 +0000</pubDate>
-<description>Формирует заметки и задачи из разговоров без отдельного бота на встрече; повторное редакционное упоминание.</description>
-<category>taaft-app</category>
-</item>
-<item>
-<title>Dogs Acting Human: бесплатный инструмент дня</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-12-03-dogs</guid>
-<pubDate>Thu, 03 Dec 2026 21:54:04 +0000</pubDate>
-<description>Создаёт короткие видео с собаками, выполняющими человеческие бытовые действия; бесплатность заявлена рассылкой.</description>
-<category>taaft-app</category>
-</item>
-<item>
-<title>AQBot: open source — настольный чат с моделями</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-12-03-aqbot</guid>
-<pubDate>Thu, 03 Dec 2026 21:54:04 +0000</pubDate>
-<description>Объединяет модели в настольном приложении и индексирует локальные файлы для ответов по ним.</description>
-<category>taaft-app</category>
-</item>
-<item>
-<title>Onyx: open source — поиск по рабочим приложениям</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-12-03-onyx</guid>
-<pubDate>Thu, 03 Dec 2026 21:54:04 +0000</pubDate>
-<description>Самостоятельно разворачиваемый ИИ-поиск по подключённым сервисам с подготовкой исследовательских отчётов.</description>
-<category>taaft-app</category>
-</item>
-<item>
-<title>Промпт дня: вернуть часы рабочей недели</title>
-<link>https://newsletter.theresanaiforthat.com/</link>
-<guid isPermaLink="false">taaft-2026-12-03-workweek</guid>
-<pubDate>Thu, 03 Dec 2026 21:54:04 +0000</pubDate>
-<description>ИИ помогает разобрать рабочую неделю, выявить лишние операции и распределить задачи между пакетной обработкой, делегированием и автоматизацией. Оценки экономии нужно проверять на практике.</description>
-<category>taaft-prompt</category>
 </item>
   </channel>
 </rss>
