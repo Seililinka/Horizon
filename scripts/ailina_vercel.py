@@ -152,6 +152,40 @@ def render(posts):
     if latest[:10] == now.date().isoformat():
         previous = [body for name, body in posts.items() if name[:10] < latest[:10]]
         posts[latest] = complete_newsletter(posts[latest], (ROOT / "data/taaft-feed.xml").read_text(encoding="utf-8"), now, previous)
+    # Refresh links in already-published issues without regenerating content.
+    from hashlib import sha256
+    from urllib.parse import quote
+    from xml.etree import ElementTree as ET
+    from scripts.ailina_postprocess import parse_stories, TITLE, title_key
+    feed = ET.parse(ROOT / "data/taaft-feed.xml")
+    links = {}
+    by_title = {}
+    for item in feed.findall("./channel/item"):
+        guid = item.findtext("guid", "").strip()
+        url = item.findtext("link", "").strip()
+        title = item.findtext("title", "").strip()
+        p = urlsplit(url)
+        if p.scheme != "https" or not p.hostname or p.username or p.password or p.hostname in {"newsletter.theresanaiforthat.com", "link.mail.beehiiv.com"}:
+            continue
+        if guid:
+            links["item-taaft-" + sha256(guid.encode()).hexdigest()[:18]] = url
+        if title:
+            by_title.setdefault(title_key(title), set()).add(url)
+    for name, body in posts.items():
+        for story in parse_stories(body):
+            if not story.taaft:
+                continue
+            url = links.get(story.anchor)
+            if not url:
+                candidates = by_title.get(title_key(story.title), set())
+                if len(candidates) == 1 and urlsplit(story.url).hostname == "newsletter.theresanaiforthat.com":
+                    url = next(iter(candidates))
+            if url and url != story.url:
+                heading = TITLE.search(story.text)
+                if heading:
+                    new = story.text[:heading.start("url")] + quote(url, safe=":/?&=%#@!$*+,;~-._") + story.text[heading.end("url"):]
+                    body = body.replace(story.text, new, 1)
+        posts[name] = body
     # Translate English fallback titles/summaries only in the current issue.
     if latest[:10] == now.date().isoformat() and os.environ.get("VERCEL_ENV") == "production" and os.environ.get("DEEPSEEK_API_KEY"):
         from scripts.ailina_translate import translate_english, deepseek_translator
