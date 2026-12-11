@@ -67,6 +67,26 @@ def items(raw):
         tail = re.sub(r'<div class="ailina-preview-data" data-image="[^"]*"></div>', "", tail).strip()
         excerpt = next((p.strip() for p in re.split(r"\n\s*\n", tail) if p.strip() and not p.strip().startswith(("*", "<", "rss ·", "telegram ·", "github ·", "hackernews ·", "reddit ·"))), "")
         summary = unescape(re.sub(r"[*\x60]", "", excerpt))
+        # The visible excerpt is not additional content. Keep only distinct
+        # editorial paragraphs and useful references in the expandable panel.
+        detail_parts = []
+        seen = {title_key(unescape(excerpt))}
+        for paragraph in re.split(r"\n\s*\n", tail):
+            paragraph = paragraph.strip()
+            if not paragraph or paragraph == excerpt:
+                continue
+            if re.match(r"(?i)^(?:rss|telegram|reddit|github|hackernews|hn)\s*·", paragraph):
+                continue
+            if re.match(r"^\*\*(?:Практичность|Рубрика TAAFT|Выпуск TAAFT|Порядок TAAFT|Темы)\b", paragraph):
+                continue
+            if paragraph == "Редакционный пересказ рассылки.":
+                continue
+            key = title_key(unescape(paragraph))
+            if not key or key in seen:
+                continue
+            seen.add(key)
+            detail_parts.append(paragraph)
+        detail_body = "\n\n".join(detail_parts)
         out.append(dict(anchor=s.anchor,title=unescape(s.title),url=url,source=source,score=s.score,
                         rank=float(s.score.split("/")[0]) if s.score.endswith("/10") else -1, practical=practical[1] if practical else "",
                         cat=category(s,source),taaft=s.taaft,
@@ -74,7 +94,7 @@ def items(raw):
                         newsletter_day=newsletter_date(s),
                         order=int(pos[1]) if (pos := re.search(r"(?m)^\*\*Порядок TAAFT:\*\*\s*(\d+)", s.text)) else len(out),
                         image=safe_url(image[1],True) if image else "",
-                        summary=summary,body=tail))
+                        summary=summary,body=tail,detail_body=detail_body))
     return out
 
 def doc(title, body):
@@ -100,11 +120,13 @@ def story_card(s, render_md, featured=False):
         meta += f'<span>Практичность {esc(s["practical"])}</span>'
     href = esc(s["url"])
     source_link = f'<a href="{href}" target="_blank" rel="noopener noreferrer">Первоисточник ↗</a>' if href else ""
+    extra = s.get("detail_body", "").strip()
+    details = f'<details><summary>Подробнее</summary><div class="detail">{render_md(extra)}</div></details>' if extra else ""
     return f"""<article class="story {'featured' if featured else ''}" id="{esc(s['anchor'])}" data-cat="{esc(s['cat'])}" data-taaft="{int(s['taaft'])}">
 {image}<div class="story-content"><div class="tags">{tags}</div>
 <h3>{esc(s['title'])}</h3><p class="excerpt">{esc(s['summary'])}</p>
 <div class="meta">{meta}</div><div class="actions">{source_link}<button type="button" class="copy">Копировать</button></div>
-<details><summary>Подробнее и практическое применение</summary><div class="detail">{render_md(s['body'])}</div></details>
+{details}
 </div></article>"""
 
 
