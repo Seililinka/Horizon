@@ -7,7 +7,7 @@
     <language>ru</language>
 <item>
   <title>Meta восстанавливает содержание фильмов по активности мозга</title>
-  <link>https://newsletter.theresanaiforthat.com/</link>
+  <link>https://github.com/facebookresearch/brain-perception-decoder</link>
   <guid isPermaLink="false">taaft-2026-12-10-meta-brain</guid>
   <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
   <description>Экспериментальный декодер преобразует 30 секунд сигнала фМРТ в приблизительное видео, звук и диалог. Четыре добровольца провели по 65 часов за просмотром фильмов; по данным исследователей, модель превзошла восемь аналогов по 16 из 17 метрик. Детали и лица реконструируются неточно; клиническое применение не доказано.</description>
@@ -29,7 +29,7 @@
 </item>
 <item>
   <title>Gemini Notebook создаёт комиксы из заметок</title>
-  <link>https://newsletter.theresanaiforthat.com/</link>
+  <link>https://blog.google/innovation-and-ai/products/gemini-notebook/comic/</link>
   <guid isPermaLink="false">taaft-2026-12-10-gemini-comics</guid>
   <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
   <description>По сообщению TAAFT, инструмент на Nano Banana 3 превращает заметки в последовательность иллюстрированных кадров с выбором языка, стиля и формата. Отдельные кадры можно исправлять. Рассылка сообщает о первоначальном доступе для Pro и Ultra; сроки бесплатного доступа не подтверждены.</description>
@@ -40,7 +40,7 @@
 </item>
 <item>
   <title>AICoursify: видеоуроки</title>
-  <link>https://newsletter.theresanaiforthat.com/</link>
+  <link>https://www.aicoursify.com/</link>
   <guid isPermaLink="false">taaft-2026-12-10-aicoursify</guid>
   <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
   <description>Преобразует учебный материал в озвученные видео с виртуальным ведущим, в том числе для целого курса.</description>
@@ -50,7 +50,7 @@
 </item>
 <item>
   <title>Hostinger: создание рекламы</title>
-  <link>https://newsletter.theresanaiforthat.com/</link>
+  <link>https://www.hostinger.com/blog/google-ads/</link>
   <guid isPermaLink="false">taaft-2026-12-10-hostinger</guid>
   <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
   <description>Позволяет управлять Google Ads из панели хостинга и генерировать рекламные заголовки и изображения. Повторное упоминание бренда.</description>
@@ -60,7 +60,7 @@
 </item>
 <item>
   <title>VidoGrid: визуальные медиапроцессы</title>
-  <link>https://newsletter.theresanaiforthat.com/</link>
+  <link>https://vidogrid.ai/</link>
   <guid isPermaLink="false">taaft-2026-12-10-vidogrid</guid>
   <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
   <description>Объединяет несколько моделей генерации видео и изображений с общим балансом кредитов и визуальным редактором процессов.</description>
@@ -70,7 +70,7 @@
 </item>
 <item>
   <title>EggAPI: единый API генерации медиа</title>
-  <link>https://newsletter.theresanaiforthat.com/</link>
+  <link>https://eggapi.ai/</link>
   <guid isPermaLink="false">taaft-2026-12-10-eggapi</guid>
   <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
   <description>Подключает модели генерации изображений и видео, включая Nano Banana и Seedance, через единый API.</description>
@@ -90,7 +90,7 @@
 </item>
 <item>
   <title>Custom GPTs: переход к плагинам</title>
-  <link>https://newsletter.theresanaiforthat.com/</link>
+  <link>https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq</link>
   <guid isPermaLink="false">taaft-2026-12-10-custom-gpts</guid>
   <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
   <description>По сообщению TAAFT, OpenAI планирует прекратить работу пользовательских GPT и предлагает перенос в плагины, начиная с Business. Инструкции и справочные файлы переносятся, но custom actions нужно создавать заново; история и выбранная модель могут не сохраниться. Точные сроки и условия необходимо сверить с официальной документацией.</description>
@@ -112,7 +112,7 @@
 </item>
 <item>
   <title>Infinitary: распределение задач между агентами</title>
-  <link>https://newsletter.theresanaiforthat.com/</link>
+  <link>https://github.com/infinitary-labs/infinitary-apps</link>
   <guid isPermaLink="false">taaft-2026-12-10-infinitary</guid>
   <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
   <description>Настольное приложение делит задачу между несколькими агентами и показывает результаты и вопросы для согласования отдельными карточками.</description>
@@ -122,7 +122,7 @@
 </item>
 <item>
   <title>awesome-design-md: дизайн-гайды для агентов</title>
-  <link>https://newsletter.theresanaiforthat.com/</link>
+  <link>https://github.com/VoltAgent/awesome-design-md</link>
   <guid isPermaLink="false">taaft-2026-12-10-awesome-design-md</guid>
   <pubDate>Thu, 10 Dec 2026 20:01:21 +0000</pubDate>
   <description>Коллекция руководств по оформлению на основе существующих сайтов для использования кодовыми агентами.</description>
