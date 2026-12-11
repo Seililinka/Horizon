@@ -10,13 +10,13 @@
 .story-content{min-width:0}
 .story h3{font-size:22px}
 .top-grid .story:not(.featured) h3{font-size:22px}
-.story .excerpt{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+.story .excerpt{display:block;overflow:visible}
 .story .meta{padding-top:8px}
 .story .actions{margin-top:0}
 .editorial-note{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
 .empty-section{border-top:1px solid var(--line);padding-top:12px}
 .empty-section h2{font-size:22px}
-@media(max-width:760px){.cards,.top-grid{grid-template-columns:minmax(0,1fr);gap:12px}.top-grid .featured{display:flex;grid-column:1}.top-grid .featured .cover{height:auto;min-height:0;aspect-ratio:16/9}.top-grid .featured .story-content{padding:15px}.story .excerpt{-webkit-line-clamp:5}}
+@media(max-width:760px){.cards,.top-grid{grid-template-columns:minmax(0,1fr);gap:12px}.top-grid .featured{display:flex;grid-column:1}.top-grid .featured .cover{height:auto;min-height:0;aspect-ratio:16/9}.top-grid .featured .story-content{padding:15px}.story .excerpt{display:block}}
 
 /* Newsletter-first reading layout. Apps are compact rows, not separate news cards. */
 .newsletter .section-head{border-top-color:#665689}
