@@ -6,6 +6,142 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
 <item>
+  <title>Cellino автоматизирует производство клеток для исследований</title>
+  <link>https://www.businesswire.com/news/home/20250519682444/en/Cellinos-iPSC-Manufacturing-Technology-Receives-FDA-Advanced-Manufacturing-Technology-AMT-Designation</link>
+  <guid isPermaLink="false">taaft-2026-12-11-cellino</guid>
+  <pubDate>Fri, 11 Dec 2026 20:54:21 +0000</pubDate>
+  <description>Cellino разрабатывает платформу для производства индивидуальных клеточных материалов из образца крови. FDA присвоило специальный статус технологии производства; это не одобрение лечения.</description>
+  <category>taaft</category>
+  <rubric>Cells</rubric>
+  <position>1</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/0069ce72-a14f-40c9-a594-f4706b5fdbb0/Blood_Sample_Under_Precision_Scan.jpg</image>
+</item>
+<item>
+  <title>GPT‑6.3 Astra анализирует движение и звук в видео</title>
+  <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
+  <guid isPermaLink="false">taaft-2026-12-11-astra</guid>
+  <pubDate>Fri, 11 Dec 2026 20:54:21 +0000</pubDate>
+  <description>В демонстрации OpenAI модель восстановила траекторию теннисного мяча по видео и звуку. Увеличение лимита в три раза относится к Astra на Plus, Pro и Business по сравнению с GPT‑6.2 Astra, а не ко всему ChatGPT.</description>
+  <category>taaft</category>
+  <rubric>Models</rubric>
+  <position>2</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/63b9c7fd-05c1-42fe-b019-6d2ac8a532d3/GPT-63_Astra.jpg</image>
+</item>
+<item>
+  <title>biela.dev: сайт по текстовому описанию</title>
+  <link>https://biela.dev/</link>
+  <guid isPermaLink="false">taaft-2026-12-11-biela</guid>
+  <pubDate>Fri, 11 Dec 2026 20:54:21 +0000</pubDate>
+  <description>Собирает сайт по описанию; в подборке показаны варианты с объёмной прокруткой и магазином.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>3</position>
+</item>
+<item>
+  <title>Hostinger Credits: единый баланс для моделей OpenClaw</title>
+  <link>https://www.hostinger.com/support/how-hostinger-credits-work-with-openclaw-on-vps/</link>
+  <guid isPermaLink="false">taaft-2026-12-11-hostinger-openclaw</guid>
+  <pubDate>Fri, 11 Dec 2026 20:54:21 +0000</pubDate>
+  <description>Позволяет использовать разные модели в OpenClaw на VPS Hostinger с оплатой из одного баланса.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>4</position>
+</item>
+<item>
+  <title>Verity: проверка правок перед коммитом</title>
+  <link>https://github.com/codacy/verity</link>
+  <guid isPermaLink="false">taaft-2026-12-11-verity</guid>
+  <pubDate>Fri, 11 Dec 2026 20:54:21 +0000</pubDate>
+  <description>Проверяет подготовленные изменения по правилам проекта до отправки кода на ревью.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>5</position>
+</item>
+<item>
+  <title>Codacy: ИИ-ревью pull request</title>
+  <link>https://docs.codacy.com/codacy-ai/codacy-ai/</link>
+  <guid isPermaLink="false">taaft-2026-12-11-codacy</guid>
+  <pubDate>Fri, 11 Dec 2026 20:54:21 +0000</pubDate>
+  <description>Анализирует изменения в pull request с учётом контекста репозитория и оставляет замечания.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>6</position>
+</item>
+<item>
+  <title>Filently: порядок в документах Google Drive</title>
+  <link>https://filently.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-11-filently</guid>
+  <pubDate>Fri, 11 Dec 2026 20:54:21 +0000</pubDate>
+  <description>Помогает переименовывать файлы и распределять их по папкам на Google Диске.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>7</position>
+</item>
+<item>
+  <title>Робот Galbot крутит ручку больше 20 минут</title>
+  <link>https://arxiv.org/abs/2611.41908</link>
+  <guid isPermaLink="false">taaft-2026-12-11-galbot</guid>
+  <pubDate>Fri, 11 Dec 2026 20:54:21 +0000</pubDate>
+  <description>Он выполняет трюки без внешней камеры и тактильной обратной связи, ориентируясь на положение пальцев. После адаптации к реальной руке авторы сообщили о 98% успешных попыток в испытаниях десяти трюков.</description>
+  <category>taaft</category>
+  <rubric>Interesting AI</rubric>
+  <position>8</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/482818e7-7a6b-432a-bbe2-24f1653045ae/Galbot.jpg</image>
+</item>
+<item>
+  <title>Астроном с Claude нашёл кандидата в карликовые планеты</title>
+  <link>https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</link>
+  <guid isPermaLink="false">taaft-2026-12-11-dwarf-planet</guid>
+  <pubDate>Fri, 11 Dec 2026 20:54:21 +0000</pubDate>
+  <description>Объект обнаружили на общедоступных снимках. Команда MIT независимо нашла тот же объект, а объединение наблюдений помогло уточнить его орбиту. Это не подтверждённая девятая планета.</description>
+  <category>taaft</category>
+  <rubric>Space</rubric>
+  <position>9</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/b9cfe4c4-2b69-444a-9555-942823501885/Dwarf_Planet.jpg</image>
+</item>
+<item>
+  <title>Remove Background: удаление фона с фото</title>
+  <link>https://free.theresanaiforthat.com/@taaft/remove-background/</link>
+  <guid isPermaLink="false">taaft-2026-12-11-remove-background</guid>
+  <pubDate>Fri, 11 Dec 2026 20:54:21 +0000</pubDate>
+  <description>Отделяет человека или предмет от фона. Можно использовать для обложки или карточки товара; рассылка представляет сервис как бесплатный.</description>
+  <category>taaft-free</category>
+  <rubric>Free Tool of the Day</rubric>
+  <position>10</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/04326434-23c9-43a4-aeb3-e152b2f159bb/Remove_Background_TAAFT.jpg</image>
+</item>
+<item>
+  <title>Lemo-Opuscar: визуальные стили для Claude Code</title>
+  <link>https://github.com/lemomo-ai/lemo-opuscar</link>
+  <guid isPermaLink="false">taaft-2026-12-11-lemo-opuscar</guid>
+  <pubDate>Fri, 11 Dec 2026 20:54:21 +0000</pubDate>
+  <description>В репозитории 99 стилей с анимированными примерами, созданными кодом, без видеомодели.</description>
+  <category>taaft-open</category>
+  <rubric>Open Source Finds</rubric>
+  <position>11</position>
+</item>
+<item>
+  <title>OpenCLI: командный интерфейс для работы с сайтами</title>
+  <link>https://github.com/jackwener/OpenCLI</link>
+  <guid isPermaLink="false">taaft-2026-12-11-opencli</guid>
+  <pubDate>Fri, 11 Dec 2026 20:54:21 +0000</pubDate>
+  <description>Позволяет выполнять браузерные задачи из командной строки. Доступ к авторизованным сайтам стоит ограничивать задачами, которые действительно его требуют.</description>
+  <category>taaft-open</category>
+  <rubric>Open Source Finds</rubric>
+  <position>12</position>
+</item>
+<item>
+  <title>Промпт дня: разобраться с бытовой поломкой</title>
+  <link>https://taaft.co/hmfmp-p</link>
+  <guid isPermaLink="false">taaft-2026-12-11-home-repair</guid>
+  <pubDate>Fri, 11 Dec 2026 20:54:21 +0000</pubDate>
+  <description>ИИ задаёт вопросы по одному, чтобы сузить круг причин и подсказать, что можно проверить, а когда лучше обратиться к мастеру.</description>
+  <category>taaft-prompt</category>
+  <rubric>Prompt of the Day</rubric>
+  <position>13</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/d45f1146-aba0-4d21-9613-16864f575989/Prompt_of_the_Day_78903287904213.jpg</image>
+</item>
+<item>
   <title>Meta восстанавливает содержание фильмов по активности мозга</title>
   <link>https://aidemos.atmeta.com/brain-perception-decoder/</link>
   <guid isPermaLink="false">taaft-2026-12-10-meta-brain</guid>
