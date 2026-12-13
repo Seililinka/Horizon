@@ -6,6 +6,153 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
 <item>
+  <title>Search Live показывает шаги на экране во время разговора</title>
+  <link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/</link>
+  <guid isPermaLink="false">taaft-2026-12-12-google-search-live</guid>
+  <pubDate>Sat, 12 Dec 2026 19:55:39 +0000</pubDate>
+  <description>Во время голосового разговора с Search Live можно увидеть инструкцию по шагам. Список остаётся на экране, а ссылки на источники помогают проверить ответ.</description>
+  <category>taaft</category>
+  <rubric>Search</rubric>
+  <position>1</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/d2c7f2b9-9369-47ec-9219-fe4542059dc5/Google_Live_Search.jpg</image>
+</item>
+<item>
+  <title>Исследователи связали небольшую языковую модель с визуальной</title>
+  <link>https://arxiv.org/abs/2611.41696v1</link>
+  <guid isPermaLink="false">taaft-2026-12-12-lecun-alignment</guid>
+  <pubDate>Sat, 12 Dec 2026 19:55:39 +0000</pubDate>
+  <description>В препринте описана текстовая модель на 109 млн параметров, обученная на Wikipedia. Авторы измерили соответствие её представлений визуальной модели DINOv2. Саму языковую модель это не превращает в модель с нативным зрением: для связи нужны опорные примеры.</description>
+  <category>taaft</category>
+  <rubric>Research</rubric>
+  <position>2</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/ae4fa24f-b9e3-40f4-a863-5c977ba8f5c3/Lecun.jpg</image>
+</item>
+<item>
+  <title>Kino: работа с видеоматериалами</title>
+  <link>https://kino.ai/</link>
+  <guid isPermaLink="false">taaft-2026-12-12-kino</guid>
+  <pubDate>Sat, 12 Dec 2026 19:55:39 +0000</pubDate>
+  <description>Помогает находить, организовывать и отбирать видео для монтажа.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>3</position>
+</item>
+<item>
+  <title>Phia: сравнение цен на одежду</title>
+  <link>https://phia.com/faq</link>
+  <guid isPermaLink="false">taaft-2026-12-12-phia</guid>
+  <pubDate>Sat, 12 Dec 2026 19:55:39 +0000</pubDate>
+  <description>Показывает варианты покупки новых и подержанных вещей, чтобы можно было сравнить цены.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>4</position>
+</item>
+<item>
+  <title>Artlist Agent: правки видео и изображений в диалоге</title>
+  <link>https://artlist.io/ai/agent</link>
+  <guid isPermaLink="false">taaft-2026-12-12-artlist-agent</guid>
+  <pubDate>Sat, 12 Dec 2026 19:55:39 +0000</pubDate>
+  <description>Можно описать нужную правку обычными словами и доработать изображение или видео в том же диалоге.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>5</position>
+</item>
+<item>
+  <title>Athena Axyloris: ежедневная сводка</title>
+  <link>https://devhunt.org/tool/athena-axyloris</link>
+  <guid isPermaLink="false">taaft-2026-12-12-athena-axyloris</guid>
+  <pubDate>Sat, 12 Dec 2026 19:55:39 +0000</pubDate>
+  <description>Собирает сводку из того, что пользователь уже сообщил помощнику.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>6</position>
+</item>
+<item>
+  <title>Kinetik: карусели и посты в заданном тоне</title>
+  <link>https://kineto.app/chat-gpt-connector</link>
+  <guid isPermaLink="false">taaft-2026-12-12-kinetik</guid>
+  <pubDate>Sat, 12 Dec 2026 19:55:39 +0000</pubDate>
+  <description>Помогает собирать публикации для соцсетей и выдерживать единый тон.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>7</position>
+</item>
+<item>
+  <title>Геометрический постер из фото</title>
+  <link>https://free.theresanaiforthat.com/@niltonjr/wpa-style-geometric-pop-art-portrait-or-upload-your-picture/</link>
+  <guid isPermaLink="false">taaft-2026-12-12-geometric-poster</guid>
+  <pubDate>Sat, 12 Dec 2026 19:55:39 +0000</pubDate>
+  <description>Превращает портрет в стилизованный плакат из геометрических форм. Рассылка представляет инструмент как бесплатный; условия использования стоит проверить перед публикацией.</description>
+  <category>taaft-free</category>
+  <rubric>Free Tool of the Day</rubric>
+  <position>8</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/4a7a03c3-0adb-4aed-be93-5171306bed70/wpa-style-geometric-pop-art-portrait-or-upload-your-picture_783122-43e6c9cb-b656-495b-ba8f-20dfea54a670-1797102610.jpg</image>
+</item>
+<item>
+  <title>Google начала продажи очков с Gemini</title>
+  <link>https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/</link>
+  <guid isPermaLink="false">taaft-2026-12-12-google-glasses</guid>
+  <pubDate>Sat, 12 Dec 2026 19:55:39 +0000</pubDate>
+  <description>Очки отвечают голосом на вопросы о том, что видит пользователь, и помогают с переводом. Анонс описывает старт продаж, но не подтверждает доступность во всех странах.</description>
+  <category>taaft-device</category>
+  <rubric>Interesting AI</rubric>
+  <position>9</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/d3dc0455-a8ec-4ac9-a652-9da472d6af74/Google_Glasses.jpg</image>
+</item>
+<item>
+  <title>Джейсон Дейнтер сделал клип The Unknown с ИИ и ручным монтажом</title>
+  <link>https://x.com/jasondainter/status/2130679957672415591</link>
+  <guid isPermaLink="false">taaft-2026-12-12-unknown-video</guid>
+  <pubDate>Sat, 12 Dec 2026 19:55:39 +0000</pubDate>
+  <description>Для клипа автор использовал ИИ, но текст песни и монтаж сделал сам. По данным TAAFT, на работу ушло около 200 часов за 20 дней.</description>
+  <category>taaft</category>
+  <rubric>Music</rubric>
+  <position>10</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/513e6361-239c-4743-89f8-7df260e2f984/Nova_The_Unknown.jpg</image>
+</item>
+<item>
+  <title>Open Scenes: интерактивная сцена из фото</title>
+  <link>https://github.com/egeozin/open-scenes</link>
+  <guid isPermaLink="false">taaft-2026-12-12-open-scenes</guid>
+  <pubDate>Sat, 12 Dec 2026 19:55:39 +0000</pubDate>
+  <description>Преобразует снимок в сцену, в которой можно менять точку обзора. Это не обещание экспорта редактируемой 3D-модели.</description>
+  <category>taaft-open</category>
+  <rubric>Open Source Finds</rubric>
+  <position>11</position>
+</item>
+<item>
+  <title>banana3-25d-parallax: эффект глубины из изображения</title>
+  <link>https://github.com/maobao-ai/banana3-25d-parallax</link>
+  <guid isPermaLink="false">taaft-2026-12-12-banana-parallax</guid>
+  <pubDate>Sat, 12 Dec 2026 19:55:39 +0000</pubDate>
+  <description>Разделяет изображение на слои и создаёт параллакс при смещении точки обзора.</description>
+  <category>taaft-open</category>
+  <rubric>Open Source Finds</rubric>
+  <position>12</position>
+</item>
+<item>
+  <title>Агенты предложили более обтекаемую форму Mazda CX‑5</title>
+  <link>https://openai.com/index/mazda-openai-automotive-design-astra/</link>
+  <guid isPermaLink="false">taaft-2026-12-12-mazda-design</guid>
+  <pubDate>Sat, 12 Dec 2026 19:55:39 +0000</pubDate>
+  <description>По данным OpenAI, 16 агентов предложили больше тысячи вариантов. Лучший снизил аэродинамическое сопротивление на 9,3% в симуляции, не в дорожном испытании. Одна из ранних правок улучшила отдельный участок, но ухудшила результат для машины целиком.</description>
+  <category>taaft</category>
+  <rubric>Cars</rubric>
+  <position>13</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/9781242b-f190-4289-9b81-1032159cf7a9/OpenAI_Mazda_Redesign.jpg</image>
+</item>
+<item>
+  <title>Промпт дня: освоить навык за каникулы</title>
+  <link>https://taaft.co/tmasothp-p</link>
+  <guid isPermaLink="false">taaft-2026-12-12-holiday-skill</guid>
+  <pubDate>Sat, 12 Dec 2026 19:55:39 +0000</pubDate>
+  <description>Помощник уточняет желаемый результат и доступное время, задавая по одному вопросу. Затем предлагает короткие практические занятия.</description>
+  <category>taaft-prompt</category>
+  <rubric>Prompt of the Day</rubric>
+  <position>14</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/7b08f610-1041-4045-8d66-4a9c2862cf1e/Prompt_of_the_Day_y789327423.jpg</image>
+</item>
+<item>
   <title>Cellino автоматизирует производство клеток для исследований</title>
   <link>https://www.businesswire.com/news/home/20250519682444/en/Cellinos-iPSC-Manufacturing-Technology-Receives-FDA-Advanced-Manufacturing-Technology-AMT-Designation</link>
   <guid isPermaLink="false">taaft-2026-12-11-cellino</guid>
