@@ -213,13 +213,7 @@ class TelegramScraper(BaseScraper):
         # Take first paragraph (split on double newline)
         first_para = text.split("\n\n")[0].replace("\n", " ").strip()
 
-        if len(first_para) <= 80:
-            return first_para
-
-        # Try to break at a Chinese sentence-ending punctuation within first 80 chars
-        match = re.search(r"[。！？]", first_para[:80])
-        if match:
-            return first_para[: match.end()]
-
-        # Fallback: hard truncate
-        return first_para[:80]
+        # Preserve the complete source paragraph. A fixed character limit
+        # can split words and leave a meaningless headline. The editorial
+        # pass generates a shorter, self-contained title from the full text.
+        return first_para
