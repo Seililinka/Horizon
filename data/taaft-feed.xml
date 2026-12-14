@@ -6,6 +6,142 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
 <item>
+  <title>Сценарист Bad Boys 5 использовал Claude для исследований</title>
+  <link>https://www.darkhorizons.com/joe-carnahan-talks-ai-use-on-bad-boys-5/</link>
+  <guid isPermaLink="false">taaft-2026-12-13-bad-boys</guid>
+  <pubDate>Sun, 13 Dec 2026 21:09:58 +0000</pubDate>
+  <description>По словам Джо Карнахана, черновик сценария занял три с половиной недели. Claude помогал искать детали и анализировать текст, но не писал его. Фильм пока не утверждён.</description>
+  <category>taaft</category>
+  <rubric>Movies</rubric>
+  <position>1</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/cdccb659-1d6f-412f-97d0-f5d9f05c74a4/Sunlit_Screenwriter_s_Desk_by_an_Open_Window.jpg</image>
+</item>
+<item>
+  <title>Люди и ИИ вместе сохраняют разнообразие историй</title>
+  <link>https://doi.org/10.1073/pnas.2610278123</link>
+  <guid isPermaLink="false">taaft-2026-12-13-creativity</guid>
+  <pubDate>Sun, 13 Dec 2026 21:09:58 +0000</pubDate>
+  <description>В эксперименте Cornell смешанные группы сочетали оригинальность ИИ и разнообразие человеческих идей. Группы только из моделей со временем создавали более похожие друг на друга истории.</description>
+  <category>taaft</category>
+  <rubric>Creativity</rubric>
+  <position>2</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/5c142f38-4bba-487e-8852-d2b45797bf57/People_Stories.jpg</image>
+</item>
+<item>
+  <title>Aeterna: интерактивный семейный архив</title>
+  <link>https://helloaeterna.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-13-aeterna</guid>
+  <pubDate>Sun, 13 Dec 2026 21:09:58 +0000</pubDate>
+  <description>Предлагает еженедельные вопросы о жизни и сохраняет голосовые рассказы для семьи.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>3</position>
+</item>
+<item>
+  <title>Tone Summary: пересказ статьи с выбранной интонацией</title>
+  <link>https://tonesummary.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-13-tone-summary</guid>
+  <pubDate>Sun, 13 Dec 2026 21:09:58 +0000</pubDate>
+  <description>Сокращает статью по ссылке в заданном стиле: от делового до ироничного.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>4</position>
+</item>
+<item>
+  <title>Oreate AI: исследования и презентации</title>
+  <link>https://www.oreateai.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-13-oreate</guid>
+  <pubDate>Sun, 13 Dec 2026 21:09:58 +0000</pubDate>
+  <description>Объединяет исследовательский помощник, подготовку слайдов и инструменты обучения.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>5</position>
+</item>
+<item>
+  <title>shortshort: короткие ролики из длинного видео</title>
+  <link>https://www.shortshort.io/</link>
+  <guid isPermaLink="false">taaft-2026-12-13-shortshort</guid>
+  <pubDate>Sun, 13 Dec 2026 21:09:58 +0000</pubDate>
+  <description>Выделяет фрагменты, кадрирует по говорящему и добавляет синхронные субтитры.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>6</position>
+</item>
+<item>
+  <title>ApplyKick: автоматизация откликов на вакансии</title>
+  <link>https://applykick.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-13-applykick</guid>
+  <pubDate>Sun, 13 Dec 2026 21:09:58 +0000</pubDate>
+  <description>Сопоставляет вакансии с профилем и помогает заполнять заявки.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>7</position>
+</item>
+<item>
+  <title>ИИ помогает археологам находить неизвестные объекты</title>
+  <link>https://pubmed.ncbi.nlm.nih.gov/39312651/</link>
+  <guid isPermaLink="false">taaft-2026-12-13-archaeology</guid>
+  <pubDate>Sun, 13 Dec 2026 21:09:58 +0000</pubDate>
+  <description>В редакционном обзоре TAAFT собраны примеры применения ИИ в археологии. В исследовании 2024 года с помощью ИИ обнаружили 303 геоглифа Наска за полгода полевых работ; находка ранее описанной пирамиды не была новым открытием.</description>
+  <category>taaft</category>
+  <rubric>By TAAFT</rubric>
+  <position>8</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/5b0aae1f-1cdf-49f5-ad69-c3fd2d9e5ecf/image_with_play_button.jpg</image>
+</item>
+<item>
+  <title>Постоянно доступные ИИ-агенты работают по событиям</title>
+  <link>https://claude.com/resources/articles/building-always-on-agents</link>
+  <guid isPermaLink="false">taaft-2026-12-13-always-on</guid>
+  <pubDate>Sun, 13 Dec 2026 21:09:58 +0000</pubDate>
+  <description>Anthropic описывает архитектуру, в которой агент активируется сообщением, событием или расписанием, сохраняет состояние и снова переходит в ожидание. Действия, требующие согласия, приостанавливаются до подтверждения.</description>
+  <category>taaft</category>
+  <rubric>Assistants</rubric>
+  <position>9</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/83cc8df5-8587-4aa4-81c6-fa685c063492/Anthropic.jpg</image>
+</item>
+<item>
+  <title>Headshot: деловой портрет из селфи</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-13-headshot</guid>
+  <pubDate>Sun, 13 Dec 2026 21:09:58 +0000</pubDate>
+  <description>Корректирует фон, освещение и кадрирование портрета. Рассылка представляет инструмент как бесплатный; индивидуальная ссылка не подтверждена.</description>
+  <category>taaft-free</category>
+  <rubric>Free Tool of the Day</rubric>
+  <position>10</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/589ac453-8cf3-427e-b22c-aaf77543186b/Blonde_professional_portrait_in_red_blazer.jpg</image>
+</item>
+<item>
+  <title>AI Era: открытая хронология ИИ</title>
+  <link>https://github.com/Baukaalm/ai-era</link>
+  <guid isPermaLink="false">taaft-2026-12-13-ai-era</guid>
+  <pubDate>Sun, 13 Dec 2026 21:09:58 +0000</pubDate>
+  <description>Интерактивная история искусственного интеллекта с 1700 года с источниками и тематическими фильтрами.</description>
+  <category>taaft-open</category>
+  <rubric>Open Source Finds</rubric>
+  <position>11</position>
+</item>
+<item>
+  <title>No Slop UI: правила дизайна для кодовых агентов</title>
+  <link>https://github.com/LeoStehlik/no-slop-ui</link>
+  <guid isPermaLink="false">taaft-2026-12-13-no-slop-ui</guid>
+  <pubDate>Sun, 13 Dec 2026 21:09:58 +0000</pubDate>
+  <description>Набор ограничений для интерфейсов, помогающий избежать шаблонных градиентов и декоративных панелей.</description>
+  <category>taaft-open</category>
+  <rubric>Open Source Finds</rubric>
+  <position>12</position>
+</item>
+<item>
+  <title>Промпт дня: от идеи к работающему приложению</title>
+  <link>https://newsletter.theresanaiforthat.com/</link>
+  <guid isPermaLink="false">taaft-2026-12-13-app-plan</guid>
+  <pubDate>Sun, 13 Dec 2026 21:09:58 +0000</pubDate>
+  <description>Помогает уточнить аудиторию и требования к первому экрану, затем составить поэтапный план реализации и проверки. Индивидуальная ссылка не подтверждена.</description>
+  <category>taaft-prompt</category>
+  <rubric>Prompt of the Day</rubric>
+  <position>13</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/7047c575-e614-4d95-a26d-fc252e1cc3e7/Prompt_of_the_Day_8790709123.jpg</image>
+</item>
+<item>
   <title>Search Live показывает шаги на экране во время разговора</title>
   <link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/</link>
   <guid isPermaLink="false">taaft-2026-12-12-google-search-live</guid>
