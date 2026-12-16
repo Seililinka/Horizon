@@ -402,6 +402,27 @@
           "fetch_limit": 14,
           "category": "telegram-ai",
           "profile": "ailina"
+        },
+        {
+          "channel": "Yandex4Developers",
+          "enabled": true,
+          "fetch_limit": 6,
+          "category": "telegram-ai",
+          "profile": "ailina"
+        },
+        {
+          "channel": "alice_yndx",
+          "enabled": true,
+          "fetch_limit": 6,
+          "category": "telegram-ai",
+          "profile": "ailina"
+        },
+        {
+          "channel": "ai_panov",
+          "enabled": true,
+          "fetch_limit": 5,
+          "category": "telegram-ai",
+          "profile": "ailina"
         }
       ]
     }
