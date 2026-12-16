@@ -6,6 +6,142 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
 <item>
+  <title>Lyria 4 помогает собрать песню из напетой мелодии</title>
+  <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</link>
+  <guid isPermaLink="false">taaft-2026-12-15-lyria-4</guid>
+  <pubDate>Tue, 15 Dec 2026 21:10:47 +0000</pubDate>
+  <description>Музыкальная модель Google создаёт треки до пяти минут и позволяет переделать отдельный фрагмент, не меняя остальную композицию. Загрузка вокала и напевов зависит от сервиса и региона; API пока принимает только инструментальное аудио.</description>
+  <category>taaft</category>
+  <rubric>Music</rubric>
+  <position>1</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/7b25c36c-581a-491d-bdcf-a8abab1533d4/Google_Lyra.jpg</image>
+</item>
+<item>
+  <title>Siri AI находит детали в голосовой почте и помогает с календарём</title>
+  <link>https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/</link>
+  <guid isPermaLink="false">taaft-2026-12-15-siri-ai</guid>
+  <pubDate>Tue, 15 Dec 2026 21:10:47 +0000</pubDate>
+  <description>Apple расширила действия Siri в приложениях: можно спросить о содержимом голосового сообщения, разобрать открытую страницу Safari или подобрать фотографии для альбома. Возможности доступны в бета-режиме на совместимых устройствах с обновлением 27.3; русского в списке языков нет.</description>
+  <category>taaft</category>
+  <rubric>Everyday AI</rubric>
+  <position>2</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/f70c045c-9436-493e-a061-412e8983ce13/Siri_Voicemail.jpg</image>
+</item>
+<item>
+  <title>Hypernatural нарезает видео и добавляет субтитры</title>
+  <link>https://taaft.co/hypernatural-r</link>
+  <guid isPermaLink="false">taaft-2026-12-15-hypernatural</guid>
+  <pubDate>Tue, 15 Dec 2026 21:10:47 +0000</pubDate>
+  <description>В приложении для Mac можно попросить Claude или Codex собрать короткие клипы из записи подкаста и добавить подписи.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>3</position>
+</item>
+<item>
+  <title>PWR собирает браузерные игры по описанию</title>
+  <link>https://taaft.co/pwr-r</link>
+  <guid isPermaLink="false">taaft-2026-12-15-pwr</guid>
+  <pubDate>Tue, 15 Dec 2026 21:10:47 +0000</pubDate>
+  <description>Инструмент превращает идею в игру, которую можно открыть в браузере. По заявлению разработчиков, отдельные агенты проверяют результат.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>4</position>
+</item>
+<item>
+  <title>Quotient готовит черновики маркетинговой кампании</title>
+  <link>https://taaft.co/quotient-r</link>
+  <guid isPermaLink="false">taaft-2026-12-15-quotient</guid>
+  <pubDate>Tue, 15 Dec 2026 21:10:47 +0000</pubDate>
+  <description>Из одного брифа в чате можно получить черновики публикаций для блога и соцсетей.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>5</position>
+</item>
+<item>
+  <title>Vidnix анимирует фотографии по описанию</title>
+  <link>https://taaft.co/vidniximgtovid-r</link>
+  <guid isPermaLink="false">taaft-2026-12-15-vidnix</guid>
+  <pubDate>Tue, 15 Dec 2026 21:10:47 +0000</pubDate>
+  <description>Загрузите снимок и опишите, что в кадре должно двигаться: инструмент соберёт короткую анимацию.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>6</position>
+</item>
+<item>
+  <title>Handshakr связывает заявления компании с подтверждениями</title>
+  <link>https://taaft.co/handshakr-r</link>
+  <guid isPermaLink="false">taaft-2026-12-15-handshakr</guid>
+  <pubDate>Tue, 15 Dec 2026 21:10:47 +0000</pubDate>
+  <description>Сервис оформляет профиль бизнеса, где к отдельным утверждениям можно приложить подтверждающие материалы, доступные для проверки ИИ-агентами.</description>
+  <category>taaft-app</category>
+  <rubric>AI Tools of the Day</rubric>
+  <position>7</position>
+</item>
+<item>
+  <title>Прототип AromaGen смешивает запах по текстовому описанию</title>
+  <link>https://arxiv.org/abs/2604.01650</link>
+  <guid isPermaLink="false">taaft-2026-12-15-aromagen</guid>
+  <pubDate>Tue, 15 Dec 2026 21:10:47 +0000</pubDate>
+  <description>Исследователи MIT Media Lab сделали носимый прототип с 12 базовыми ароматами. Он подбирает пропорции по описанию и меняет их по обратной связи; совпадение с задуманным запахом не гарантировано.</description>
+  <category>taaft-device</category>
+  <rubric>Interesting AI</rubric>
+  <position>8</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/cdc0bd62-239b-4b39-ba35-63951218a7a8/Describe_It_and_Smell_It.jpg</image>
+</item>
+<item>
+  <title>Почему создатели Claude не всегда могут объяснить его ответы</title>
+  <link>https://www.youtube.com/watch?v=drOg1MMECHI</link>
+  <guid isPermaLink="false">taaft-2026-12-15-anthropic-claude</guid>
+  <pubDate>Tue, 15 Dec 2026 21:10:47 +0000</pubDate>
+  <description>В интервью 60 Minutes Дарио Амодеи объяснил разницу между написанием правил и обучением модели. Команда Anthropic исследует внутренние механизмы Claude, но пока не может предсказать или полностью объяснить каждый ответ.</description>
+  <category>taaft</category>
+  <rubric>Inside AI</rubric>
+  <position>9</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/bb869c32-d0b9-4829-9911-a1aff6895843/Researchers_inspect_a_cable-woven_brain__1_.jpg</image>
+</item>
+<item>
+  <title>Бесплатный инструмент превращает фото в карандашный рисунок</title>
+  <link>https://free.theresanaiforthat.com/@gagana-chamathka/pencil-sketch-converter-turn-any-photo-into-detailed-pencil-art/</link>
+  <guid isPermaLink="false">taaft-2026-12-15-pencil-sketch</guid>
+  <pubDate>Tue, 15 Dec 2026 21:10:47 +0000</pubDate>
+  <description>Pencil Sketch Converter стилизует исходное фото под рисунок. Бесплатность и возможность коммерческого использования заявлены в рассылке; условия лучше сверить перед публикацией результата.</description>
+  <category>taaft-free</category>
+  <rubric>Free Tool of the Day</rubric>
+  <position>10</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/2be9b00a-cea4-40c9-9fcc-4dfefb2d5386/9273aa646ce3ecc1-3eed3942-df23-4447-bd3a-be2059ad6538-1797367663.jpg</image>
+</item>
+<item>
+  <title>Local Lens разбирает фотоархив без облака</title>
+  <link>https://github.com/ashesbloom/LocalLens</link>
+  <guid isPermaLink="false">taaft-2026-12-15-local-lens</guid>
+  <pubDate>Tue, 15 Dec 2026 21:10:47 +0000</pubDate>
+  <description>Проект группирует фотографии по людям и местам съёмки. Он работает локально и не перезаписывает оригиналы.</description>
+  <category>taaft-open</category>
+  <rubric>Open Source Finds</rubric>
+  <position>11</position>
+</item>
+<item>
+  <title>Open Artifact делает результаты ИИ редактируемыми</title>
+  <link>https://github.com/JimLiu/open-artifact</link>
+  <guid isPermaLink="false">taaft-2026-12-15-open-artifact</guid>
+  <pubDate>Tue, 15 Dec 2026 21:10:47 +0000</pubDate>
+  <description>Проект позволяет агенту создавать слайды и таблицы, которые можно править вручную. Комментарий к отдельному элементу возвращает его агенту на доработку.</description>
+  <category>taaft-open</category>
+  <rubric>Open Source Finds</rubric>
+  <position>12</position>
+</item>
+<item>
+  <title>Промпт дня: проверить подозрительное сообщение до клика</title>
+  <link>https://taaft.co/scbycp-p</link>
+  <guid isPermaLink="false">taaft-2026-12-15-prompt-scam-check</guid>
+  <pubDate>Tue, 15 Dec 2026 21:10:47 +0000</pubDate>
+  <description>Помогает разобрать письмо, сообщение или объявление, выделить признаки мошенничества и выбрать способ проверки без перехода по подозрительной ссылке.</description>
+  <category>taaft-prompt</category>
+  <rubric>Prompt of the Day</rubric>
+  <position>13</position>
+  <image>https://media.beehiiv.com/uploads/asset/file/c230331e-f76e-432b-b70d-3f56b44d1e5a/Prompt_of_the_Day_7908723087098.jpg</image>
+</item>
+<item>
   <title>OpenAI Skydive управляет компьютером в реальном времени</title>
   <link>https://openai.com/index/meet-skydive/</link>
   <guid isPermaLink="false">taaft-2026-12-14-skydive</guid>
