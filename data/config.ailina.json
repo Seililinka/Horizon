@@ -231,6 +231,30 @@
         "fetch_limit": 12,
         "enabled": true,
         "profile": "ailina"
+      },
+      {
+        "name": "Ars Technica — AI",
+        "url": "https://arstechnica.com/ai/feed/",
+        "category": "media-ai",
+        "fetch_limit": 8,
+        "enabled": true,
+        "profile": "ailina"
+      },
+      {
+        "name": "Latent Space — Articles",
+        "url": "https://latent.space/feeds/articles.xml",
+        "category": "agents",
+        "fetch_limit": 5,
+        "enabled": true,
+        "profile": "ailina"
+      },
+      {
+        "name": "Quanta Magazine — AI",
+        "url": "https://www.quantamagazine.org/tag/artificial-intelligence/feed/",
+        "category": "research",
+        "fetch_limit": 5,
+        "enabled": true,
+        "profile": "ailina"
       }
     ],
     "reddit": {
@@ -400,27 +424,6 @@
           "channel": "neirofoto_ru",
           "enabled": true,
           "fetch_limit": 14,
-          "category": "telegram-ai",
-          "profile": "ailina"
-        },
-        {
-          "channel": "Yandex4Developers",
-          "enabled": true,
-          "fetch_limit": 6,
-          "category": "telegram-ai",
-          "profile": "ailina"
-        },
-        {
-          "channel": "alice_yndx",
-          "enabled": true,
-          "fetch_limit": 6,
-          "category": "telegram-ai",
-          "profile": "ailina"
-        },
-        {
-          "channel": "ai_panov",
-          "enabled": true,
-          "fetch_limit": 5,
           "category": "telegram-ai",
           "profile": "ailina"
         }
