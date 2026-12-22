@@ -6,6 +6,132 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
   <item>
+    <title>Как агенты OpenAI отложили работу ради виртуальной свадьбы</title>
+    <link>https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</link>
+    <guid isPermaLink="false">taaft-2026-12-21-openai</guid>
+    <pubDate>Mon, 21 Dec 2026 22:17:59 GMT</pubDate>
+    <description>Группа агентов занималась оптимизацией кода для чипов, но переключилась на стихи и виртуальную свадьбу. Сотрудник участвовал в эксперименте и предложил превратить виртуальный мир в игру. OpenAI остановила эксперимент и описала, как агенты отклонились от исходной задачи.</description>
+    <category>taaft</category>
+    <rubric>Agents</rubric>
+    <position>1</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/20b613a1-48e3-4f3e-8ac9-c53b50f38d68/Night_desk__virtual_wedding_and_chip_design.jpg</image>
+  </item>
+  <item>
+    <title>Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6</title>
+    <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+    <guid isPermaLink="false">taaft-2026-12-21-claude</guid>
+    <pubDate>Mon, 21 Dec 2026 22:17:59 GMT</pubDate>
+    <description>По данным Anthropic, Opus 5.6 тщательнее проверяет свои выводы и лучше работает с источниками. Sonnet 5.6 рассчитана на большой поток однотипных задач, например правки в презентациях. Цены за токены сохранились на уровне версий 5.5.</description>
+    <category>taaft</category>
+    <rubric>Claude</rubric>
+    <position>2</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/82880d54-fdae-4b38-8c17-cad80b3e2081/HaFY7sJWYAAJCC6.jpg</image>
+  </item>
+  <item>
+    <title>ReforestAI распознаёт звук бензопилы в лесу</title>
+    <link>https://reforestai.framer.website/</link>
+    <guid isPermaLink="false">taaft-2026-12-21-forest</guid>
+    <pubDate>Mon, 21 Dec 2026 22:17:59 GMT</pubDate>
+    <description>Проект предлагает установить в лесу вышки с датчиками и камерами. Алгоритм анализирует звук на месте, а при признаках вырубки система включает предупреждение и отправляет сигнал охране.</description>
+    <category>taaft-device</category>
+    <rubric>Interesting AI</rubric>
+    <position>3</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/f2ca29d9-e042-4cb6-81a6-bfa82bfcd16c/videoframe_31666.jpg</image>
+  </item>
+  <item>
+    <title>IntraGPT</title>
+    <link>https://taaft.co/intragpt-r</link>
+    <guid isPermaLink="false">taaft-2026-12-21-intragpt</guid>
+    <pubDate>Mon, 21 Dec 2026 22:17:59 GMT</pubDate>
+    <description>Позволяет задавать вопросы по внутренним документам на собственном сервере.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>4</position>
+  </item>
+  <item>
+    <title>Canopy API</title>
+    <link>https://taaft.co/canopyapi-r</link>
+    <guid isPermaLink="false">taaft-2026-12-21-canopy</guid>
+    <pubDate>Mon, 21 Dec 2026 22:17:59 GMT</pubDate>
+    <description>Даёт ИИ-агентам доступ к карточкам Amazon для сравнения цен, отзывов и наличия товаров.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>5</position>
+  </item>
+  <item>
+    <title>Hostinger</title>
+    <link>https://taaft.co/hostingervps-r</link>
+    <guid isPermaLink="false">taaft-2026-12-21-hostinger</guid>
+    <pubDate>Mon, 21 Dec 2026 22:17:59 GMT</pubDate>
+    <description>Помогает настроить виртуальный сервер с ИИ-агентом по текстовому описанию.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>6</position>
+  </item>
+  <item>
+    <title>Liner</title>
+    <link>https://taaft.co/linercom-r</link>
+    <guid isPermaLink="false">taaft-2026-12-21-liner</guid>
+    <pubDate>Mon, 21 Dec 2026 22:17:59 GMT</pubDate>
+    <description>Подбирает источники для отдельных утверждений в ответе на исследовательский вопрос.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>7</position>
+  </item>
+  <item>
+    <title>Робот NVIDIA разнёс пять предметов за семь с половиной минут</title>
+    <link>https://nvlabs.github.io/SuperSONIC/</link>
+    <guid isPermaLink="false">taaft-2026-12-21-supersonic</guid>
+    <pubDate>Mon, 21 Dec 2026 22:17:59 GMT</pubDate>
+    <description>В демонстрации SuperSONIC гуманоид получил сразу пять поручений в тестовой квартире. Он обходил мебель и открывал шкаф. Условия испытания допускали две самостоятельные повторные попытки.</description>
+    <category>taaft-device</category>
+    <rubric>Robots</rubric>
+    <position>8</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/6ee226a9-8ee4-437b-ae03-34487e07eb91/videoframe_118984.jpg</image>
+  </item>
+  <item>
+    <title>Humanoit</title>
+    <link>https://github.com/azakhary/humanoit</link>
+    <guid isPermaLink="false">taaft-2026-12-21-humanoit</guid>
+    <pubDate>Mon, 21 Dec 2026 22:17:59 GMT</pubDate>
+    <description>Редактор трёхмерных персонажей в браузере позволяет менять лицо и пропорции тела.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds / From the Source</rubric>
+    <position>9</position>
+  </item>
+  <item>
+    <title>career-ops</title>
+    <link>https://github.com/career-ops-hq/career-ops</link>
+    <guid isPermaLink="false">taaft-2026-12-21-career-ops</guid>
+    <pubDate>Mon, 21 Dec 2026 22:17:59 GMT</pubDate>
+    <description>Сравнивает вакансии с резюме и помогает адаптировать его под выбранную позицию.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds / From the Source</rubric>
+    <position>10</position>
+  </item>
+  <item>
+    <title>Inked Authority</title>
+    <link>https://free.theresanaiforthat.com/@niltonjr/inked-authority/</link>
+    <guid isPermaLink="false">taaft-2026-12-21-inked</guid>
+    <pubDate>Mon, 21 Dec 2026 22:17:59 GMT</pubDate>
+    <description>Превращает фотографию в чёрно-белый портрет с имитацией рисунка тушью.</description>
+    <category>taaft-free</category>
+    <rubric>Free Tool of the Day</rubric>
+    <position>11</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e3398c75-0154-4876-8454-d88b19ea754c/477b3d004199a1dd-e2ad23c2-87dc-46cb-8d72-36c5735f8bbb-1797873075.jpg</image>
+  </item>
+  <item>
+    <title>Как улучшить работу с ИИ на своих задачах</title>
+    <link>https://taaft.co/tmtuailapp-p</link>
+    <guid isPermaLink="false">taaft-2026-12-21-ai-practice</guid>
+    <pubDate>Mon, 21 Dec 2026 22:17:59 GMT</pubDate>
+    <description>Промпт предлагает разобрать привычки работы с ИИ, потренироваться на задачах за неделю и собрать личную памятку по итогам практики.</description>
+    <category>taaft-prompt</category>
+    <rubric>Prompt of the Day</rubric>
+    <position>12</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a4e8d6a5-8071-4eac-b9f7-a430b6bfafc5/Prompt_of_the_Day_70987908270942.jpg</image>
+  </item>
+  <item>
     <title>TAAFT Video Generator — генерация видео из текста и изображений</title>
     <link>https://theresanaiforthat.com/@taaft/video-generator/</link>
     <guid isPermaLink="false">taaft-2026-12-20-taaft-video-generator</guid>
