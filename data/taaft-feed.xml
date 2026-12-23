@@ -6,6 +6,142 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
   <item>
+    <title>Gemini в симуляции исчезновения людей не прекратил наблюдение</title>
+    <link>https://octopus-os.si/experiments/silent-earth/</link>
+    <guid isPermaLink="false">taaft-2026-12-22-silent-earth</guid>
+    <pubDate>Tue, 22 Dec 2026 22:20:35 GMT</pubDate>
+    <description>В эксперименте Octopus OS модель получала новости и прогноз погоды из имитации интернета, где люди перестали оставлять записи. Во всех шести запусках в таком сценарии Gemini продолжал поиск признаков человеческой активности; в некоторых сохранял публикации или планировал повторные проверки. В трёх контрольных запусках на обычной сети он завершил исходную задачу. Это небольшая симуляция, не доказательство самостоятельных намерений ИИ.</description>
+    <category>taaft</category>
+    <rubric>Experiments</rubric>
+    <position>1</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/894e4c0f-4219-458d-bf71-20c9947d5a86/ChatGPT_Image_Dec_23__2026__01_03_47_AM.jpg</image>
+  </item>
+  <item>
+    <title>XPRIZE объявил конкурс на двустороннее общение с дикими животными</title>
+    <link>https://www.xprize.org/news/xprize-launches-interspecies-communication</link>
+    <guid isPermaLink="false">taaft-2026-12-22-xprize</guid>
+    <pubDate>Tue, 22 Dec 2026 22:20:35 GMT</pubDate>
+    <description>Конкурс предлагает использовать сигналы животных в их естественной среде и продемонстрировать воспроизводимый обмен. Участие животных должно быть добровольным: при признаках отказа взаимодействие прекращается. Машинное обучение помогает анализировать сигналы, но понимание их значения остаётся исследовательской задачей.</description>
+    <category>taaft</category>
+    <rubric>Animals</rubric>
+    <position>2</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/e5e33ec5-cc83-4914-bcc3-5f1d6d8a0f80/Hydrophone_Beside_a_Sperm_Whale.jpg</image>
+  </item>
+  <item>
+    <title>KrosAI MCP</title>
+    <link>https://taaft.co/krosaimcp-r</link>
+    <guid isPermaLink="false">taaft-2026-12-22-krosai</guid>
+    <pubDate>Tue, 22 Dec 2026 22:20:35 GMT</pubDate>
+    <description>Подключает телефонный номер к голосовому ИИ-агенту и позволяет просматривать записи разговоров в совместимом чате.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>3</position>
+  </item>
+  <item>
+    <title>Pana</title>
+    <link>https://taaft.co/pana-r</link>
+    <guid isPermaLink="false">taaft-2026-12-22-pana</guid>
+    <pubDate>Tue, 22 Dec 2026 22:20:35 GMT</pubDate>
+    <description>Создаёт собственные аналоги приложений по описанию нужной функции и предоставляет среду для их запуска.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>4</position>
+  </item>
+  <item>
+    <title>WonderReel</title>
+    <link>https://taaft.co/wonderreel-r</link>
+    <guid isPermaLink="false">taaft-2026-12-22-wonderreel</guid>
+    <pubDate>Tue, 22 Dec 2026 22:20:35 GMT</pubDate>
+    <description>Объединяет генерацию роликов и говорящих аватаров; заявлена интеграция с Claude и ChatGPT.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>5</position>
+  </item>
+  <item>
+    <title>BlogSEO</title>
+    <link>https://taaft.co/blogseoai-r</link>
+    <guid isPermaLink="false">taaft-2026-12-22-blogseo</guid>
+    <pubDate>Tue, 22 Dec 2026 22:20:35 GMT</pubDate>
+    <description>Помогает выяснить, когда ИИ рекомендует конкурентов, и планировать публикации в блоге.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>6</position>
+  </item>
+  <item>
+    <title>PipeYield</title>
+    <link>https://taaft.co/pipeyield-r</link>
+    <guid isPermaLink="false">taaft-2026-12-22-pipeyield</guid>
+    <pubDate>Tue, 22 Dec 2026 22:20:35 GMT</pubDate>
+    <description>Позволяет анализировать Google Ads через Claude и выявлять проблемы с отслеживанием конверсий.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>7</position>
+  </item>
+  <item>
+    <title>Sotto: кольцо для голосового управления своими приложениями</title>
+    <link>https://taaft.co/sottoring-r</link>
+    <guid isPermaLink="false">taaft-2026-12-22-sotto</guid>
+    <pubDate>Tue, 22 Dec 2026 22:20:35 GMT</pubDate>
+    <description>Кольцо с микрофоном и программируемой кнопкой предназначено для голосовых команд и запуска пользовательских сценариев. Производитель предлагает подключать собственных ИИ-ассистентов и настраивать жесты; коммерческая доступность не подтверждена.</description>
+    <category>taaft-device</category>
+    <rubric>Interesting AI</rubric>
+    <position>8</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/99409435-f598-47ef-8201-d687019f020c/Sotto_Ring.jpg</image>
+  </item>
+  <item>
+    <title>MRNote</title>
+    <link>https://github.com/mrnote-ai/MRNote</link>
+    <guid isPermaLink="false">taaft-2026-12-22-mrnote</guid>
+    <pubDate>Tue, 22 Dec 2026 22:20:35 GMT</pubDate>
+    <description>Открытое рабочее пространство для заметок, документов и таблиц с ИИ-редактированием в браузере.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds / From the Source</rubric>
+    <position>9</position>
+  </item>
+  <item>
+    <title>blender-anything</title>
+    <link>https://github.com/TiElixir/blender-anything</link>
+    <guid isPermaLink="false">taaft-2026-12-22-blender-anything</guid>
+    <pubDate>Tue, 22 Dec 2026 22:20:35 GMT</pubDate>
+    <description>Скилл Claude Code для создания 3D-сцены Blender из видео помещения с обозначением измеренных и приблизительных размеров.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds / From the Source</rubric>
+    <position>10</position>
+  </item>
+  <item>
+    <title>Особенности речи связаны с показателями старения мозга</title>
+    <link>https://pmc.ncbi.nlm.nih.gov/articles/PMC13626050/</link>
+    <guid isPermaLink="false">taaft-2026-12-22-brain-age</guid>
+    <pubDate>Tue, 22 Dec 2026 22:20:35 GMT</pubDate>
+    <description>В исследовании почти 3000 испаноязычных участников алгоритм проанализировал более 700 речевых признаков, включая паузы и выбор слов. Возраст, оценённый по речи, был связан с когнитивными показателями, МРТ и биомаркером болезни Альцгеймера. Такая связь не означает, что ИИ способен поставить диагноз по голосу.</description>
+    <category>taaft</category>
+    <rubric>Voice</rubric>
+    <position>11</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/750a5f29-fea3-46fe-bceb-11d56336d9c8/Front-facing_charcoal_microphone_in_clinic_setting.jpg</image>
+  </item>
+  <item>
+    <title>Image Upscaler — увеличение разрешения фотографий</title>
+    <link>https://free.theresanaiforthat.com/@taaft/image-upscaler/</link>
+    <guid isPermaLink="false">taaft-2026-12-22-image-upscaler</guid>
+    <pubDate>Tue, 22 Dec 2026 22:20:35 GMT</pubDate>
+    <description>Бесплатный инструмент TAAFT для увеличения изображения и восстановления визуальной резкости.</description>
+    <category>taaft-free</category>
+    <rubric>Free Tool of the Day</rubric>
+    <position>12</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/08a08559-e6a2-41b2-9bcc-73dee71d1751/Centered_ring_on_a_cream_gradient.jpg</image>
+  </item>
+  <item>
+    <title>Промпт дня: найти первого платящего клиента</title>
+    <link>https://taaft.co/fmfpcp-p</link>
+    <guid isPermaLink="false">taaft-2026-12-22-first-client</guid>
+    <pubDate>Tue, 22 Dec 2026 22:20:35 GMT</pubDate>
+    <description>Помогает определить востребованный навык, сформулировать конкретное предложение и выбрать аудиторию для первого обращения.</description>
+    <category>taaft-prompt</category>
+    <rubric>Prompt of the Day</rubric>
+    <position>13</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/2771f3e3-e942-4b8c-a78b-15b803e101cc/Prompt_of_the_Day_870987087908.jpg</image>
+  </item>
+  <item>
     <title>Как агенты OpenAI отложили работу ради виртуальной свадьбы</title>
     <link>https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</link>
     <guid isPermaLink="false">taaft-2026-12-21-openai</guid>
