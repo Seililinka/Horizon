@@ -6,6 +6,142 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
   <item>
+    <title>Зачем в Кремниевой долине приглашают астрологов</title>
+    <link>https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12</link>
+    <guid isPermaLink="false">taaft-2026-12-23-astrology</guid>
+    <pubDate>Wed, 23 Dec 2026 22:45:47 GMT</pubDate>
+    <description>По данным Business Insider, одна из творческих команд OpenAI обсудила на планёрке знаки зодиака сотрудников. Даже участнику встречи было неясно, была ли это разминка для знакомства. Свидетельств того, что компания принимает решения по гороскопу, нет.</description>
+    <category>taaft</category>
+    <rubric>Office Life</rubric>
+    <position>1</position>
+    <image>https://media.beehiiv.com/uploads/asset/file/1e433bfb-e3a2-4c4f-8805-8cbc2032a5b5/Sage_smoke_at_the_conference_table.jpg</image>
+  </item>
+  <item>
+    <title>ChatGPT помогает детям придумать игрушку в мастерской NORAD</title>
+    <link>https://openai.com/index/norad-tracks-santa-2026</link>
+    <guid isPermaLink="false">taaft-2026-12-23-norad</guid>
+    <pubDate>Wed, 23 Dec 2026 22:45:47 GMT</pubDate>
+    <description>На праздничном сайте NORAD можно собрать образ эльфа и распечатать его как раскраску. ChatGPT также рисует игрушку по описанию ребёнка и дописывает сказку с придуманными им деталями.</description>
+    <category>taaft</category>
+    <rubric>Holidays</rubric>
+    <position>2</position>
+    <image>https://media.beehiiv.com/uploads/asset/file/89bec504-8f9e-41c4-aadf-9d69d6d0a6a5/NORAD_Santa_Tracker.jpg</image>
+  </item>
+  <item>
+    <title>Omphalis</title>
+    <link>https://omphalis.ai/highlights</link>
+    <guid isPermaLink="false">taaft-2026-12-23-omphalis</guid>
+    <pubDate>Wed, 23 Dec 2026 22:45:47 GMT</pubDate>
+    <description>Сохраняет выделенные фрагменты сайтов и PDF. По нажатию открывает исходный документ на нужном абзаце.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>3</position>
+  </item>
+  <item>
+    <title>Alloop</title>
+    <link>https://alloop.ai/app</link>
+    <guid isPermaLink="false">taaft-2026-12-23-alloop</guid>
+    <pubDate>Wed, 23 Dec 2026 22:45:47 GMT</pubDate>
+    <description>Записывает еду по фотографии или голосовой заметке и показывает питание рядом с данными о сне и тренировках.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>4</position>
+  </item>
+  <item>
+    <title>Type.com</title>
+    <link>https://docs.type.com/</link>
+    <guid isPermaLink="false">taaft-2026-12-23-type</guid>
+    <pubDate>Wed, 23 Dec 2026 22:45:47 GMT</pubDate>
+    <description>Запускает Claude Code и Codex в облаке по расписанию. Для важных действий можно запросить подтверждение человека.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>5</position>
+  </item>
+  <item>
+    <title>Yahini</title>
+    <link>https://yahini.io/</link>
+    <guid isPermaLink="false">taaft-2026-12-23-yahini</guid>
+    <pubDate>Wed, 23 Dec 2026 22:45:47 GMT</pubDate>
+    <description>Анализирует сайт и предлагает темы публикаций, ключевые слова и черновики статей.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>6</position>
+  </item>
+  <item>
+    <title>Octen</title>
+    <link>https://docs.octen.ai/overview/introduction</link>
+    <guid isPermaLink="false">taaft-2026-12-23-octen</guid>
+    <pubDate>Wed, 23 Dec 2026 22:45:47 GMT</pubDate>
+    <description>Подключает приложения и ИИ-агентов к поиску по свежим веб-страницам через API.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>7</position>
+  </item>
+  <item>
+    <title>GPT-Ada создаёт трёхмерные сцены, которые можно править по частям</title>
+    <link>https://openai.com/index/animating-worlds/</link>
+    <guid isPermaLink="false">taaft-2026-12-23-ada</guid>
+    <pubDate>Wed, 23 Dec 2026 22:45:47 GMT</pubDate>
+    <description>В эксперименте OpenAI модель пишет код для 3D-редактора. Художник может изменить движение одного персонажа или поведение ткани вручную либо через диалог. В демонстрации с горным козлом физическая симуляция определяет, как шарф цепляется за рога.</description>
+    <category>taaft</category>
+    <rubric>Interesting AI</rubric>
+    <position>8</position>
+    <image>https://media.beehiiv.com/uploads/asset/file/5b5f521d-f0c8-43e6-be2d-12e7fe8e6ee8/OpenAI_Models.jpg</image>
+  </item>
+  <item>
+    <title>PhoneBox</title>
+    <link>https://github.com/ersinkoc/phonebox</link>
+    <guid isPermaLink="false">taaft-2026-12-23-phonebox</guid>
+    <pubDate>Wed, 23 Dec 2026 22:45:47 GMT</pubDate>
+    <description>Превращает старый Android-смартфон в настольную панель для контроля лимитов Claude и Codex и подтверждения действий агентов.</description>
+    <category>taaft-open</category>
+    <rubric>From the Source</rubric>
+    <position>9</position>
+  </item>
+  <item>
+    <title>sleepytoken</title>
+    <link>https://github.com/erkamyaman/sleepytoken</link>
+    <guid isPermaLink="false">taaft-2026-12-23-sleepytoken</guid>
+    <pubDate>Wed, 23 Dec 2026 22:45:47 GMT</pubDate>
+    <description>Перед сбросом лимита запускает агентов по задачам из заметок. К утру готовит отчёт о проделанной работе.</description>
+    <category>taaft-open</category>
+    <rubric>From the Source</rubric>
+    <position>10</position>
+  </item>
+  <item>
+    <title>Figure объединила 400 роботов для обучения на общих ошибках</title>
+    <link>https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale</link>
+    <guid isPermaLink="false">taaft-2026-12-23-loop</guid>
+    <pubDate>Wed, 23 Dec 2026 22:45:47 GMT</pubDate>
+    <description>На полигоне The Loop роботы тренируются у кухонных моек и посудомоечных машин. По данным Figure, каждые пять минут они передают данные об удачных и неудачных попытках для обучения общей модели. Как навыки перенесутся на реальные кухни, ещё предстоит проверить.</description>
+    <category>taaft-device</category>
+    <rubric>Robots</rubric>
+    <position>11</position>
+    <image>https://media.beehiiv.com/uploads/asset/file/86e87261-9e0a-4464-b4a1-877f8477c519/Figure_Loop.jpg</image>
+  </item>
+  <item>
+    <title>SurrealAi</title>
+    <link>https://free.theresanaiforthat.com/@surrealai/surrealimai/</link>
+    <guid isPermaLink="false">taaft-2026-12-23-surrealai</guid>
+    <pubDate>Wed, 23 Dec 2026 22:45:47 GMT</pubDate>
+    <description>Рисует сюрреалистичные сцены по описанию сна. В запросе можно отдельно задать освещение и настроение.</description>
+    <category>taaft-free</category>
+    <rubric>Free Tool of the Day</rubric>
+    <position>12</position>
+    <image>https://media.beehiiv.com/uploads/asset/file/1f392014-87d1-4d05-8c78-c9b55be63778/surrealimai_2544597-d7d936e5-e139-444e-8db8-610e9cff024d-1798064248.jpg</image>
+  </item>
+  <item>
+    <title>Промпт дня — собрать своего ИИ-помощника</title>
+    <link>https://taaft.co/bmoaiap-p</link>
+    <guid isPermaLink="false">taaft-2026-12-23-assistant</guid>
+    <pubDate>Wed, 23 Dec 2026 22:45:47 GMT</pubDate>
+    <description>Помощник по одному задаёт вопросы о повторяющейся задаче, собирает ваши правила и стиль в инструкцию для ChatGPT, Claude или Gemini и предлагает первый тестовый запрос.</description>
+    <category>taaft-prompt</category>
+    <rubric>Prompt of the Day</rubric>
+    <position>13</position>
+    <image>https://media.beehiiv.com/uploads/asset/file/a4783ed8-c51d-4e4c-8fd3-9c7dc0959552/Prompt_of_the_Day_9087921384721.jpg</image>
+  </item>
+  <item>
     <title>Gemini в симуляции исчезновения людей не прекратил наблюдение</title>
     <link>https://octopus-os.si/experiments/silent-earth/</link>
     <guid isPermaLink="false">taaft-2026-12-22-silent-earth</guid>
