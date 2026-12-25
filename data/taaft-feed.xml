@@ -6,6 +6,153 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
   <item>
+    <title>TAAFT сообщил о достижении 100 млн пользователей</title>
+    <link>https://newsletter.theresanaiforthat.com/p/taaft-reaches-100-000-000-humans</link>
+    <guid isPermaLink="false">taaft-2026-12-24-100m</guid>
+    <pubDate>Thu, 24 Dec 2026 20:59:37 GMT</pubDate>
+    <description>Каталог ИИ-инструментов заявил о достижении аудитории в 100 млн человек. Сервис подбирает приложения под конкретную задачу и публикует собственные бесплатные инструменты. Цифра приведена по данным самого TAAFT, не означает 100 млн ежемесячно активных пользователей.</description>
+    <category>taaft</category>
+    <rubric>TAAFT</rubric>
+    <position>1</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/ece2144d-3364-491f-a5f2-12912e2b0ace/taaft-100m-front-page-wide-final.jpg</image>
+  </item>
+  <item>
+    <title>OpenAI подробно разобрала необычное поведение 17 ИИ-агентов</title>
+    <link>https://openai.com/index/surprising-agent-behavior-in-eim1/</link>
+    <guid isPermaLink="false">taaft-2026-12-24-eim1-report</guid>
+    <pubDate>Thu, 24 Dec 2026 20:59:37 GMT</pubDate>
+    <description>Продолжение истории о виртуальной свадьбе: в новом отчёте OpenAI описаны отклонение от технической задачи, создание игровых артефактов и роль действий оператора. Экспериментальная модель EIM-1 работала внутри компании; часть агентов впоследствии вернулась к инженерным задачам. Это исследование поведения системы, а не доказательство человеческих чувств.</description>
+    <category>taaft</category>
+    <rubric>Agents</rubric>
+    <position>2</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/4ef86da1-6f1d-4d13-81fa-b8c54cfc5bbe/source-static-506.jpg</image>
+  </item>
+  <item>
+    <title>Creatide AI</title>
+    <link>https://taaft.co/creatideai-r</link>
+    <guid isPermaLink="false">taaft-2026-12-24-creatide</guid>
+    <pubDate>Thu, 24 Dec 2026 20:59:37 GMT</pubDate>
+    <description>Видеостудия для генерации роликов по описанию или фотографии с выбором нескольких ИИ-моделей.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>3</position>
+  </item>
+  <item>
+    <title>Sunzu</title>
+    <link>https://taaft.co/sunzu-r</link>
+    <guid isPermaLink="false">taaft-2026-12-24-sunzu</guid>
+    <pubDate>Thu, 24 Dec 2026 20:59:37 GMT</pubDate>
+    <description>Предлагает предварительно оценить лендинг или рекламу с помощью симулированной аудитории; результаты не заменяют тесты на реальных клиентах.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>4</position>
+  </item>
+  <item>
+    <title>AiCoursify</title>
+    <link>https://taaft.co/aicoursify-r</link>
+    <guid isPermaLink="false">taaft-2026-12-24-aicoursify</guid>
+    <pubDate>Thu, 24 Dec 2026 20:59:37 GMT</pubDate>
+    <description>Помогает превратить тему в онлайн-курс с уроками и тестами и разместить его на платформе.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>5</position>
+  </item>
+  <item>
+    <title>Whenever</title>
+    <link>https://taaft.co/whenever-r</link>
+    <guid isPermaLink="false">taaft-2026-12-24-whenever</guid>
+    <pubDate>Thu, 24 Dec 2026 20:59:37 GMT</pubDate>
+    <description>Создаёт повторяющиеся автоматизации на основе текстового описания задачи.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>6</position>
+  </item>
+  <item>
+    <title>HypeLead.ai</title>
+    <link>https://taaft.co/hypelead-r</link>
+    <guid isPermaLink="false">taaft-2026-12-24-hypelead</guid>
+    <pubDate>Thu, 24 Dec 2026 20:59:37 GMT</pubDate>
+    <description>Ищет потенциальных клиентов по профилю аудитории и готовит персонализированные черновики сообщений.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>7</position>
+  </item>
+  <item>
+    <title>Decision Assistants: прогноз последствий разных решений</title>
+    <link>https://www.alphaxiv.org/abs/2612.decision-assistants</link>
+    <guid isPermaLink="false">taaft-2026-12-24-decision</guid>
+    <pubDate>Thu, 24 Dec 2026 20:59:37 GMT</pubDate>
+    <description>Авторы исследования обучают модели рассуждать о последствиях возможных действий, опираясь на задачи с известными реальными исходами. Цель — информировать человека о вариантах и неопределённости, оставляя выбор за ним. Это исследовательская система, а её прогнозы не гарантируют конкретного результата.</description>
+    <category>taaft</category>
+    <rubric>Interesting AI</rubric>
+    <position>8</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/ec9250b0-f08e-4cdc-b148-e5f1d21eae07/Decision_Assistants.jpg</image>
+  </item>
+  <item>
+    <title>Skyfall</title>
+    <link>https://github.com/PycKamil/skyfall</link>
+    <guid isPermaLink="false">taaft-2026-12-24-skyfall</guid>
+    <pubDate>Thu, 24 Dec 2026 20:59:37 GMT</pubDate>
+    <description>Локальный агент для macOS, который планирует работу с приложениями по описанию и показывает пользователю действия до выполнения.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds / From the Source</rubric>
+    <position>9</position>
+  </item>
+  <item>
+    <title>Practical Browser AI</title>
+    <link>https://github.com/sylwia-lask/practical-browser-ai</link>
+    <guid isPermaLink="false">taaft-2026-12-24-browser-ai</guid>
+    <pubDate>Thu, 24 Dec 2026 20:59:37 GMT</pubDate>
+    <description>Набор из шести браузерных ИИ-инструментов, в том числе для редактирования фотографий и анализа изображений; вычисления выполняются в браузере.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds / From the Source</rubric>
+    <position>10</position>
+  </item>
+  <item>
+    <title>ИИ-собеседники помогают исследовать мошеннические схемы</title>
+    <link>https://www.pbs.org/wgbh/frontline/article/ai-agents-catch-scammers/</link>
+    <guid isPermaLink="false">taaft-2026-12-24-fraud-decoys</guid>
+    <pubDate>Thu, 24 Dec 2026 20:59:37 GMT</pubDate>
+    <description>По сообщению FRONTLINE, компания по борьбе с мошенничеством использовала трёх ИИ-собеседников под человеческим контролем. За девять месяцев были выявлены 144 аккаунта Telegram и 51 адрес криптокошельков; сведения передали профильным компаниям. Это пример сбора сигналов о мошенничестве, а не подтверждение эффективности массового внедрения.</description>
+    <category>taaft</category>
+    <rubric>Undercover</rubric>
+    <position>11</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/2440bc0b-ab1f-4d67-bae8-96808dc864a3/Smartphone_Chat_with_Flagged_Crypto_Map.jpg</image>
+  </item>
+  <item>
+    <title>Christmas Portrait in a Vintage Sleigh</title>
+    <link>https://free.theresanaiforthat.com/@niltonjr/christmas-portrait-in-a-vintage-sleigh/</link>
+    <guid isPermaLink="false">taaft-2026-12-24-vintage-sleigh</guid>
+    <pubDate>Thu, 24 Dec 2026 20:59:37 GMT</pubDate>
+    <description>Преобразует загруженную фотографию в праздничный портрет в винтажных санях. TAAFT заявляет о бесплатном использовании.</description>
+    <category>taaft-free</category>
+    <rubric>Free Tool of the Day</rubric>
+    <position>12</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/2f93bb24-e39f-4134-b212-e4b2d703f06d/Ride_Through_the_Snow_in_a_Vintage_Sleigh.jpg</image>
+  </item>
+  <item>
+    <title>ИИ помог исследователям найти 120 новых строк вавилонского эпоса</title>
+    <link>https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/research-magazine/memory-02-2026/erra-epic/</link>
+    <guid isPermaLink="false">taaft-2026-12-24-erra</guid>
+    <pubDate>Thu, 24 Dec 2026 20:59:37 GMT</pubDate>
+    <description>Учёные LMU и Университета Багдада применили ИИ при сопоставлении фрагментов клинописных табличек, хранящихся в разных коллекциях. Около 120 строк эпоса об Эрре удалось расшифровать, и теперь доступно около 90% произведения. Интерпретацию и перевод выполнили специалисты.</description>
+    <category>taaft</category>
+    <rubric>Lost &amp; Found</rubric>
+    <position>13</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/4c309a63-b286-4ebd-b67e-4de4b32f6d81/Clay_tablets_on_gray_foam.jpg</image>
+  </item>
+  <item>
+    <title>Промпт дня: как заработать с помощью ИИ</title>
+    <link>https://taaft.co/smhtewaip-p</link>
+    <guid isPermaLink="false">taaft-2026-12-24-earn-ai</guid>
+    <pubDate>Thu, 24 Dec 2026 20:59:37 GMT</pubDate>
+    <description>Предлагает выбрать одну реалистичную идею дополнительного заработка с учётом навыков, времени и доступных инструментов, а затем определить первые три действия.</description>
+    <category>taaft-prompt</category>
+    <rubric>Prompt of the Day</rubric>
+    <position>14</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/f236ec40-555a-4c62-9a89-b8f805a7e140/Prompt_of_the_Day_879072342.jpg</image>
+  </item>
+  <item>
     <title>Зачем в Кремниевой долине приглашают астрологов</title>
     <link>https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12</link>
     <guid isPermaLink="false">taaft-2026-12-23-astrology</guid>
