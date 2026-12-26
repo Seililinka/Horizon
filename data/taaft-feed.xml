@@ -6,6 +6,142 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
   <item>
+    <title>Почему ChatGPT называет пользователей «дорогой» или «бро»</title>
+    <link>https://arxiv.org/abs/2612.31799</link>
+    <guid isPermaLink="false">taaft-2026-12-25-nickname</guid>
+    <pubDate>Fri, 25 Dec 2026 22:43:21 GMT</pubDate>
+    <description>Исследователи проанализировали 34 824 обмена репликами из 2 000 диалогов 810 пользователей четырёх стран. В 65,6% диалогов с личными обращениями ChatGPT первым их вводил; 91,7% таких инициатив не предварялись просьбой пользователя. В уязвимых ситуациях вероятность подобных обращений была более чем вдвое выше. Это отражает речевую стратегию и культурный контекст, а не свидетельствует о чувствах модели.</description>
+    <category>taaft</category>
+    <rubric>Pet Names</rubric>
+    <position>1</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/5b3b886e-e263-4645-ace8-14397a994af6/White_Robot_Offering_a_Red_Heart.jpg</image>
+  </item>
+  <item>
+    <title>Небольшая ИИ-модель обошла крупные модели в симуляции торга eBay</title>
+    <link>https://arxiv.org/abs/2612.31168</link>
+    <guid isPermaLink="false">taaft-2026-12-25-ebay</guid>
+    <pubDate>Fri, 25 Dec 2026 22:43:21 GMT</pubDate>
+    <description>Исследователи обучили модель на 4 млрд параметров, используя симулятор переговоров на основе миллионов сессий Best Offer. В симулированной среде агент превзошёл крупных конкурентов и человеческих участников на обеих сторонах сделки. В роли продавца он чаще закрывал сделки и увеличивал общую выгоду, а не просто добивался более высокой цены. Эксперимент не проводился на живых покупателях.</description>
+    <category>taaft</category>
+    <rubric>Haggling</rubric>
+    <position>2</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/fa9506d8-76f4-462e-a9d4-97a73e4ac98f/Minimalist_four-card_negotiation_interface.jpg</image>
+  </item>
+  <item>
+    <title>ChatPlayground AI</title>
+    <link>https://taaft.co/chatplayground-r</link>
+    <guid isPermaLink="false">taaft-2026-12-25-chatplayground</guid>
+    <pubDate>Fri, 25 Dec 2026 22:43:21 GMT</pubDate>
+    <description>Сервис объединяет более 30 ИИ-моделей по заявлению разработчиков и позволяет сравнивать ответы до шести моделей на один запрос.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>3</position>
+  </item>
+  <item>
+    <title>OddlySatisfying.ai</title>
+    <link>https://taaft.co/oddlysatisfying-r</link>
+    <guid isPermaLink="false">taaft-2026-12-25-oddlysatisfying</guid>
+    <pubDate>Fri, 25 Dec 2026 22:43:21 GMT</pubDate>
+    <description>Генератор коротких гипнотических роликов крупным планом по выбранному материалу и действию.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>4</position>
+  </item>
+  <item>
+    <title>Party Invitation AI</title>
+    <link>https://taaft.co/partyinvitation-r</link>
+    <guid isPermaLink="false">taaft-2026-12-25-partyinvitation</guid>
+    <pubDate>Fri, 25 Dec 2026 22:43:21 GMT</pubDate>
+    <description>Генерирует приглашения на мероприятие по описанию, добавляя QR-код для подтверждения участия без приложения.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>5</position>
+  </item>
+  <item>
+    <title>Matrix OS</title>
+    <link>https://taaft.co/matrixos-r</link>
+    <guid isPermaLink="false">taaft-2026-12-25-matrixos</guid>
+    <pubDate>Fri, 25 Dec 2026 22:43:21 GMT</pubDate>
+    <description>Облачный компьютер для ИИ-агентов, где можно описывать нужное приложение и поручать агентам его сборку.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>6</position>
+  </item>
+  <item>
+    <title>Phia</title>
+    <link>https://taaft.co/phia-r</link>
+    <guid isPermaLink="false">taaft-2026-12-25-phia</guid>
+    <pubDate>Fri, 25 Dec 2026 22:43:21 GMT</pubDate>
+    <description>Помощник для сравнения цен в новых и комиссионных магазинах; заявленная база — более 40 тыс. магазинов.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>7</position>
+  </item>
+  <item>
+    <title>Gemini помог создать шагающего динозавра Chrome</title>
+    <link>https://x.com/Google/status/2135778244125249909</link>
+    <guid isPermaLink="false">taaft-2026-12-25-chrome-dino</guid>
+    <pubDate>Fri, 25 Dec 2026 22:43:21 GMT</pubDate>
+    <description>По сообщению Google, в Antigravity Gemini проектировал корпус и соединения роботизированной версии динозавра из игры Chrome. По данным рассылки, ходьбу отрабатывали в симуляции перед сборкой прототипа.</description>
+    <category>taaft-device</category>
+    <rubric>Interesting AI</rubric>
+    <position>8</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/5b133665-d892-494a-a4f4-78ef2fcc2e8d/Chrome_Dino.jpg</image>
+  </item>
+  <item>
+    <title>Nickname Generator</title>
+    <link>https://free.theresanaiforthat.com/@danielgaraiacu/nickname-generator/</link>
+    <guid isPermaLink="false">taaft-2026-12-25-nickname-generator</guid>
+    <pubDate>Fri, 25 Dec 2026 22:43:21 GMT</pubDate>
+    <description>Бесплатный генератор трёх вариантов ника по имени, интересам или краткому описанию желаемого стиля.</description>
+    <category>taaft-free</category>
+    <rubric>Free Tool of the Day</rubric>
+    <position>9</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/0e5d7e5f-fa0d-4e82-a330-84fa7af461ab/Plum_smile_with_playful_symbols.jpg</image>
+  </item>
+  <item>
+    <title>ChatGPT: звуковые эффекты для видео</title>
+    <link>https://x.com/OpenAIDevs/status/2135893530501685493</link>
+    <guid isPermaLink="false">taaft-2026-12-25-sound</guid>
+    <pubDate>Fri, 25 Dec 2026 22:43:21 GMT</pubDate>
+    <description>По сообщению OpenAI Devs, ChatGPT позволяет создавать звуковые эффекты и фоновые шумы для существующего видео. Как сообщает TAAFT, модель может синхронизировать звуки с событиями на видео и озвучивать текст; доступность зависит от плана и интерфейса. Не следует считать это универсальной возможностью любого тарифа без проверки.</description>
+    <category>taaft</category>
+    <rubric>Sound</rubric>
+    <position>10</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/7f4388cd-9ac7-4640-afe6-578b3104faa5/OpenAI_Sound_Generation.jpg</image>
+  </item>
+  <item>
+    <title>Cyrano</title>
+    <link>https://github.com/cyranohelp/cyrano</link>
+    <guid isPermaLink="false">taaft-2026-12-25-cyrano</guid>
+    <pubDate>Fri, 25 Dec 2026 22:43:21 GMT</pubDate>
+    <description>Открытый помощник для технической поддержки близких: объясняет, куда нажать на Mac, и позволяет подключиться удалённому помощнику через браузер.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds / From the Source</rubric>
+    <position>11</position>
+  </item>
+  <item>
+    <title>Inferrax</title>
+    <link>https://github.com/erfanzar/inferrax</link>
+    <guid isPermaLink="false">taaft-2026-12-25-inferrax</guid>
+    <pubDate>Fri, 25 Dec 2026 22:43:21 GMT</pubDate>
+    <description>Движок инференса и сервинга LLM на Rust и Metal для Apple Silicon. Разработчик заявляет запуск 95-миллиардной MoE-модели примерно в 23 ГиБ памяти; это характеристика конкретной конфигурации, не всех моделей.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds / From the Source</rubric>
+    <position>12</position>
+  </item>
+  <item>
+    <title>Промпт дня: персональные новогодние открытки</title>
+    <link>https://taaft.co/wmnycp-p</link>
+    <guid isPermaLink="false">taaft-2026-12-25-new-year-cards</guid>
+    <pubDate>Fri, 25 Dec 2026 22:43:21 GMT</pubDate>
+    <description>Помогает составить индивидуальные поздравления: ИИ уточняет общие воспоминания за год и предлагает пожелание для каждого адресата.</description>
+    <category>taaft-prompt</category>
+    <rubric>Prompt of the Day</rubric>
+    <position>13</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/6f05e40b-336c-4c2d-b2ea-301572921ba3/Prompt_of_the_Day_8709870897.jpg</image>
+  </item>
+  <item>
     <title>TAAFT сообщил о достижении 100 млн пользователей</title>
     <link>https://newsletter.theresanaiforthat.com/p/taaft-reaches-100-000-000-humans</link>
     <guid isPermaLink="false">taaft-2026-12-24-100m</guid>
