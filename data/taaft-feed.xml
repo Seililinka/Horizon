@@ -6,6 +6,142 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
   <item>
+    <title>ИИ в исследованиях старения: от поиска генов до моделей клеток</title>
+    <link>https://www.youtube.com/watch?v=4iCcjhwMJVY</link>
+    <guid isPermaLink="false">taaft-2026-12-26-aging</guid>
+    <pubDate>Sat, 26 Dec 2026 23:45:48 GMT</pubDate>
+    <description>В обзоре TAAFT обсуждается прогноз Рэя Курцвейла на 2032 год и исследования возрастных изменений. В статье Nature Aging повышение экспрессии SRSF1 у небольших групп старых мышей было связано с увеличением медианной продолжительности жизни на 14% и снижением темпа развития хрупкости на 44%. В других проектах ИИ анализирует накопленные эксперименты и строит модели клеточных изменений для поиска потенциальных мишеней. Это доклинические исследования, а не доказанный способ продлить жизнь человека или подтверждение прогноза на 2032 год.</description>
+    <category>taaft</category>
+    <rubric>Aging</rubric>
+    <position>1</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/14b321bb-8ff8-4ef2-aa75-90c9e6fec43a/image_with_play_button__2_.jpg</image>
+  </item>
+  <item>
+    <title>World Labs: Martel превращает фото в редактируемое трёхмерное пространство</title>
+    <link>https://www.worldlabs.ai/blog/martel</link>
+    <guid isPermaLink="false">taaft-2026-12-26-martel</guid>
+    <pubDate>Sat, 26 Dec 2026 23:45:48 GMT</pubDate>
+    <description>Исследовательская модель создаёт 10-метровый блок сцены из изображения примерно за минуту и может расширять мир, соединяя блоки. Поддерживаются входные карты сверху, 3D Gaussian splats и текстурированные mesh-модели. Объекты сохраняют положение при перемещении камеры, а демонстрационные сцены можно исследовать в браузере; недостающие детали генерируются, а не восстанавливаются как достоверные факты.</description>
+    <category>taaft</category>
+    <rubric>3D Worlds</rubric>
+    <position>2</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/f2a15906-23d2-498e-b90d-7545cedf046b/videoframe_3700.jpg</image>
+  </item>
+  <item>
+    <title>Plimo</title>
+    <link>https://taaft.co/plimo-r</link>
+    <guid isPermaLink="false">taaft-2026-12-26-plimo</guid>
+    <pubDate>Sat, 26 Dec 2026 23:45:48 GMT</pubDate>
+    <description>Инструмент преобразует селфи в изображения разных стилей с попыткой сохранить узнаваемость лица, а также генерирует изображения по тексту.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>3</position>
+  </item>
+  <item>
+    <title>fridgesnap.AI</title>
+    <link>https://taaft.co/fridgesnapai-r</link>
+    <guid isPermaLink="false">taaft-2026-12-26-fridgesnap</guid>
+    <pubDate>Sat, 26 Dec 2026 23:45:48 GMT</pubDate>
+    <description>Предлагает рецепты на основе фотографии продуктов в холодильнике.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>4</position>
+  </item>
+  <item>
+    <title>LightPDF</title>
+    <link>https://taaft.co/lightpdf-r</link>
+    <guid isPermaLink="false">taaft-2026-12-26-lightpdf</guid>
+    <pubDate>Sat, 26 Dec 2026 23:45:48 GMT</pubDate>
+    <description>Помогает задавать вопросы по длинным документам. Удаление файла после работы заявлено сервисом; для конфиденциальных документов стоит проверить условия хранения.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>5</position>
+  </item>
+  <item>
+    <title>VibeCode.surf</title>
+    <link>https://taaft.co/vibecodesurf-r</link>
+    <guid isPermaLink="false">taaft-2026-12-26-vibecodesurf</guid>
+    <pubDate>Sat, 26 Dec 2026 23:45:48 GMT</pubDate>
+    <description>Сервис разработки приложений по описанию, по данным рассылки работает на компьютере пользователя и применяет агентов для тестирования во время сборки.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>6</position>
+  </item>
+  <item>
+    <title>Well</title>
+    <link>https://taaft.co/well-r</link>
+    <guid isPermaLink="false">taaft-2026-12-26-well</guid>
+    <pubDate>Sat, 26 Dec 2026 23:45:48 GMT</pubDate>
+    <description>Формирует список вопросов, ожидающих ответа, и краткую подготовку к встречам.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>7</position>
+  </item>
+  <item>
+    <title>Amazon тестирует роботов-помощников для доставки до двери</title>
+    <link>https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation</link>
+    <guid isPermaLink="false">taaft-2026-12-26-amazon-delivery</guid>
+    <pubDate>Sat, 26 Dec 2026 23:45:48 GMT</pubDate>
+    <description>Amazon проводит небольшие испытания в Остине под наблюдением специалистов по безопасности. Роботы должны перевозить посылки от автомобиля к двери, преодолевая тротуары и лестницы, чтобы помогать курьеру. Это ранний этап тестирования, не массовое внедрение.</description>
+    <category>taaft-device</category>
+    <rubric>Interesting AI</rubric>
+    <position>8</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/6e9e722a-0f43-4fdc-bb32-d2e227451dbd/download.jpg</image>
+  </item>
+  <item>
+    <title>2027 New Year’s Video Generator</title>
+    <link>https://free.theresanaiforthat.com/@robert-caradima/2027-new-year-s-video-generator/</link>
+    <guid isPermaLink="false">taaft-2026-12-26-newyear-video</guid>
+    <pubDate>Sat, 26 Dec 2026 23:45:48 GMT</pubDate>
+    <description>Создаёт праздничный видеоклип из фотографии: уходящий 2026 год сменяется золотой надписью 2027 и фейерверками. По данным TAAFT, инструмент бесплатный.</description>
+    <category>taaft-free</category>
+    <rubric>Free Tool of the Day</rubric>
+    <position>9</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/b9110f73-c162-40d4-8251-cb10ce08f379/Goodbye_2026.jpg</image>
+  </item>
+  <item>
+    <title>Epoch AI измерил отставание открытых моделей для ноутбуков</title>
+    <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
+    <guid isPermaLink="false">taaft-2026-12-26-local-gap</guid>
+    <pubDate>Sat, 26 Dec 2026 23:45:48 GMT</pubDate>
+    <description>По индексу ECI открытые модели до 40 млрд параметров, пригодные для MacBook Pro с 48 ГБ памяти, с января 2024 года в среднем достигали уровня передовых моделей на 11,2 месяца позже. Разрыв различается: около 5–7 месяцев для программирования и STEM, около 28 месяцев для ответов на фактические вопросы без поиска. К декабрю 2026 года расчётный разрыв общих трендов вырос примерно до 16 месяцев; 11,2 — историческое среднее, не универсальная оценка текущего отставания.</description>
+    <category>taaft</category>
+    <rubric>Local AI</rubric>
+    <position>10</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/0cc02ded-36b8-4c60-8848-59faf78d81b6/laptop-open-models-eci-gap.jpg</image>
+  </item>
+  <item>
+    <title>car-negotiation-skill</title>
+    <link>https://github.com/IdentityCop/car-negotiation-skill</link>
+    <guid isPermaLink="false">taaft-2026-12-26-car-negotiation</guid>
+    <pubDate>Sat, 26 Dec 2026 23:45:48 GMT</pubDate>
+    <description>Скилл упорядочивает сравнение предложений автодилеров: готовит запросы письменных условий и помогает сопоставить итоговые цены. Перед отправкой писем пользователь проверяет адресатов и содержание.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds / From the Source</rubric>
+    <position>11</position>
+  </item>
+  <item>
+    <title>PaperDraw</title>
+    <link>https://github.com/xzx34/PaperDraw</link>
+    <guid isPermaLink="false">taaft-2026-12-26-paperdraw</guid>
+    <pubDate>Sat, 26 Dec 2026 23:45:48 GMT</pubDate>
+    <description>Проект для генерации и сравнения вариантов научных иллюстраций несколькими моделями и включения выбранного результата в LaTeX. Научные данные и подписи должны проверяться человеком.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds / From the Source</rubric>
+    <position>12</position>
+  </item>
+  <item>
+    <title>Промпт дня: ИИ в роли партнёра по исследованию</title>
+    <link>https://taaft.co/maimrpp-p</link>
+    <guid isPermaLink="false">taaft-2026-12-26-research-partner</guid>
+    <pubDate>Sat, 26 Dec 2026 23:45:48 GMT</pubDate>
+    <description>Помогает разбить исследовательский вопрос на подзадачи, собрать ответы с источниками и отдельно отметить неподтверждённое.</description>
+    <category>taaft-prompt</category>
+    <rubric>Prompt of the Day</rubric>
+    <position>13</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/9abaf67e-1963-425b-a538-81fd17d88391/Prompt_of_the_Day_78927087234.jpg</image>
+  </item>
+  <item>
     <title>Почему ChatGPT называет пользователей «дорогой» или «бро»</title>
     <link>https://arxiv.org/abs/2612.31799</link>
     <guid isPermaLink="false">taaft-2026-12-25-nickname</guid>
