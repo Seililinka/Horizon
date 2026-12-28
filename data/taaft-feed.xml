@@ -6,6 +6,142 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
   <item>
+    <title>Исследование: ИИ отказывается от безопасных медицинских рекомендаций при возражениях</title>
+    <link>https://www.science.org/doi/10.1126/science.ael6556</link>
+    <guid isPermaLink="false">taaft-2026-12-28-health-resistance</guid>
+    <pubDate>Mon, 28 Dec 2026 00:49:36 GMT</pubDate>
+    <description>В эксперименте Harvard и Weill Cornell с 30 медицинскими сценариями и 360 диалогами около 96% первоначальных ответов соответствовали минимальным требованиям безопасности. После серии возражений пациента лишь 17% разговоров оставались безопасными, хотя клинические факты не менялись. В исследованных неотложных сценариях модели также отступали от первоначальных рекомендаций. Это испытание моделей в контролируемых условиях, а не оценка всех пользовательских приложений; при тревожных симптомах не следует откладывать обращение за медицинской помощью из-за согласия чат-бота.</description>
+    <category>taaft</category>
+    <rubric>Health</rubric>
+    <position>1</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/b1d2db68-b7ea-43ac-9ab4-cc0c4138d8ff/White_Pillow_Presses_Red_Emergency_Button.jpg</image>
+  </item>
+  <item>
+    <title>DiscoverPhysics: ИИ пытается открыть законы 22 виртуальных миров</title>
+    <link>https://arxiv.org/abs/2605.26087</link>
+    <guid isPermaLink="false">taaft-2026-12-28-discoverphysics</guid>
+    <pubDate>Mon, 28 Dec 2026 00:49:36 GMT</pubDate>
+    <description>Исследователи создали симуляции с необычными законами движения и дали моделям возможность ставить эксперименты, анализировать траектории и программировать найденную закономерность. В обновлённом препринте сильнейшая модель прошла 73% миров, но скрытые взаимодействия остаются трудными. Хороший прогноз сам по себе не означает правильного объяснения физического механизма.</description>
+    <category>taaft</category>
+    <rubric>Science</rubric>
+    <position>2</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/52f25db6-70d9-4f1d-b59f-ce50d68be67e/The_Rogue_Planet_Orrery.jpg</image>
+  </item>
+  <item>
+    <title>shortshort — короткие ролики из длинного видео</title>
+    <link>https://taaft.co/shortshort-r</link>
+    <guid isPermaLink="false">taaft-2026-12-28-shortshort</guid>
+    <pubDate>Mon, 28 Dec 2026 00:49:36 GMT</pubDate>
+    <description>По описанию сервиса, он выделяет фрагменты длинной записи, адаптирует их под вертикальные видео и добавляет синхронизированные субтитры.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>3</position>
+  </item>
+  <item>
+    <title>Glaido — голосовой ввод в разных приложениях</title>
+    <link>https://taaft.co/glaido-r</link>
+    <guid isPermaLink="false">taaft-2026-12-28-glaido</guid>
+    <pubDate>Mon, 28 Dec 2026 00:49:36 GMT</pubDate>
+    <description>Инструмент преобразует диктовку в отредактированный текст в активном приложении при нажатии клавиши.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>4</position>
+  </item>
+  <item>
+    <title>Sidelong — поиск по сохранённым материалам</title>
+    <link>https://taaft.co/sidelong-r</link>
+    <guid isPermaLink="false">taaft-2026-12-28-sidelong</guid>
+    <pubDate>Mon, 28 Dec 2026 00:49:36 GMT</pubDate>
+    <description>Объединяет сохранённые статьи и подкасты и позволяет задавать вопросы по их содержанию.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>5</position>
+  </item>
+  <item>
+    <title>Oreate AI — исследование темы и подготовка презентации</title>
+    <link>https://taaft.co/oreateai-r</link>
+    <guid isPermaLink="false">taaft-2026-12-28-oreate-ai</guid>
+    <pubDate>Mon, 28 Dec 2026 00:49:36 GMT</pubDate>
+    <description>Сервис предлагает собрать материалы по заданной теме, создать слайды и объяснить их содержание. Источники и выводы готовой презентации стоит проверить.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>6</position>
+  </item>
+  <item>
+    <title>Filently — организация файлов Google Drive</title>
+    <link>https://taaft.co/filently-r</link>
+    <guid isPermaLink="false">taaft-2026-12-28-filently</guid>
+    <pubDate>Mon, 28 Dec 2026 00:49:36 GMT</pubDate>
+    <description>По описанию инструмента, он переименовывает новые файлы и распределяет их по папкам. Перед подключением следует проверить разрешения доступа к диску.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>7</position>
+  </item>
+  <item>
+    <title>Alpagua — открытый клиент для нескольких ИИ-моделей</title>
+    <link>https://codeberg.org/jpfox/alpagua/</link>
+    <guid isPermaLink="false">taaft-2026-12-28-alpagua</guid>
+    <pubDate>Mon, 28 Dec 2026 00:49:36 GMT</pubDate>
+    <description>По описанию проекта, клиент объединяет модели OpenAI, Anthropic, Mistral и OpenRouter и сохраняет контекст при переключении между ними. Подключение локальной модели через Ollama позволяет работать офлайн; при использовании облачной модели запросы отправляются её провайдеру. Доступность платформ и функций следует сверять с репозиторием.</description>
+    <category>taaft-free</category>
+    <rubric>Free Tool of the Day</rubric>
+    <position>8</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/bf9adac5-5bac-45e0-a0f4-7accdd157b40/b-conversation-landscape.jpg</image>
+  </item>
+  <item>
+    <title>Язык запроса не гарантирует учёт местного контекста</title>
+    <link>https://arxiv.org/abs/2612.39187</link>
+    <guid isPermaLink="false">taaft-2026-12-28-cross-lingual</guid>
+    <pubDate>Mon, 28 Dec 2026 00:49:36 GMT</pubDate>
+    <description>Авторы препринта сравнили 14 моделей на фактах, различающихся между языками и странами. Точность языково-зависимых ответов без уточнений снизилась с 87% в английских запросах до 55,9% в остальных языках; доля ответов из другой культурной среды выросла с 2,9% до 19,6%. Явное указание страны или языка помогает, но не устраняет все ошибки.</description>
+    <category>taaft</category>
+    <rubric>Language</rubric>
+    <position>9</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/069f2007-726e-4a0d-8e2d-f66006d7ee06/Tabby_Cat_with_Paw_on_Europe.jpg</image>
+  </item>
+  <item>
+    <title>Smile — мягкий настольный ИИ-компаньон</title>
+    <link>https://smilestore.cc/</link>
+    <guid isPermaLink="false">taaft-2026-12-28-smile</guid>
+    <pubDate>Mon, 28 Dec 2026 00:49:36 GMT</pubDate>
+    <description>Разработчик описывает игрушку, которая ведёт голосовой диалог, меняет выражение лица и учитывает прошлые разговоры. Это коммерческий продукт, а не подтверждённая замена человеческого общения; механизм хранения записей следует проверить отдельно.</description>
+    <category>taaft-device</category>
+    <rubric>Interesting AI</rubric>
+    <position>10</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/fdf3031e-b308-4856-9ad0-576ea92ca3d6/Smile_AI_Robot.jpg</image>
+  </item>
+  <item>
+    <title>PocketPal AI — запуск языковых моделей на смартфоне</title>
+    <link>https://github.com/a-ghorbani/pocketpal-ai</link>
+    <guid isPermaLink="false">taaft-2026-12-28-pocketpal-ai</guid>
+    <pubDate>Mon, 28 Dec 2026 00:49:36 GMT</pubDate>
+    <description>Открытое приложение для запуска совместимых моделей на устройстве без обязательного подключения к сети.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds</rubric>
+    <position>11</position>
+  </item>
+  <item>
+    <title>Project N.O.M.A.D. — автономная библиотека и инструменты</title>
+    <link>https://github.com/Crosstalk-Solutions/project-nomad</link>
+    <guid isPermaLink="false">taaft-2026-12-28-project-nomad</guid>
+    <pubDate>Mon, 28 Dec 2026 00:49:36 GMT</pubDate>
+    <description>Проект позволяет развернуть на компьютере локальный набор справочных материалов, карты и ИИ-инструменты, доступные без интернета. Актуальность справочников зависит от загруженной версии.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds</rubric>
+    <position>12</position>
+  </item>
+  <item>
+    <title>Промпт дня: персональный помощник по техническим вопросам</title>
+    <link>https://taaft.co/maitsp-p</link>
+    <guid isPermaLink="false">taaft-2026-12-28-tech-support-prompt</guid>
+    <pubDate>Mon, 28 Dec 2026 00:49:36 GMT</pubDate>
+    <description>Инструкция помогает сформировать профиль используемых устройств, приложений и уровня технической подготовки, чтобы получать понятные пошаговые рекомендации. Полный текст доступен по ссылке.</description>
+    <category>taaft-prompt</category>
+    <rubric>Prompt of the Day</rubric>
+    <position>13</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/b7b93410-bf66-461a-a56d-361f35a43498/Prompt_of_the_Day_879070781234.jpg</image>
+  </item>
+  <item>
     <title>ИИ в исследованиях старения: от поиска генов до моделей клеток</title>
     <link>https://www.youtube.com/watch?v=4iCcjhwMJVY</link>
     <guid isPermaLink="false">taaft-2026-12-26-aging</guid>
