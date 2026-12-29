@@ -5,7 +5,143 @@
     <link>https://newsletter.theresanaiforthat.com/</link>
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
+    <item>
+    <title>Claude обнаружил возможную вспышку ядерного испытания на снимках Apollo 8</title>
+    <link>https://x.com/nitarshan/status/2135440252584055211</link>
+    <guid isPermaLink="false">taaft-2026-12-29-apollo8</guid>
+    <pubDate>Tue, 29 Dec 2026 00:13:56 GMT</pubDate>
+    <description>При анализе архивных кадров NASA Claude выделил светлую точку над китайским полигоном Лоп-Нур. Авторы анализа связывают её с испытанием 1968 года, однако независимая проверка ещё необходима; обсуждаются альтернативные объяснения.</description>
+    <category>taaft</category>
+    <rubric>Space</rubric>
+    <position>1</position>
+    <image>https://media.beehiiv.com/uploads/asset/file/4824f5d8-4d0a-4388-ab09-b3bc16aef3b0/Apollo_8_NASA_Lop_Nur.jpg</image>
+  </item>
   <item>
+    <title>Юваль Ной Харари сравнил собственное мышление с языковой моделью</title>
+    <link>https://www.youtube.com/watch?v=5snuZNHUkDw</link>
+    <guid isPermaLink="false">taaft-2026-12-29-harari</guid>
+    <pubDate>Tue, 29 Dec 2026 00:13:56 GMT</pubDate>
+    <description>Историк рассказал, что общение с ИИ изменило его восприятие потока собственных мыслей. Он считает ИИ потенциальным помощником в медитации, но сомневается, способен ли такой наставник понимать человеческое страдание.</description>
+    <category>taaft</category>
+    <rubric>Mind</rubric>
+    <position>2</position>
+    <image>https://media.beehiiv.com/uploads/asset/file/ccd57b45-6ccb-4385-9443-978e58a5e693/Peaceful_Face_with_Luminous_Eyelids.jpg</image>
+  </item>
+  <item>
+    <title>kdpbook.io — создание иллюстрированных книг</title>
+    <link>https://taaft.co/kdpbookio-r</link>
+    <guid isPermaLink="false">taaft-2026-12-29-kdpbook</guid>
+    <pubDate>Tue, 29 Dec 2026 00:13:56 GMT</pubDate>
+    <description>Готовит книги для Amazon по описанию, поддерживает единообразие персонажей и создание обложек из раскрасок.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>3</position>
+  </item>
+  <item>
+    <title>QuestStudio — создание иллюстраций и фото товаров</title>
+    <link>https://taaft.co/queststudio-r</link>
+    <guid isPermaLink="false">taaft-2026-12-29-queststudio</guid>
+    <pubDate>Tue, 29 Dec 2026 00:13:56 GMT</pubDate>
+    <description>Пошаговый браузерный процесс превращает идею в изображения товаров или иллюстрации для книг.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>4</position>
+  </item>
+  <item>
+    <title>MemoryBase — общая память для ИИ-чатов</title>
+    <link>https://taaft.co/memorybase-r</link>
+    <guid isPermaLink="false">taaft-2026-12-29-memorybase</guid>
+    <pubDate>Tue, 29 Dec 2026 00:13:56 GMT</pubDate>
+    <description>Сохраняет контекст разговоров для повторного использования при переключении между ИИ-сервисами.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>5</position>
+  </item>
+  <item>
+    <title>Talklet — репетиция сложных разговоров</title>
+    <link>https://taaft.co/talklet-r</link>
+    <guid isPermaLink="false">taaft-2026-12-29-talklet</guid>
+    <pubDate>Tue, 29 Dec 2026 00:13:56 GMT</pubDate>
+    <description>Позволяет голосом отрабатывать непростые диалоги с виртуальными собеседниками, которые могут возражать.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>6</position>
+  </item>
+  <item>
+    <title>Tone Summary — пересказ статей</title>
+    <link>https://taaft.co/tonesummary-r</link>
+    <guid isPermaLink="false">taaft-2026-12-29-tone-summary</guid>
+    <pubDate>Tue, 29 Dec 2026 00:13:56 GMT</pubDate>
+    <description>Создаёт краткое содержание статьи по ссылке с выбранной тональностью.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>7</position>
+  </item>
+  <item>
+    <title>Nobody — интерактивный портрет вымышленного человека</title>
+    <link>https://lab.edizegemercan.com/posts/nobody/</link>
+    <guid isPermaLink="false">taaft-2026-12-29-nobody</guid>
+    <pubDate>Tue, 29 Dec 2026 00:13:56 GMT</pubDate>
+    <description>Веб-эксперимент позволяет менять возраст цифрового персонажа ползунком и взаимодействовать с его лицом и освещением. Изображение рассчитывается в реальном времени; проект рассчитан прежде всего на компьютер.</description>
+    <category>taaft</category>
+    <rubric>Interesting AI</rubric>
+    <position>8</position>
+    <image>https://media.beehiiv.com/uploads/asset/file/856cae90-d8bc-4bcd-9937-576f2da07080/Old_Man_Eyeball.jpg</image>
+  </item>
+  <item>
+    <title>Робособаку научили трюкам на скейтборде с помощью ИИ-видео</title>
+    <link>https://arxiv.org/abs/2612.20170</link>
+    <guid isPermaLink="false">taaft-2026-12-29-trickdog</guid>
+    <pubDate>Tue, 29 Dec 2026 00:13:56 GMT</pubDate>
+    <description>Исследователи перенесли движения из синтетических видеороликов на Unitree A1 и отработали их в симуляции. По данным авторов, метод улучшил соблюдение контактов с поверхностью до 98,7% против 21,5% у сравниваемого подхода. Это исследовательский прототип навыка на существующей роботизированной платформе.</description>
+    <category>taaft-device</category>
+    <rubric>Robots</rubric>
+    <position>9</position>
+    <image>https://media.beehiiv.com/uploads/asset/file/1420c29c-c99c-4179-8623-8a869aada680/TrickDog.jpg</image>
+  </item>
+  <item>
+    <title>Pulling Himself From the Page — объёмные персонажи</title>
+    <link>https://free.theresanaiforthat.com/@niltonjr/pulling-himself-from-the-page/</link>
+    <guid isPermaLink="false">taaft-2026-12-29-pulling-page</guid>
+    <pubDate>Tue, 29 Dec 2026 00:13:56 GMT</pubDate>
+    <description>Создаёт изображение персонажа, словно выбирающегося из бумажного листа. Рассылка заявляет бесплатное коммерческое использование.</description>
+    <category>taaft-free</category>
+    <rubric>Free Tool of the Day</rubric>
+    <position>10</position>
+    <image>https://media.beehiiv.com/uploads/asset/file/3c5b6fe5-256a-473c-8225-c05ec03e5515/241ad696699700f6-2d45283a-ff0c-4fef-80d3-cb8be0ff543f-1798499815.jpg</image>
+  </item>
+  <item>
+    <title>AI File Sorter — сортировка файлов</title>
+    <link>https://github.com/hyperfield/ai-file-sorter</link>
+    <guid isPermaLink="false">taaft-2026-12-29-ai-file-sorter</guid>
+    <pubDate>Tue, 29 Dec 2026 00:13:56 GMT</pubDate>
+    <description>Предлагает имена и папки для файлов, перемещает их после согласования и поддерживает отмену сортировки.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds / From the Source</rubric>
+    <position>11</position>
+  </item>
+  <item>
+    <title>Lap — локальный поиск фотографий</title>
+    <link>https://github.com/julyx10/lap</link>
+    <guid isPermaLink="false">taaft-2026-12-29-lap</guid>
+    <pubDate>Tue, 29 Dec 2026 00:13:56 GMT</pubDate>
+    <description>Находит фотографии по содержанию в существующих папках с помощью локального ИИ.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds / From the Source</rubric>
+    <position>12</position>
+  </item>
+  <item>
+    <title>Промпт дня: научись создавать профессиональные ИИ-изображения</title>
+    <link>https://taaft.co/tmtmpaiip-p</link>
+    <guid isPermaLink="false">taaft-2026-12-29-image-coach</guid>
+    <pubDate>Tue, 29 Dec 2026 00:13:56 GMT</pubDate>
+    <description>Настраивает чат-бота как наставника по визуальным промптам: помогает уточнить замысел, освещение и ракурс, объясняя выбор формулировок.</description>
+    <category>taaft-prompt</category>
+    <rubric>Prompt of the Day</rubric>
+    <position>13</position>
+    <image>https://media.beehiiv.com/uploads/asset/file/10fd119b-937b-40a2-840b-2adc037a0077/Prompt_of_the_Day_8709870913847908234.jpg</image>
+  </item>
+<item>
     <title>Исследование: ИИ отказывается от безопасных медицинских рекомендаций при возражениях</title>
     <link>https://www.science.org/doi/10.1126/science.ael6556</link>
     <guid isPermaLink="false">taaft-2026-12-28-health-resistance</guid>
