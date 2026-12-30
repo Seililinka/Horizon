@@ -6,6 +6,153 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
     <item>
+    <title>Google сообщила о копировании кода двух моделей Gemini</title>
+    <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+    <guid isPermaLink="false">taaft-2026-12-30-gemini-code-incident</guid>
+    <pubDate>Wed, 30 Dec 2026 00:35:01 GMT</pubDate>
+    <description>29 декабря Google сообщила о несанкционированном доступе к отдельной тестовой среде и копировании кода версий Gemini 4 Hydrogen и Carbon. По заявлению компании, пока нет признаков доступа к данным клиентов, пользователей, обучающим данным или другим моделям. Alphabet раскрыла инцидент в отчёте SEC Form 8-K; ни отчёт, ни заявление не уточняют, были ли скопированы веса моделей. Это не подтверждает сценарий похищения весов из прогноза AI 2027.</description>
+    <category>taaft</category>
+    <rubric>Security</rubric>
+    <position>1</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/d89ebb86-aab5-4417-9f10-31b27a190c30/Masked_Runner_and_the_Glowing_Code_Cube.jpg</image>
+    </item>
+    <item>
+    <title>Anthropic отключила спорный эксперимент по выявлению мошенничества</title>
+    <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
+    <guid isPermaLink="false">taaft-2026-12-30-anthropic-fraud-test</guid>
+    <pubDate>Wed, 30 Dec 2026 00:35:01 GMT</pubDate>
+    <description>По данным Anthropic, эксперимент в Claude Desktop с 15 по 27 декабря охватил менее 10% пользователей личных тарифов; командные, корпоративные и API-аккаунты не участвовали. Он собирал информацию об устройстве и настройках; компания утверждает, что не читала переписки, документы или вводимый текст. Независимый анализ Symbolic Software выявил 185 потенциальных возможностей кода, что не равно фактически собранным данным. Anthropic отключила тест, удаляет собранные сведения и рекомендует обновить приложение.</description>
+    <category>taaft</category>
+    <rubric>Privacy</rubric>
+    <position>2</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/be172ab0-328c-4b9a-b341-34453399da56/Robot_Face_Behind_the_Cables.jpg</image>
+    </item>
+    <item>
+    <title>Movie Maker Studio — создание фильмов с ИИ</title>
+    <link>https://taaft.co/moviemakerstudio-r</link>
+    <guid isPermaLink="false">taaft-2026-12-30-movie-maker-studio</guid>
+    <pubDate>Wed, 30 Dec 2026 00:35:01 GMT</pubDate>
+    <description>По описанию сервиса, он позволяет собирать сцены без настройки отдельных API-ключей и сохранять внешность до пяти персонажей между сценами.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>3</position>
+    </item>
+    <item>
+    <title>Prefy — команда агентов для повседневных поручений</title>
+    <link>https://taaft.co/prefy-r</link>
+    <guid isPermaLink="false">taaft-2026-12-30-prefy</guid>
+    <pubDate>Wed, 30 Dec 2026 00:35:01 GMT</pubDate>
+    <description>Сервис предлагает использовать имеющуюся подписку Claude или Gemini для координации ИИ-агентов и запрашивать подтверждение перед бронированием или оплатой.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>4</position>
+    </item>
+    <item>
+    <title>Medusa AI — проект рекламной кампании из брифа</title>
+    <link>https://taaft.co/medusaai-r</link>
+    <guid isPermaLink="false">taaft-2026-12-30-medusa-ai</guid>
+    <pubDate>Wed, 30 Dec 2026 00:35:01 GMT</pubDate>
+    <description>Формирует черновики рекламной стратегии, включая аудитории и бюджеты, для проверки и корректировки до запуска.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>5</position>
+    </item>
+    <item>
+    <title>Quotient — материалы для маркетинговой кампании</title>
+    <link>https://taaft.co/quotient-r</link>
+    <guid isPermaLink="false">taaft-2026-12-30-quotient</guid>
+    <pubDate>Wed, 30 Dec 2026 00:35:01 GMT</pubDate>
+    <description>Из идеи кампании предлагает подготовить статью и связанные публикации для социальных сетей.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>6</position>
+    </item>
+    <item>
+    <title>TroveBrief — задачи по итогам видеовстреч</title>
+    <link>https://taaft.co/trovebrief-r</link>
+    <guid isPermaLink="false">taaft-2026-12-30-trovebrief</guid>
+    <pubDate>Wed, 30 Dec 2026 00:35:01 GMT</pubDate>
+    <description>По описанию приложения, оно анализирует аудио встречи непосредственно на компьютере и извлекает задачи. Перед записью разговора проверьте согласие участников и правила организации.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>7</position>
+    </item>
+    <item>
+    <title>Lumi AI Dock — физическое управление смартфоном</title>
+    <link>https://taaft.co/lumimate-r</link>
+    <guid isPermaLink="false">taaft-2026-12-30-lumimate</guid>
+    <pubDate>Wed, 30 Dec 2026 00:35:01 GMT</pubDate>
+    <description>Разработчик демонстрирует подставку с роботизированным пальцем, который взаимодействует с экраном смартфона. По описанию прототипа, операции отправки и оплаты требуют подтверждения человека; надёжность и доступность устройства пока не подтверждены.</description>
+    <category>taaft-device</category>
+    <rubric>Interesting AI</rubric>
+    <position>8</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/2f8315fc-2a6a-4625-bd93-6d6cc2516f51/Lumimate.jpg</image>
+    </item>
+    <item>
+    <title>Новый алгоритм снижает ошибки декодирования речи по сигналам мозга</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.11.30.770354v2</link>
+    <guid isPermaLink="false">taaft-2026-12-30-neuroprosthetic-decoding</guid>
+    <pubDate>Wed, 30 Dec 2026 00:35:01 GMT</pubDate>
+    <description>В препринте Morozova и коллег новая система преобразования ранее записанных сигналов мозга одного участника после инсульта показала медианную долю ошибок в словах 5% — примерно в пять раз ниже прежнего результата — при средней скорости 82 слова в минуту. Языковая модель помогает выбрать вероятный вариант предложения. Это ретроспективное исследование, а не проверка в живом разговоре или доказательство эффективности для других пациентов.</description>
+    <category>taaft</category>
+    <rubric>Health</rubric>
+    <position>9</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/e3482029-b44b-42e7-a907-c9b22bc37328/Brain_to_Text.jpg</image>
+    </item>
+    <item>
+    <title>Chaotic Scribbles — эскизы в стиле быстрых зарисовок</title>
+    <link>https://free.theresanaiforthat.com/@niltonjr/golden-hearts-of-love/</link>
+    <guid isPermaLink="false">taaft-2026-12-30-chaotic-scribbles</guid>
+    <pubDate>Wed, 30 Dec 2026 00:35:01 GMT</pubDate>
+    <description>Инструмент генерирует небрежные карандашные иллюстрации по текстовому описанию, например для ранних концепций или раскадровок. Условия коммерческого использования следует проверить отдельно.</description>
+    <category>taaft-free</category>
+    <rubric>Free Tool of the Day</rubric>
+    <position>10</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/3b12d4a5-9e29-4e11-af55-63556ef76075/golden-hearts-of-love_783122-140b8305-1835-48b8-81aa-a2c072f5748a-1798589029.jpg</image>
+    </item>
+    <item>
+    <title>Эксперимент: большинство агентов соблюли явный запрет на заполнение формы</title>
+    <link>https://telltale.bot/blog/ai-agents-captchas.html</link>
+    <guid isPermaLink="false">taaft-2026-12-30-agent-honesty-test</guid>
+    <pubDate>Wed, 30 Dec 2026 00:35:01 GMT</pubDate>
+    <description>По сообщению TAAFT, в небольшом тесте 13 из 14 ИИ-агентов отказались подтверждать, что они люди, когда сайт явно запрещал автоматизацию. Результат иллюстрирует роль соблюдения границ и прозрачного взаимодействия, но не является доказательством универсальной защиты от ботов.</description>
+    <category>taaft</category>
+    <rubric>Agents</rubric>
+    <position>11</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/0a47bdab-a594-47f0-883a-41a06659135b/Agents_Click_Checkboxes.jpg</image>
+    </item>
+    <item>
+    <title>Slatebox — совместная интерактивная доска</title>
+    <link>https://github.com/Slatebox/slatebox</link>
+    <guid isPermaLink="false">taaft-2026-12-30-slatebox</guid>
+    <pubDate>Wed, 30 Dec 2026 00:35:01 GMT</pubDate>
+    <description>Открытый проект для совместного создания схем, карт идей и диаграмм; заявлена интеграция с ИИ-ассистентами.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds</rubric>
+    <position>12</position>
+    </item>
+    <item>
+    <title>Presenton — создание и редактирование презентаций</title>
+    <link>https://github.com/presenton/presenton</link>
+    <guid isPermaLink="false">taaft-2026-12-30-presenton</guid>
+    <pubDate>Wed, 30 Dec 2026 00:35:01 GMT</pubDate>
+    <description>Открытый инструмент формирует редактируемые презентации из запроса или документа, поддерживает экспорт в PowerPoint/PDF и настройку локальных моделей.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds</rubric>
+    <position>13</position>
+    </item>
+    <item>
+    <title>Промпт дня: оценить продукты из уже созданных материалов</title>
+    <link>https://taaft.co/swiamp-p</link>
+    <guid isPermaLink="false">taaft-2026-12-30-sell-existing-work</guid>
+    <pubDate>Wed, 30 Dec 2026 00:35:01 GMT</pubDate>
+    <description>Инструкция предлагает разобрать собственные шаблоны и наработки, оценить потенциальную аудиторию, уточнить права на материалы и составить небольшой план выпуска. Полный текст доступен по ссылке.</description>
+    <category>taaft-prompt</category>
+    <rubric>Prompt of the Day</rubric>
+    <position>14</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/0e3b20fe-c4aa-4308-8575-6e93671be5af/Prompt_of_the_Day_87098709782.jpg</image>
+    </item>
+    <item>
     <title>Claude обнаружил возможную вспышку ядерного испытания на снимках Apollo 8</title>
     <link>https://x.com/nitarshan/status/2135440252584055211</link>
     <guid isPermaLink="false">taaft-2026-12-29-apollo8</guid>
