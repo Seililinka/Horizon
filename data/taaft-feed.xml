@@ -6,6 +6,142 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
     <item>
+    <title>Claude и Мустафа Сулейман: прогнозы развития ИИ на 2027 год</title>
+    <link>https://x.com/kevinxu/status/2137235363030851994</link>
+    <guid isPermaLink="false">taaft-2026-12-31-predictions-2027</guid>
+    <pubDate>Thu, 31 Dec 2026 00:47:28 GMT</pubDate>
+    <description>По сообщению TAAFT, эксперимент Кевина Сюй с Claude завершился роликом с 18 гипотетическими заголовками и оценками вероятности. Глава Microsoft AI Мустафа Сулейман опубликовал отдельный список из 15 ожиданий, включая развитие медицинского ИИ, робототехники и автоматизации офисных задач. Это сценарии, а не подтверждённые события; оценка точности имеет смысл только после наступления указанных сроков. Прямые публикации в X недоступны для независимой проверки.</description>
+    <category>taaft</category>
+    <rubric>Predictions</rubric>
+    <position>1</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/a841a3ea-35c0-427c-88fe-8e7c3135538b/predict2027-0001__1_.jpg</image>
+    </item>
+    <item>
+    <title>ИИ-агенты и скрытые риски открытых данных</title>
+    <link>https://arxiv.org/abs/2612.39025</link>
+    <guid isPermaLink="false">taaft-2026-12-31-benchimpossible-privacy</guid>
+    <pubDate>Thu, 31 Dec 2026 00:47:28 GMT</pubDate>
+    <description>В препринте BenchImpossible исследователи сравнили 15 конфигураций агентов на 60 задачах извлечения скрытой информации из косвенных наблюдений. Лучший агент решил 51 задачу хотя бы в одной из трёх попыток; средняя доля успешных попыток составила 77,2%. Работа указывает на новые риски приватности при объединении внешне безобидных данных, но не доказывает универсальную возможность наблюдения за людьми.</description>
+    <category>taaft</category>
+    <rubric>Privacy</rubric>
+    <position>2</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/8c5d5ed9-5ae6-4a9f-a1ce-21ce2df5fca2/A_Silent_Bag_of_Chips.jpg</image>
+    </item>
+    <item>
+    <title>Parsnip — кулинарные навыки в коротких уроках</title>
+    <link>https://taaft.co/parsnip-r</link>
+    <guid isPermaLink="false">taaft-2026-12-31-parsnip</guid>
+    <pubDate>Thu, 31 Dec 2026 00:47:28 GMT</pubDate>
+    <description>Обучение готовке через небольшие игровые задания и рецепты: освоенный приём можно сразу применить на кухне.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>3</position>
+    </item>
+    <item>
+    <title>Postproxy — публикации из ИИ-чата</title>
+    <link>https://taaft.co/postproxy-r</link>
+    <guid isPermaLink="false">taaft-2026-12-31-postproxy</guid>
+    <pubDate>Thu, 31 Dec 2026 00:47:28 GMT</pubDate>
+    <description>По описанию сервиса, позволяет подключать социальные аккаунты к ИИ-ассистентам и распределять посты по нескольким площадкам. Перед подключением стоит проверить разрешения и режим предварительного согласования.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>4</position>
+    </item>
+    <item>
+    <title>InnoCaption — субтитры для общения</title>
+    <link>https://taaft.co/innocaption-r</link>
+    <guid isPermaLink="false">taaft-2026-12-31-innocaption</guid>
+    <pubDate>Thu, 31 Dec 2026 00:47:28 GMT</pubDate>
+    <description>Инструмент превращает речь в текст в реальном времени, чтобы облегчить разговоры людям с нарушениями слуха. Доступность языков и условия использования следует проверить отдельно.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>5</position>
+    </item>
+    <item>
+    <title>Coauthor — локальные подсказки при наборе текста на Mac</title>
+    <link>https://taaft.co/coauthor-r</link>
+    <guid isPermaLink="false">taaft-2026-12-31-coauthor</guid>
+    <pubDate>Thu, 31 Dec 2026 00:47:28 GMT</pubDate>
+    <description>Предлагает продолжения фраз во время работы в приложениях macOS; по заявлению разработчиков, обработка происходит на компьютере пользователя.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>6</position>
+    </item>
+    <item>
+    <title>Handshakr — бизнес-профиль с подтверждениями</title>
+    <link>https://taaft.co/handshakr-r</link>
+    <guid isPermaLink="false">taaft-2026-12-31-handshakr</guid>
+    <pubDate>Thu, 31 Dec 2026 00:47:28 GMT</pubDate>
+    <description>Помогает прикреплять подтверждающие источники к сведениям о компании, чтобы ИИ-ассистенты могли опираться на проверяемые данные при рекомендациях.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>7</position>
+    </item>
+    <item>
+    <title>Neon Glance — неоновое освещение портрета</title>
+    <link>https://free.theresanaiforthat.com/@niltonjr/neon-glance/</link>
+    <guid isPermaLink="false">taaft-2026-12-31-neon-glance</guid>
+    <pubDate>Thu, 31 Dec 2026 00:47:28 GMT</pubDate>
+    <description>Сервис меняет освещение загруженного портрета на красно-синее, сохраняя узнаваемость лица. Рассылка называет его бесплатным с коммерческим использованием; перед загрузкой фото проверьте условия хранения и лицензию.</description>
+    <category>taaft-free</category>
+    <rubric>Free Tool of the Day</rubric>
+    <position>8</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/b8cef3e2-115f-4bcf-8993-b457a278c778/72ad51f690955391-8e36f720-e1b0-4913-a35c-2b76de9dcae2-1798674760.jpg</image>
+    </item>
+    <item>
+    <title>Arrowspace S1 — электроотвёртка с ИИ-подбором насадок</title>
+    <link>https://www.kickstarter.com/projects/arrowmax/the-worlds-first-ai-screwdriver-with-eyes-and-brain</link>
+    <guid isPermaLink="false">taaft-2026-12-31-arrowspace-s1</guid>
+    <pubDate>Thu, 31 Dec 2026 00:47:28 GMT</pubDate>
+    <description>Проект на Kickstarter предлагает отвёртку с камерой и приложением, которое определяет тип головки винта и рекомендует насадку. Разработчики также заявляют автоматический выбор крутящего момента. Возможности и сроки поставок краудфандингового устройства пока не следует считать гарантированными.</description>
+    <category>taaft-device</category>
+    <rubric>Interesting AI</rubric>
+    <position>9</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/66c10aff-9743-41e9-a494-b247261d78f4/Arrowspace_AI_Screwdriver.jpg</image>
+    </item>
+    <item>
+    <title>Обучение с ИИ: высокий результат не равен самостоятельному навыку</title>
+    <link>https://arxiv.org/abs/2612.45142</link>
+    <guid isPermaLink="false">taaft-2026-12-31-ai-learning-calculator</guid>
+    <pubDate>Thu, 31 Dec 2026 00:47:28 GMT</pubDate>
+    <description>Препринт обобщает 39 исследований: при разрешённом ИИ результаты улучшались, а при проверке без него эффект был малым и статистически неопределённым. Отдельный повторный анализ эксперимента с 839 школьниками показал улучшение тренировочных заданий с ИИ, но не итогового экзамена без ассистента. Практический вывод — оценивать усвоение материала отдельными заданиями без инструмента.</description>
+    <category>taaft</category>
+    <rubric>Learning</rubric>
+    <position>10</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/6f96747b-a6a6-42bc-8600-a929e706b5ca/taaft-ai-calculator-chart.jpg</image>
+    </item>
+    <item>
+    <title>tinyasr — распознавание речи в браузере</title>
+    <link>https://github.com/dkaraush/tinyasr</link>
+    <guid isPermaLink="false">taaft-2026-12-31-tinyasr</guid>
+    <pubDate>Thu, 31 Dec 2026 00:47:28 GMT</pubDate>
+    <description>Открытый проект для локальной транскрибации: заявлена поддержка 75 языков и обработка звука на устройстве. Для использования в собственном продукте проверьте лицензию и качество на нужном языке.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds</rubric>
+    <position>11</position>
+    </item>
+    <item>
+    <title>PennyWise — личный бюджет по банковским уведомлениям</title>
+    <link>https://github.com/sarim2000/pennywiseai-tracker</link>
+    <guid isPermaLink="false">taaft-2026-12-31-pennywise</guid>
+    <pubDate>Thu, 31 Dec 2026 00:47:28 GMT</pubDate>
+    <description>Приложение классифицирует операции из банковских SMS и помогает отслеживать расходы и бюджеты. Перед выдачей доступа к сообщениям проверьте разрешения, политику конфиденциальности и локальную обработку.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds</rubric>
+    <position>12</position>
+    </item>
+    <item>
+    <title>Промпт дня: план новогодней цели, устойчивый к пропускам</title>
+    <link>https://taaft.co/mmrlpfp-p</link>
+    <guid isPermaLink="false">taaft-2026-12-31-resolution-blueprint</guid>
+    <pubDate>Thu, 31 Dec 2026 00:47:28 GMT</pubDate>
+    <description>Шаблон помогает выделить одну измеримую цель и подобрать небольшой ежедневный шаг, который можно выполнить даже в трудный день. Полная инструкция доступна по прямой ссылке.</description>
+    <category>taaft-prompt</category>
+    <rubric>Prompt of the Day</rubric>
+    <position>13</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/6576c6e5-9494-4b54-b425-5a818b4876db/Prompt_of_the_Day_87907098234.jpg</image>
+    </item>
+    <item>
     <title>Google сообщила о копировании кода двух моделей Gemini</title>
     <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
     <guid isPermaLink="false">taaft-2026-12-30-gemini-code-incident</guid>
