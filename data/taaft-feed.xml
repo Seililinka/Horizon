@@ -6,6 +6,142 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
     <item>
+    <title>OpenAI представила математические работы о границах космической цензуры</title>
+    <link>https://github.com/openai/math/blob/main/history.md#december-31-2026</link>
+    <guid isPermaLink="false">taaft-2027-01-01-cosmic-censorship</guid>
+    <pubDate>Fri, 01 Jan 2027 01:42:58 GMT</pubDate>
+    <description>В обновлении математического проекта от 31 декабря OpenAI заявила о построении решений уравнений общей теории относительности, в которых нарушаются слабая и сильная гипотезы космической цензуры. Речь об устойчивом классе начальных данных, допускающем открытые сингулярности, а не об астрономическом наблюдении. Это предварительные математические результаты, требующие тщательной проверки специалистами; гипотезу нельзя объявлять окончательно опровергнутой.</description>
+    <category>taaft</category>
+    <rubric>Space</rubric>
+    <position>1</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/2f610ade-841a-41b6-aa3e-4f2f7b6f17cd/Steel_Ball_Above_the_Fabric_Tear.jpg</image>
+    </item>
+    <item>
+    <title>Grok 5 вышла в бета-версии</title>
+    <link>https://spacexsi.com/news/grok-5</link>
+    <guid isPermaLink="false">taaft-2027-01-01-grok-5-beta</guid>
+    <pubDate>Fri, 01 Jan 2027 01:42:58 GMT</pubDate>
+    <description>SpaceX Super Intelligence открыла приём заявок на тестирование новой модели для программирования и интеллектуальной работы. По ранним внутренним замерам, обычный ход работы Grok Bot ускорился на 25–40%, а первый ответ, по формулировке компании, приходит примерно на 60% быстрее. На странице релиза опубликованы сравнения с другими моделями и демонстрации, но это не гарантия такого же результата в каждом сценарии.</description>
+    <category>taaft</category>
+    <rubric>Models</rubric>
+    <position>2</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/d17d6c2f-2042-41dc-bac4-4a3d1b31170a/Ha5PzX0WMAEsgsD.jpg</image>
+    </item>
+    <item>
+    <title>DropSlop — редактор текстов с ИИ-клише</title>
+    <link>https://taaft.co/dropslop-r</link>
+    <guid isPermaLink="false">taaft-2027-01-01-dropslop</guid>
+    <pubDate>Fri, 01 Jan 2027 01:42:58 GMT</pubDate>
+    <description>Выделяет фрагменты, похожие на шаблонный машинный текст, и поясняет замечания. Это редакторская подсказка, а не достоверный детектор авторства.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>3</position>
+    </item>
+    <item>
+    <title>Aviary — повторение действий в приложениях Mac</title>
+    <link>https://taaft.co/aviary-r</link>
+    <guid isPermaLink="false">taaft-2027-01-01-aviary</guid>
+    <pubDate>Fri, 01 Jan 2027 01:42:58 GMT</pubDate>
+    <description>По описанию продукта, агент обучается на показанном пользователем рабочем процессе и воспроизводит его в приложениях macOS. Проверьте разрешения и результат на безопасной тестовой задаче.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>4</position>
+    </item>
+    <item>
+    <title>Astral — персонализированная математика для школьников</title>
+    <link>https://taaft.co/astral-r</link>
+    <guid isPermaLink="false">taaft-2027-01-01-astral</guid>
+    <pubDate>Fri, 01 Jan 2027 01:42:58 GMT</pubDate>
+    <description>ИИ-репетитор предлагает программу от подготовительных до восьмого класса и просит объяснять ход решения, адаптируя упражнения под пробелы в знаниях; качество учебных материалов требует проверки.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>5</position>
+    </item>
+    <item>
+    <title>Runsy — гибкий план тренировок по бегу</title>
+    <link>https://taaft.co/runsy-r</link>
+    <guid isPermaLink="false">taaft-2027-01-01-runsy</guid>
+    <pubDate>Fri, 01 Jan 2027 01:42:58 GMT</pubDate>
+    <description>Сервис формирует расписание тренировок по целям и последним пробежкам и перестраивает его при изменении графика.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>6</position>
+    </item>
+    <item>
+    <title>ApplyKick — поиск подходящих вакансий и черновики заявок</title>
+    <link>https://taaft.co/applykick-r</link>
+    <guid isPermaLink="false">taaft-2027-01-01-applykick</guid>
+    <pubDate>Fri, 01 Jan 2027 01:42:58 GMT</pubDate>
+    <description>Сопоставляет резюме с требованиями вакансий и помогает заполнять формы отклика. Перед отправкой важно самостоятельно проверить сведения и согласия на обработку данных.</description>
+    <category>taaft-app</category>
+    <rubric>AI Tools of the Day</rubric>
+    <position>7</position>
+    </item>
+    <item>
+    <title>Orange — абстрактные портреты из текста</title>
+    <link>https://free.theresanaiforthat.com/@zurcher/orange/</link>
+    <guid isPermaLink="false">taaft-2027-01-01-orange</guid>
+    <pubDate>Fri, 01 Jan 2027 01:42:58 GMT</pubDate>
+    <description>Генератор создаёт стилизованные портреты с оранжевой вуалью и контрастными полосами. Рассылка заявляет бесплатное использование, включая коммерческое; условия лицензии стоит сверить.</description>
+    <category>taaft-free</category>
+    <rubric>Free Tool of the Day</rubric>
+    <position>8</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/f53161ba-d326-4a7b-bfd9-1d3c47276a71/orange_2426937.jpg</image>
+    </item>
+    <item>
+    <title>Puck — карманный интерфейс для голосового общения с агентом</title>
+    <link>https://meetpuck.app/</link>
+    <guid isPermaLink="false">taaft-2027-01-01-puck</guid>
+    <pubDate>Fri, 01 Jan 2027 01:42:58 GMT</pubDate>
+    <description>Устройство с кнопкой и круглым экраном позволяет надиктовать идею, получить голосовой ответ или передать задачу подключённому ассистенту. На сайте заявлены интеграции с Claude, Gemini, Codex, Notion и Google Docs; действия зависят от выданных разрешений. Доступность конкретной модели устройства и сроки поставки нужно уточнять.</description>
+    <category>taaft-device</category>
+    <rubric>Interesting AI</rubric>
+    <position>9</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/a114f5c3-579f-47bc-8268-5b50623d88b1/Puck_Family.jpg</image>
+    </item>
+    <item>
+    <title>1X начала ограниченные поставки домашнего робота NEO</title>
+    <link>https://www.1x.tech/discover/1x-2026-update</link>
+    <guid isPermaLink="false">taaft-2027-01-01-neo-shipments</guid>
+    <pubDate>Fri, 01 Jan 2027 01:42:58 GMT</pubDate>
+    <description>В отчёте 29 декабря 1X подтвердила первые передачи устройств друзьям и семье компании; затем планируются поставки разработчикам, прежде всего в районе залива Сан-Франциско. Компания сообщает, что убрала удалённое управление из основного продукта и перенесла модель мира и навигацию на борт. Это ранний этап, и успешность бытовых задач зависит от обстановки; массовая доступность пока не подтверждена.</description>
+    <category>taaft-device</category>
+    <rubric>Robots</rubric>
+    <position>10</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/1f9bdd55-2439-4626-ad31-28e3aa24becb/1X_Starts_Shipping.jpg</image>
+    </item>
+    <item>
+    <title>Pocket Avatar — разговорный аватар в браузере</title>
+    <link>https://github.com/kerpopule/pocket-avatar</link>
+    <guid isPermaLink="false">taaft-2027-01-01-pocket-avatar</guid>
+    <pubDate>Fri, 01 Jan 2027 01:42:58 GMT</pubDate>
+    <description>Проект предлагает анимировать портрет и взаимодействовать с аватаром на смартфоне или компьютере; авторы заявляют локальную обработку. Проверьте лицензию и реальные требования к устройству.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds</rubric>
+    <position>11</position>
+    </item>
+    <item>
+    <title>Kanti TTS — компактный англоязычный синтез речи</title>
+    <link>https://github.com/kantiai/kanti-tts</link>
+    <guid isPermaLink="false">taaft-2027-01-01-kanti-tts</guid>
+    <pubDate>Fri, 01 Jan 2027 01:42:58 GMT</pubDate>
+    <description>Проект синтеза речи рассчитан на устройства с ограниченными ресурсами; заявлена локальная браузерная демонстрация. Качество голоса и требования платформы следует проверить.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds</rubric>
+    <position>12</position>
+    </item>
+    <item>
+    <title>Промпт дня: превратить идею в цифровой продукт</title>
+    <link>https://taaft.co/tmiiadpp-p</link>
+    <guid isPermaLink="false">taaft-2027-01-01-digital-product-prompt</guid>
+    <pubDate>Fri, 01 Jan 2027 01:42:58 GMT</pubDate>
+    <description>Инструкция помогает сформулировать полезный для конкретного покупателя материал, например пособие или шаблон, и определить минимальную версию и способ проверки спроса. Полный промпт доступен по прямой ссылке.</description>
+    <category>taaft-prompt</category>
+    <rubric>Prompt of the Day</rubric>
+    <position>13</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/96705c2d-06dd-4145-b81e-747c561cde7c/Prompt_of_the_Day_87907802398723.jpg</image>
+    </item>
+    <item>
     <title>Claude и Мустафа Сулейман: прогнозы развития ИИ на 2027 год</title>
     <link>https://x.com/kevinxu/status/2137235363030851994</link>
     <guid isPermaLink="false">taaft-2026-12-31-predictions-2027</guid>
