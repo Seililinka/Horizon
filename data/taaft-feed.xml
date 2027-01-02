@@ -6,6 +6,169 @@
     <description>Краткие пересказы новостей TAAFT для ИИ-радара AiLina. Без рекламных вставок и персональных трекинговых ссылок.</description>
     <language>ru</language>
     <item>
+    <title>Claude Academy — бесплатные учебные курсы Anthropic</title>
+    <link>https://academy.claude.com/</link>
+    <guid isPermaLink="false">taaft-2027-01-02-claude-academy</guid>
+    <pubDate>Sat, 02 Jan 2027 01:46:33 GMT</pubDate>
+    <description>В ретроспективе TAAFT образовательная платформа стала одной из самых популярных находок 2026 года по данным самой рассылки. Anthropic предлагает бесплатные курсы по Claude и навыкам работы с ИИ: AI Fluency включает 14 уроков и тест (4 часа), AI capabilities and limitations — 13 уроков и тест (3,5 часа). Первый учит осознанно делегировать и проверять работу, второй объясняет возможности и ограничения моделей.</description>
+    <category>taaft</category>
+    <rubric>Learning</rubric>
+    <position>1</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/e1d62d9c-2e84-4c89-a58c-29962bbe1f4e/Anthropic_Academy.jpg</image>
+    </item>
+    <item>
+    <title>20 способов применять Gemini в повседневных задачах</title>
+    <link>https://www.fastcompany.com/91543305/best-google-gemini-tips</link>
+    <guid isPermaLink="false">taaft-2027-01-02-gemini-tips</guid>
+    <pubDate>Sat, 02 Jan 2027 01:46:33 GMT</pubDate>
+    <description>Fast Company в мае 2026 собрала практические примеры помощи Gemini: разбор видео, документов, бытовых инструкций и формул таблиц. Полезнее начать с регулярно повторяющейся задачи и проверять результат на конкретном примере, чем изучать возможности ради самих возможностей. Не загружайте конфиденциальные данные без подходящих условий обработки.</description>
+    <category>taaft</category>
+    <rubric>Tips</rubric>
+    <position>2</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/e17731e7-7b18-4171-a2f9-8cb865863885/AI_at_the_center_of_everyday_life.jpg</image>
+    </item>
+    <item>
+    <title>Как перейти от разовых вопросов к совместной работе с ИИ</title>
+    <link>https://www.youtube.com/watch?v=_aUKWYHLKfE</link>
+    <guid isPermaLink="false">taaft-2027-01-02-ai-working-habits</guid>
+    <pubDate>Sat, 02 Jan 2027 01:46:33 GMT</pubDate>
+    <description>TAAFT пересказывает выступление Коннора Греннана о том, как использовать диалог с ИИ для проверки собственных идей. Автор предлагает самостоятельно формулировать черновик, просить указать на пропуски и возражения, затем проверять выводы. Контекст между моделями полезно переносить выборочно, исключая конфиденциальные сведения; сам ролик не удалось независимо открыть.</description>
+    <category>taaft</category>
+    <rubric>Habits</rubric>
+    <position>3</position>
+    <image>https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/436a4c58-91d9-4ab8-8634-7e64830d9ad9/Coffee_conversation_with_a_friendly_robot.jpg</image>
+    </item>
+    <item>
+    <title>TAAFT Prompt Pack — подборка шаблонов запросов</title>
+    <link>https://newsletter.theresanaiforthat.com/p/taaft-prompt-pack-is-here</link>
+    <guid isPermaLink="false">taaft-2027-01-02-taaft-prompt-pack</guid>
+    <pubDate>Sat, 02 Jan 2027 01:46:33 GMT</pubDate>
+    <description>По данным TAAFT, подборка объединяет 99 инструкций в 11 тематических категориях; полезность конкретных шаблонов стоит оценивать на реальных задачах. Условия коммерческого использования проверяются отдельно.</description>
+    <category>taaft-app</category>
+    <rubric>By TAAFT</rubric>
+    <position>4</position>
+    </item>
+    <item>
+    <title>TAAFT Video Generator — генерация роликов</title>
+    <link>https://newsletter.theresanaiforthat.com/p/introducing-taaft-video-generator</link>
+    <guid isPermaLink="false">taaft-2027-01-02-taaft-video-generator</guid>
+    <pubDate>Sat, 02 Jan 2027 01:46:33 GMT</pubDate>
+    <description>Редакция вспоминает запуск генератора видео и сообщает о 10 млн уникальных пользователей к декабрю. Это заявленный показатель сервиса, не число платящих или активных подписчиков; перед публикацией проверьте лицензию результата.</description>
+    <category>taaft-app</category>
+    <rubric>By TAAFT</rubric>
+    <position>5</position>
+    </item>
+    <item>
+    <title>TAAFT обновила главную страницу</title>
+    <link>https://newsletter.theresanaiforthat.com/p/taaft-is-now-the-front-page-of-ai</link>
+    <guid isPermaLink="false">taaft-2027-01-02-taaft-homepage</guid>
+    <pubDate>Sat, 02 Jan 2027 01:46:33 GMT</pubDate>
+    <description>В обновлённом интерфейсе каталог инструментов и тематические новости размещены ближе к началу страницы, чтобы облегчить поиск нужного приложения.</description>
+    <category>taaft</category>
+    <rubric>By TAAFT</rubric>
+    <position>6</position>
+    </item>
+    <item>
+    <title>TAAFT сообщила о достижении отметки 100 млн пользователей</title>
+    <link>https://newsletter.theresanaiforthat.com/p/taaft-reaches-100-000-000-humans</link>
+    <guid isPermaLink="false">taaft-2027-01-02-taaft-100m</guid>
+    <pubDate>Sat, 02 Jan 2027 01:46:33 GMT</pubDate>
+    <description>Каталог сообщает о накопленном охвате в 100 млн пользователей. Это заявление площадки, а не подтверждение месячной аудитории или числа уникальных активных аккаунтов.</description>
+    <category>taaft</category>
+    <rubric>By TAAFT</rubric>
+    <position>7</position>
+    </item>
+    <item>
+    <title>TAAFT TV — тематические видеоподборки об ИИ</title>
+    <link>https://newsletter.theresanaiforthat.com/p/introducing-taaft-tv</link>
+    <guid isPermaLink="false">taaft-2027-01-02-taaft-tv</guid>
+    <pubDate>Sat, 02 Jan 2027 01:46:33 GMT</pubDate>
+    <description>Платформа описывает непрерывную подборку видеоматериалов о роботах, устройствах и других направлениях развития ИИ; формат позволяет переключаться между темами.</description>
+    <category>taaft-app</category>
+    <rubric>By TAAFT</rubric>
+    <position>8</position>
+    </item>
+    <item>
+    <title>MIT и TAAFT — карта задач для ИИ</title>
+    <link>https://newsletter.theresanaiforthat.com/p/mit-taaft-decode-ai-usage</link>
+    <guid isPermaLink="false">taaft-2027-01-02-mit-taaft-usage</guid>
+    <pubDate>Sat, 02 Jan 2027 01:46:33 GMT</pubDate>
+    <description>По рассказу TAAFT, каталог приложений использовался в исследовании MIT для систематизации почти 20 тыс. задач. Это классификация возможностей и сценариев, а не прямое измерение частоты их использования каждым человеком; исследование следует оценивать по оригинальной методологии.</description>
+    <category>taaft</category>
+    <rubric>By TAAFT</rubric>
+    <position>9</position>
+    </item>
+    <item>
+    <title>Итоги 2026: модели, агенты и устройства</title>
+    <link>https://newsletter.theresanaiforthat.com/p/the-hottest-ai-of-2026</link>
+    <guid isPermaLink="false">taaft-2027-01-02-2026-year-review</guid>
+    <pubDate>Sat, 02 Jan 2027 01:46:33 GMT</pubDate>
+    <description>Новогодняя ретроспектива TAAFT объединяет несколько направлений: интеграцию Gemini в Gmail, Chrome и Siri, появление Claude Cowork и перевод через наушники; весенние и летние анонсы Claude Mythos, Design, Fable и Opus. Осенью и зимой в подборку вошли GPT-6 Astra, Gemini 4, Meta Muse, складной iPhone, Genie 4, ChatGPT Images 2.6, Claude Fable 5.2, Google Glasses, Nano Banana 3, GPT-6.3 Astra и Claude Opus/Sonnet 5.6. Это редакционный обзор прошлых релизов, не свежие запуски 2 января; отдельные даты и сравнительные заявления не проверены.</description>
+    <category>taaft</category>
+    <rubric>Year in Review</rubric>
+    <position>10</position>
+    </item>
+    <item>
+    <title>Microsoft AI Agents for Beginners — 18 уроков</title>
+    <link>https://github.com/microsoft/ai-agents-for-beginners</link>
+    <guid isPermaLink="false">taaft-2027-01-02-microsoft-ai-agents</guid>
+    <pubDate>Sat, 02 Jan 2027 01:46:33 GMT</pubDate>
+    <description>Открытый учебный репозиторий Microsoft содержит 18 уроков с примерами: инструменты, RAG, планирование, память, взаимодействие агентов и эксплуатация. Доступны переводы, а код опубликован под MIT-лицензией; платные облачные компоненты отдельных упражнений проверяйте отдельно.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds</rubric>
+    <position>11</position>
+    </item>
+    <item>
+    <title>RuView — исследовательский проект анализа радиосигналов</title>
+    <link>https://github.com/ruvnet/RuView</link>
+    <guid isPermaLink="false">taaft-2027-01-02-ruview</guid>
+    <pubDate>Sat, 02 Jan 2027 01:46:33 GMT</pubDate>
+    <description>Проект заявляет возможность оценивать движение по изменениям Wi‑Fi-сигналов. Такие подходы создают риски приватности, поэтому для бытового применения необходимы согласие людей и независимая оценка точности; это не доказательство надёжного медицинского мониторинга.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds</rubric>
+    <position>12</position>
+    </item>
+    <item>
+    <title>God’s Eye View — визуализация открытых геоданных</title>
+    <link>https://github.com/bilawalsidhu/gods-eye-view</link>
+    <guid isPermaLink="false">taaft-2027-01-02-gods-eye-view</guid>
+    <pubDate>Sat, 02 Jan 2027 01:46:33 GMT</pubDate>
+    <description>Демонстрационный проект показывает публичные данные о воздушном и космическом движении на трёхмерной карте. Полнота и актуальность зависят от доступных источников; следует учитывать ограничения приватности.</description>
+    <category>taaft-open</category>
+    <rubric>Open Source Finds</rubric>
+    <position>13</position>
+    </item>
+    <item>
+    <title>Промпт года: структурированный мозговой штурм</title>
+    <link>https://taaft.co/bbbpp-p</link>
+    <guid isPermaLink="false">taaft-2027-01-02-brainstorm-blueprint-bank</guid>
+    <pubDate>Sat, 02 Jan 2027 01:46:33 GMT</pubDate>
+    <description>Шаблон помогает генерировать альтернативные идеи по заданному контексту и выделять следующий проверяемый шаг. Полный текст доступен по ссылке.</description>
+    <category>taaft-prompt</category>
+    <rubric>Prompts of the Year</rubric>
+    <position>14</position>
+    </item>
+    <item>
+    <title>Промпт года: выбрать реалистичную идею для AI-проекта</title>
+    <link>https://taaft.co/aisp-p</link>
+    <guid isPermaLink="false">taaft-2027-01-02-ai-income-strategist</guid>
+    <pubDate>Sat, 02 Jan 2027 01:46:33 GMT</pubDate>
+    <description>Помогает оценивать варианты монетизации с учётом навыков, времени и целей, чтобы выбрать идею для проверки спроса, а не обещать гарантированный заработок.</description>
+    <category>taaft-prompt</category>
+    <rubric>Prompts of the Year</rubric>
+    <position>15</position>
+    </item>
+    <item>
+    <title>Промпт года: шесть ракурсов для решения</title>
+    <link>https://taaft.co/shnp-p</link>
+    <guid isPermaLink="false">taaft-2027-01-02-six-hats-navigator</guid>
+    <pubDate>Sat, 02 Jan 2027 01:46:33 GMT</pubDate>
+    <description>Предлагает рассмотреть решение с нескольких точек зрения и выявить аргументы, ограничения и альтернативы; финальный выбор остаётся за человеком.</description>
+    <category>taaft-prompt</category>
+    <rubric>Prompts of the Year</rubric>
+    <position>16</position>
+    </item>
+    <item>
     <title>OpenAI представила математические работы о границах космической цензуры</title>
     <link>https://github.com/openai/math/blob/main/history.md#december-31-2026</link>
     <guid isPermaLink="false">taaft-2027-01-01-cosmic-censorship</guid>
